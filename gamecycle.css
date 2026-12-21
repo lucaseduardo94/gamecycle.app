@@ -1,0 +1,40 @@
+/* The logo is one artwork. No invisible icon padding or font-dependent baseline. */
+header { border-bottom: 1px solid var(--line, #30283e); }
+header nav.wrap {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  min-height: 88px;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding-inline: clamp(24px, 2.8vw, 54px);
+}
+header .brand, header .about-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+}
+header .brand { grid-column: 2; justify-self: center; }
+header .brand img { width: 222px; height: auto; display: block; }
+header .about-link {
+  grid-column: 3;
+  justify-self: end;
+  color: var(--muted, #a6a0b5);
+  font-size: 19px;
+}
+header .about-link:is(:hover, [aria-current]) { color: var(--accent, #a78bfa); }
+@media (max-width: 720px) {
+  header nav.wrap { min-height: 64px; padding-inline: clamp(12px, 4vw, 20px); }
+  header .brand img { width: min(48vw, 170px); }
+  header .about-link { font-size: 14px; }
+}
+
+/* Let the 6594 schedule scroll inside its own panel, keeping the page centered. */
+@media (max-width: 720px) {
+  main.wrap.dash { width: 100%; min-width: 0; padding-inline: 16px; }
+  .dash .panel { padding: 16px; }
+  .dash .panel h2 { font-size: clamp(22px, 6vw, 30px); line-height: 1.25; }
+  .dash .stats { grid-template-columns: minmax(0, 1fr); }
+  .dash .schedule { max-width: 100%; overflow-x: auto; }
+}

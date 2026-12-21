@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World of Verda · Loot &amp; resets | GameCycle</title>
+  <meta name="description" content="Plan your daily and weekly World of Verda resets, see tower rewards, look up merchant prices and compare loot tables.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="gamecycle.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="verda-data.js" defer></script>
+  <script src="verda-reset.js" defer></script>
+  <script src="verda.js" defer></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="GameCycle home">
+      <img src="gamecycle-logo.svg" alt="GameCycle" width="222" height="35">
+    </a>
+    <a class="about-link" href="about.html">About</a>
+  </nav>
+</header>
+<main class="wrap" id="dashboard">
+  <div class="topline">
+    <a class="back" href="index.html">← All games</a>
+    <div class="controls"><span id="gameclock"></span><select id="timezone" aria-label="Display time zone"></select></div>
+  </div>
+  <section class="hero">
+    <div class="hero-text">
+      <div class="eyebrow" id="week-of">Loot &amp; resets</div>
+      <h1>World of Verda</h1>
+      <div id="resets"></div>
+    </div>
+  </section>
+  <nav id="nav" aria-label="Dashboard sections"></nav>
+  <div id="notice" hidden></div>
+  <noscript>Enable JavaScript to use the reset calendar. <a href="https://worldofverda.com/wiki/">Open the official wiki</a>.</noscript>
+  <div id="screen"></div>
+  <aside class="audit"><span id="status"></span> <a href="https://worldofverda.com/news" target="_blank" rel="noopener noreferrer">Official news ↗</a></aside>
+  <details class="notes"><summary>About this tracker &amp; previous recap</summary>
+    <p>GameCycle calculates scheduled starts using the server calendar (UTC+7). Restarts and cancellations can change results. Check Events in the game to confirm a fight, a merchant visit or personal progress.</p>
+    <p><b>Dec 21, 2026</b> · Added weekly tower chests, loot tables, searchable item lists and personal reset checklists. The official guides and patch notes are linked on each tab. In-game illustrations belong to World of Verda.</p>
+    <p><b>Dec 14–20, 2026</b> · We verified four Ancient Dragon fights and two War Meadow rounds per day, mapped the festival and tested the private 48-hour calendar. The Dec 20 run passed 16 calculation checks and listed 13 entries. Seven of nine source checks passed. The merchant wording and a redirect needed review.</p>
+  </details>
+</main>
+<footer><div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px"><span>© 2026 GameCycle · Lucas Eduardo. All rights reserved.</span><span>Unauthorized reproduction or redistribution of original project materials is prohibited.</span><span>Independent community project. Not affiliated with Studio Wildcard.</span></div></footer>
+</body>
+</html>

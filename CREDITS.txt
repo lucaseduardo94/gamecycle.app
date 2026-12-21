@@ -1,0 +1,23 @@
+GameCycle v1.4 | World of Verda
+Data reviewed Dec 21, 2026, including patch 2026-12-21-2
+
+GameCycle and the Draco mark are part of the existing GameCycle project.
+The wordmark uses outlined Inter Bold by the Inter Project Authors (SIL OFL 1.1).
+https://github.com/rsms/inter
+
+The illustrated dragon cover was created for GameCycle. It is unofficial fan art.
+The campfire illustration is from the official World of Verda website.
+https://worldofverda.com/_astro/feature-party.hQGIlxLu.webp
+
+The ARK cover is the Steam library image used by the existing GameCycle website.
+https://cdn.cloudflare.steamstatic.com/steam/apps/2399830/library_600x900.jpg
+
+The respective publishers retain rights to their names and artwork.
+GameCycle is an independent community project.
+
+Hunting and market illustrations from World of Verda
+https://worldofverda.com/_astro/feature-hunt.BpXQeXFM.webp
+https://worldofverda.com/_astro/feature-market.Usx7IPNZ.webp
+
+Schedules, item data and odds are based on the official World of Verda guides
+and news linked on the dashboard. No connection to player accounts.
