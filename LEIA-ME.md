@@ -2,13 +2,12 @@
 
 Esta versão amplia a 1.3. A capa e o link “Open dashboard” levam à página world-of-verda.html. O painel acompanha o idioma inglês do site. A logo unificada mantém o mascote e o nome centralizados. As páginas de ARK, servidor 6594 e About seguem iguais à 1.3.
 
-## Como colocar no ar
+## Publicação no Cloudflare Workers
 
-1. Extraia o ZIP. Compare a pasta com a versão atual de gamecycle.app no GitHub e integre os arquivos na raiz do projeto. Preserve a pasta functions/api e o arquivo _routes.json. Se houver outras Functions no projeto, mescle as rotas.
-2. No Cloudflare Pages, use a integração Git existente. Este pacote estático não precisa de compilação e considera a raiz como diretório de saída. O caminho functions/api/verda.js é relativo à raiz do projeto. Não é preciso configurar chaves nem publicar a planilha.
-3. Valide primeiro no endereço de prévia de uma branch. Abra /api/verda e verifique se retorna JSON com version igual a 1 e now em milissegundos. Confira patch, login com 28 entradas, tower com 10 andares de chefe e prices com as faixas reconhecidas. Se uma fonte estiver indisponível, o campo pode vir nulo ou vazio.
-4. Em /world-of-verda, escolha Brasília, verifique os horários e teste as abas. No rodapé do painel, confira as últimas consultas. Ao integrar a alteração na branch de produção, o fluxo Git → Pages publica o site.
-5. Sem a integração Git, use o Wrangler a partir da raiz do projeto. O envio de arquivos pelo painel de Direct Upload não implanta a pasta functions. Documentação em https://developers.cloudflare.com/pages/functions/get-started/
+1. O projeto gamecycle-app usa Workers Builds na branch main. Mantenha wrangler.jsonc, gamecycle-worker.js e .assetsignore na raiz. O Worker atende /api/verda com a função em functions/api/verda.js. O restante do site usa os arquivos estáticos. O arquivo _routes.json serve apenas para instalações em Pages.
+2. O comando de publicação é npx wrangler deploy a partir da raiz. A configuração também aceita o comando anterior com --assets=. Não é preciso publicar a planilha.
+3. Confira o resultado de Workers Builds no commit publicado. Em /api/verda, verifique se o JSON tem version igual a 1 e now em milissegundos. Confira patch, login com 28 entradas, tower com 10 andares de chefe e prices com as faixas reconhecidas. Se uma fonte estiver indisponível, o campo pode vir nulo ou vazio.
+4. Em /world-of-verda, escolha Brasília e confira o rodapé do painel. Cloudflare clock indica resposta do Worker. Os avisos de sincronização identificam quais fontes foram reconhecidas. Using saved guides indica que o navegador não conseguiu obter uma resposta utilizável.
 
 ## O que se atualiza
 
