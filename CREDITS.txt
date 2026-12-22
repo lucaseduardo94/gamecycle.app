@@ -21,3 +21,63 @@ https://worldofverda.com/_astro/feature-market.Usx7IPNZ.webp
 
 Schedules, item data and odds are based on the official World of Verda guides
 and news linked on the dashboard. No connection to player accounts.
+
+ARK Companion boss encounter concept covers (2026-12-22)
+assets/ark/boss-archetypes-a.webp and boss-archetypes-b.webp:
+New AI-generated original fantasy archetype illustrations created for GameCycle.
+No official ARK images, character assets, screenshots or extracted textures used as image inputs.
+The illustrations are not official or exact representations of the encounters.
+Mapping: scripts/build_ark_bosses.py (Manticore shared across two encounters).
+The ARK-related names and IP remain the publisher's; commercial permission for
+the companion and its imagery/data is pending. No claim of exclusive copyright
+in AI-generated images or blanket authorization for commercial use.
+
+assets/ark/overseer-concept.webp: original AI-generated geometric sci-fi concept art for GameCycle, not an official ARK asset. December 2026.
+
+ARK Companion — map cover references (2026-12-22)
+These are externally referenced publicly released promotional images, not locally copied or original GameCycle assets. Use is intended only for a free independent fan preview; no affiliation or endorsement is implied. Rights remain with the relevant rights holders. Studio Wildcard fan guidelines permit some publicly released promotional material for individual noncommercial fan content, subject to restrictions; commercial entities/brands and third-party IP require appropriate approval. This record does not establish authorization for commercial publication; review eligibility/permissions before production or monetization, including partner maps such as Astraeos. Remove if requested.
+Policy: https://survivetheark.com/index.php?/fan_content_guidelines/
+
+The Island — Publisher's ASA game screenshot served from Steam CDN; gallery index is a third-party locator.
+Source: https://steamdb.info/app/2399830/screenshots/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.jpg
+
+Scorched Earth — Official store header
+Source: https://store.steampowered.com/app/2849450/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2849450/header.jpg?t=1788022483
+
+Aberration — Official store header
+Source: https://store.steampowered.com/app/3059650/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3059650/header.jpg?t=1788022562
+
+The Center — Official store header
+Source: https://store.steampowered.com/app/2827030/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2827030/header.jpg?t=1788023406
+
+Extinction — Official store header
+Source: https://store.steampowered.com/app/3349320/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3349320/header.jpg?t=1788022531
+
+Ragnarok — Official store header
+Source: https://store.steampowered.com/app/3675020/
+Image: https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3675020/ba518eb2e572bee5981b5cb0232707fa272eb57e/header.jpg?t=1788023432
+
+Valguero — Official store header
+Source: https://store.steampowered.com/app/3982310/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3982310/49a4b56e76be683c3887211e7b6ecdd7f9e34ad6/header.jpg?t=1788023496
+
+Astraeos — Official partner DLC store header; independent creator rights still need confirmation
+Source: https://store.steampowered.com/app/3483400/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3483400/9a0bcfb8b346d808136459ab58721785e6f09ba1/header.jpg?t=1788023131
+
+Genesis Part 1 — Official store header
+Source: https://store.steampowered.com/app/4558470/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4558470/baed1cdc187b4597f5d661ca3f34520b9dcfc4a0/header.jpg?t=1789446802
+
+Lost Colony — Publisher's promotional screenshot from Microsoft Store, not Steam capsule
+Source: https://apps.microsoft.com/detail/9pf9cwwtptmw?gl=US&hl=en-US
+Image: https://store-images.s-microsoft.com/image/apps.36509.14208968412041446.d37f8306-17a3-44c9-9425-20b4b0483ac6.bbf961f0-7ae9-47f9-9688-51716952c97c
+
+Dragontopia — Official store header
+Source: https://store.steampowered.com/app/4558490/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4558490/8239a8ffed50235a309c7ebf2b02f116769ef72f/header.jpg?t=1797025183

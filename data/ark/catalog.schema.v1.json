@@ -1,0 +1,429 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GameCycle ARK catalog v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "game",
+    "catalog",
+    "records"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "game": {
+      "const": "ARK: Survival Ascended"
+    },
+    "catalog": {
+      "enum": [
+        "bosses",
+        "resources"
+      ]
+    },
+    "records": {
+      "type": "array",
+      "uniqueItems": true
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "author",
+        "accessedAt",
+        "method",
+        "rightsHolder",
+        "license",
+        "commercialUse"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "accessedAt": {
+          "type": "string",
+          "format": "date"
+        },
+        "method": {
+          "enum": [
+            "official-documentation",
+            "observed-gameplay",
+            "independent-test",
+            "authorized-contribution",
+            "external-reference"
+          ]
+        },
+        "rightsHolder": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "commercialUse": {
+          "enum": [
+            "yes",
+            "no",
+            "pending"
+          ]
+        },
+        "timestamp": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "map",
+        "gameVersion",
+        "reviewStatus",
+        "lastReviewed",
+        "sources"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "map": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gameVersion": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewStatus": {
+          "enum": [
+            "draft",
+            "verified",
+            "needs-review"
+          ]
+        },
+        "lastReviewed": {
+          "type": "string",
+          "format": "date"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "reviewStatus": {
+                "const": "verified"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sources": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "amount": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item",
+        "quantity"
+      ],
+      "properties": {
+        "item": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quantity": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "difficulty": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "enum": [
+            "Gamma",
+            "Beta",
+            "Alpha",
+            "Other"
+          ]
+        },
+        "minimumSurvivorLevel": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "tributes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/amount"
+          }
+        },
+        "artifacts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/amount"
+          }
+        },
+        "rewards": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "tekgrams": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "ascensionLevels": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "recommendedSetups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "reason"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              },
+              "creatures": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "role"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "role": {
+                      "type": "string"
+                    },
+                    "count": {
+                      "type": "integer",
+                      "minimum": 1
+                    },
+                    "health": {
+                      "type": "string"
+                    },
+                    "melee": {
+                      "type": "string"
+                    },
+                    "saddle": {
+                      "type": "string"
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "conditions": {
+                "type": "string"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "boss": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/record"
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "difficulties"
+          ],
+          "properties": {
+            "type": {
+              "const": "boss"
+            },
+            "difficulties": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/difficulty"
+              }
+            },
+            "access": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "resource": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/record"
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "category",
+            "coordinates"
+          ],
+          "properties": {
+            "type": {
+              "const": "resource"
+            },
+            "category": {
+              "enum": [
+                "material",
+                "artifact",
+                "cave",
+                "point-of-interest",
+                "farming-route"
+              ]
+            },
+            "coordinates": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "lat",
+                  "lon",
+                  "coordinateSystem"
+                ],
+                "properties": {
+                  "lat": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "lon": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "coordinateSystem": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "notes": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "guide": {
+              "type": "string"
+            },
+            "relatedBosses": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              }
+            },
+            "locationKind": {
+              "enum": [
+                "cave-entrance",
+                "approximate-farm-area",
+                "unknown"
+              ]
+            }
+          }
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "catalog": {
+            "const": "bosses"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "records": {
+            "items": {
+              "$ref": "#/$defs/boss"
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "records": {
+            "items": {
+              "$ref": "#/$defs/resource"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

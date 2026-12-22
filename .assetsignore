@@ -9,3 +9,9 @@
 /gamecycle-worker.js
 /functions/
 /_routes.json
+/docs/
+/tests/
+
+/scripts/
+
+/data/ark/migrations/
