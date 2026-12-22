@@ -8,6 +8,8 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="gamecycle.css">
   <link rel="stylesheet" href="ark-companion.css">
+  <link rel="stylesheet" href="ark-servers.css">
+  <script src="ark-servers.js" defer></script>
 </head>
 <body>
 <header>
@@ -25,12 +27,33 @@
 <a href="ark-leveling.html">Leveling Calculator</a>
 <a href="ark-servers.html" aria-current="page">Server Browser</a>
 <a href="ark-resources.html">Maps &amp; Resources</a></nav>
-    <section class="availability" aria-label="Module availability"><h2>In development</h2><p>The live server directory is not connected yet. Status and population are unavailable until the data source is validated.</p></section>
-    <section class="module-grid" aria-label="Planned tools">
-      <article class="tool-card"><h2>Official servers</h2><p>Search and filter the live directory.</p></article>
-      <article class="tool-card"><h2>Server details</h2><p>Population, capacity, availability and favorites.</p></article>
-      <article class="tool-card"><h2>Server analytics</h2><p>Player activity and observed availability over time.</p></article>
+    <section class="availability compact server-notice" aria-label="Directory availability" role="status">
+      <div><h2 id="server-status">Checking directory…</h2><p id="server-updated">Retrieving the latest available snapshot.</p></div>
+      <button class="server-button" type="button" id="server-refresh">Refresh</button>
     </section>
+    <section class="server-stats" aria-label="Directory summary" hidden>
+      <div><span>Public servers listed</span><strong id="server-total">—</strong></div>
+      <div><span>Players reported</span><strong id="server-players">—</strong></div>
+      <div><span>Recent reports</span><strong id="server-recent">—</strong></div>
+      <div><span>Saved favorites</span><strong id="server-favorites">—</strong></div>
+    </section>
+    <form class="server-filters" id="server-filters" hidden>
+      <label class="server-search">Search servers<input name="search" type="search" placeholder="Name or server number, e.g. 6594" autocomplete="off"></label>
+      <label>Map<select name="map"><option value="">All maps</option></select></label>
+      <label>Region<select name="region"><option value="">All regions</option></select></label>
+      <label>Mode<select name="mode"><option value="">All modes</option><option>PvE</option><option>PvP</option><option>Unknown</option></select></label>
+      <label>Report status<select name="status"><option value="">All statuses</option><option value="recent">Recent</option><option value="stale">Stale</option><option value="unknown">Unknown</option></select></label>
+      <label>Sort by<select name="sort"><option value="players">Players (high to low)</option><option value="name">Name</option><option value="ping">Source ping (low to high)</option></select></label>
+      <label class="server-toggle"><input type="checkbox" name="favorites"> Favorites only</label>
+      <button type="reset" class="server-button">Clear filters</button>
+    </form>
+    <section id="server-results" hidden aria-label="Server directory">
+      <div class="server-list-top"><h2>Official server directory</h2><p id="server-count" role="status"></p></div>
+      <div class="server-list" id="server-list"></div>
+      <nav class="server-pagination" aria-label="Server result pages"><button type="button" id="server-prev" class="server-button">Previous</button><span id="server-page"></span><button type="button" id="server-next" class="server-button">Next</button></nav>
+    </section>
+    <noscript><p>Enable JavaScript to use the live directory.</p></noscript>
+    <p class="stage-note">An entry is a directory report, not a direct reachability check. Missing servers are not confirmed offline. Source ping is not your personal latency. Data refresh: every 2 minutes while this page is visible. Favorites are saved on this browser. <a href="https://cdn2.arkdedicated.com/servers/asa/officialserverlist.json" rel="noopener noreferrer" target="_blank">Source: public ASA directory.</a> Analytics will arrive in a later phase.</p>
   </div>
 </main>
 <footer><div class="wrap ark-footer"><span>© 2026 GameCycle · Lucas Eduardo. All rights reserved.</span><span>Independent community project. Not affiliated with Studio Wildcard.</span></div></footer>
