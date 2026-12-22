@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore observed population history and report coverage.">
+  <title>Server Analytics | ARK Companion — GameCycle</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="gamecycle.css">
+  <link rel="stylesheet" href="ark-companion.css">
+  <link rel="stylesheet" href="ark-servers.css">
+  <script src="ark-history.js" defer></script>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="GameCycle home"><img src="gamecycle-logo.svg" alt="GameCycle" width="222" height="35"></a>
+    <a class="about-link" href="about.html">About</a>
+  </nav>
+</header>
+<main class="ark-main">
+  <div class="wrap">
+    <a class="crumb" href="ark.html">← ARK Companion</a>
+    <section class="ark-hero"><div><p class="game-name">ARK: Survival Ascended</p><h1>Server Analytics</h1><p class="lead">Explore observed population history and report coverage.</p></div></section>
+    <nav class="ark-nav" aria-label="ARK companion"><a href="ark.html">Overview</a>
+<a href="ark-bosses.html">Bosses</a>
+<a href="ark-leveling.html">Leveling Calculator</a>
+<a href="ark-servers.html" aria-current="page">Server Browser</a>
+<a href="ark-resources.html">Maps &amp; Artifacts</a></nav>
+    <section class="availability compact server-notice" role="status"><div><h2 id="history-state">Server analytics</h2><p id="history-message">Select a server to view its collected reports.</p></div><a class="server-button" href="ark-servers.html">Back to directory</a></section>
+    <form id="history-form" class="server-filters history-filters"><label class="server-search">Server name or ID<input name="server" maxlength="120" placeholder="eu-pve-dragontopia6594" required></label><label>Period<select name="range"><option value="24h">24 hours</option><option value="7d">7 days</option><option value="30d">30 days</option></select></label><button class="server-button" type="submit">View history</button></form>
+    <section id="history-data" hidden><div class="server-stats"><div><span>Peak reported players</span><strong id="history-peak">—</strong></div><div><span>Average reported players</span><strong id="history-avg">—</strong></div><div><span>Reported slots</span><strong id="history-observed">—</strong></div><div><span>Report coverage</span><strong id="history-coverage">—</strong></div></div>
+    <section class="tool-card history-chart"><h2>Population history</h2><p id="history-period"></p><p id="history-drops"></p><div class="history-plot" id="history-plot" role="img" aria-label="Population reports chart"></div><div class="history-dates"><span id="history-start"></span><span id="history-end"></span></div><p>Solid bars: recorded population. Dashed bars: unknown or missing report. A recorded zero is not a missing report.</p><details><summary>View collected data</summary><div id="history-table"></div></details></section></section>
+    <section class="tool-card history-ranking" id="history-ranking" hidden><h2>Most populated servers</h2><p id="history-ranking-date"></p><ol id="history-ranking-list"></ol></section>
+    <p class="stage-note">History begins when authorized collection is activated. Collection interval: 2 hours (UTC). Retention: 30 days. Peak and average use observed reports only. Report coverage is not measured uptime; the source does not establish offline status. No personal player data is collected.</p>
+  </div>
+</main>
+<footer><div class="wrap ark-footer"><span>© 2026 GameCycle · Lucas Eduardo. All rights reserved.</span><span>Independent community project. Not affiliated with Studio Wildcard.</span></div></footer>
+</body>
+</html>
