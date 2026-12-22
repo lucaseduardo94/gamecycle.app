@@ -9,3 +9,5 @@
 /gamecycle-worker.js
 /functions/
 /_routes.json
+/docs/
+/tests/

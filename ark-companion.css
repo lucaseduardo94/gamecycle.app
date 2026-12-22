@@ -1,0 +1,34 @@
+:root{color-scheme:dark;--bg:#0d0b14;--panel:#191525;--accent:#a78bfa;--lavender:#c9b8ff;--muted:#aea8bd;--line:#342d44}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:#f5f3ff;font:16px/1.55 system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--lavender);outline-offset:4px}
+h1,h2,p{margin:0}
+p{color:var(--muted)}
+.wrap{width:100%;max-width:1560px;margin:auto;padding-inline:clamp(18px,3vw,54px)}
+.ark-main{flex:1;padding-block:clamp(28px,4vw,64px);background:radial-gradient(ellipse at 80% 0%,#39225670,transparent 60%)}
+.crumb{display:inline-flex;align-items:center;min-height:44px;color:var(--muted);font-size:14px}
+.crumb:hover,.ark-nav a:hover{color:var(--lavender)}
+.ark-hero{padding:clamp(22px,3vw,48px) 0 clamp(28px,4vw,60px)}
+.game-name{color:var(--lavender);font-size:14px;font-weight:650;letter-spacing:.02em}
+h1{font-size:clamp(36px,5vw,76px);line-height:1.08;letter-spacing:-.05em;margin:12px 0 16px;max-width:22ch;overflow-wrap:break-word}
+.accent{color:var(--accent)}
+.lead{font-size:clamp(17px,1.5vw,23px);max-width:50ch}
+.ark-nav{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:clamp(22px,3vw,40px)}
+.ark-nav a{display:flex;align-items:center;min-height:44px;border-radius:8px;padding:8px 15px;font-weight:650;color:var(--muted)}
+.ark-nav a[aria-current="page"]{background:#2b2140;color:#e3d9ff;box-shadow:inset 0 0 0 1px #594578}
+.module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,26px)}
+.module-card,.tool-card,.availability{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,2.4vw,36px)}
+.module-card{display:flex;flex-direction:column;gap:13px;min-width:0;min-height:246px;background:linear-gradient(145deg,#251d38 0%,#191525 65%);transition:border-color .2s,transform .2s}
+.module-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.module-name{font-size:14px;color:var(--lavender);font-weight:700}
+.module-card h2,.tool-card h2{font-size:clamp(21px,2vw,30px);letter-spacing:-.035em;line-height:1.18}
+.module-link{display:inline-flex;align-items:center;gap:10px;margin-top:auto;padding-top:12px;font-weight:700;color:var(--lavender)}
+.tool-card p{margin-top:12px}
+.availability{margin-bottom:24px;border-color:#594578;background:#211a30}
+.availability h2{font-size:18px;margin-bottom:5px}
+.stage-note{margin-top:24px;font-size:14px}
+footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);font-size:13px}
+.ark-footer{display:grid;gap:5px;text-align:center}
+@media(max-width:760px){.module-grid{grid-template-columns:1fr}.module-card{min-height:190px}.ark-nav a{padding-inline:10px}.ark-main{padding-block:20px}}
+@media(prefers-reduced-motion:reduce){.module-card{transition:none}.module-card:hover{transform:none}}
