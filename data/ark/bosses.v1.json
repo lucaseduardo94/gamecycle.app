@@ -7,8 +7,8 @@
       "id": "island-broodmother",
       "name": "Broodmother Lysrix",
       "map": "The Island",
-      "gameVersion": "ASA — December 2026 research",
-      "reviewStatus": "needs-review",
+      "gameVersion": "ASA v94.7 reference; reviewed December 2026",
+      "reviewStatus": "verified",
       "lastReviewed": "2026-12-22",
       "sources": [
         {
@@ -18,7 +18,8 @@
           "method": "external-reference",
           "rightsHolder": "quietlyascended.com",
           "license": "Not established; factual reference only",
-          "commercialUse": "pending"
+          "commercialUse": "pending",
+          "notes": "Published in-game research (September 2026, verified against v94.7 in October); selected Tekgrams and rewards/ascension."
         },
         {
           "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
@@ -27,12 +28,23 @@
           "method": "external-reference",
           "rightsHolder": "gamers.wiki",
           "license": "Not established; factual reference only",
-          "commercialUse": "pending"
+          "commercialUse": "pending",
+          "notes": "Independent cross-check of minimum levels, artifacts, creature drops and cave access."
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Element",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": "ASA Element amounts cross-check; no article text or assets imported."
         }
       ],
       "type": "boss",
       "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
-      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "notes": "Requirements cross-checked in published ASA references. Selected rewards and first-unlock tiers only. Not tested in-game by GameCycle; check current server settings.",
       "difficulties": [
         {
           "name": "Gamma",
@@ -53,10 +65,12 @@
           ],
           "tributes": [],
           "rewards": [
-            "24 Element"
+            "24 Element",
+            "Gamma Broodmother Trophy"
           ],
           "tekgrams": [
-            "Tek Replicator"
+            "Tek Replicator",
+            "Tek Foundation"
           ],
           "ascensionLevels": 0
         },
@@ -96,7 +110,8 @@
             }
           ],
           "rewards": [
-            "68 Element"
+            "68 Element",
+            "Beta Broodmother Trophy"
           ],
           "tekgrams": [
             "Tek Boots"
@@ -139,7 +154,8 @@
             }
           ],
           "rewards": [
-            "178 Element"
+            "178 Element",
+            "Alpha Broodmother Trophy"
           ],
           "tekgrams": [
             "Tek Helmet",
@@ -154,8 +170,8 @@
       "id": "island-megapithecus",
       "name": "Megapithecus",
       "map": "The Island",
-      "gameVersion": "ASA — December 2026 research",
-      "reviewStatus": "needs-review",
+      "gameVersion": "ASA v94.7 reference; reviewed December 2026",
+      "reviewStatus": "verified",
       "lastReviewed": "2026-12-22",
       "sources": [
         {
@@ -165,7 +181,8 @@
           "method": "external-reference",
           "rightsHolder": "quietlyascended.com",
           "license": "Not established; factual reference only",
-          "commercialUse": "pending"
+          "commercialUse": "pending",
+          "notes": "Published in-game research (September 2026, verified against v94.7 in October); selected Tekgrams and rewards/ascension."
         },
         {
           "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
@@ -174,12 +191,23 @@
           "method": "external-reference",
           "rightsHolder": "gamers.wiki",
           "license": "Not established; factual reference only",
-          "commercialUse": "pending"
+          "commercialUse": "pending",
+          "notes": "Independent cross-check of minimum levels, artifacts, creature drops and cave access."
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Element",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": "ASA Element amounts cross-check; no article text or assets imported."
         }
       ],
       "type": "boss",
       "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
-      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "notes": "Requirements cross-checked in published ASA references. Selected rewards and first-unlock tiers only. Not tested in-game by GameCycle; check current server settings.",
       "difficulties": [
         {
           "name": "Gamma",
@@ -200,7 +228,8 @@
           ],
           "tributes": [],
           "rewards": [
-            "48 Element"
+            "48 Element",
+            "Gamma Megapithecus Trophy"
           ],
           "tekgrams": [
             "Tek Gauntlets",
@@ -240,7 +269,7 @@
               "quantity": 5
             },
             {
-              "item": "Therizino Claws",
+              "item": "Therizinosaurus Claws",
               "quantity": 5
             },
             {
@@ -249,7 +278,8 @@
             }
           ],
           "rewards": [
-            "132 Element"
+            "132 Element",
+            "Beta Megapithecus Trophy"
           ],
           "tekgrams": [
             "Tek Generator",
@@ -289,7 +319,7 @@
               "quantity": 10
             },
             {
-              "item": "Therizino Claws",
+              "item": "Therizinosaurus Claws",
               "quantity": 10
             },
             {
@@ -298,7 +328,8 @@
             }
           ],
           "rewards": [
-            "264 Element"
+            "264 Element",
+            "Alpha Megapithecus Trophy"
           ],
           "tekgrams": [
             "Rex Tek Saddle",
@@ -313,8 +344,8 @@
       "id": "island-dragon",
       "name": "Dragon",
       "map": "The Island",
-      "gameVersion": "ASA — December 2026 research",
-      "reviewStatus": "needs-review",
+      "gameVersion": "ASA v94.7 reference; reviewed December 2026",
+      "reviewStatus": "verified",
       "lastReviewed": "2026-12-22",
       "sources": [
         {
@@ -324,7 +355,8 @@
           "method": "external-reference",
           "rightsHolder": "quietlyascended.com",
           "license": "Not established; factual reference only",
-          "commercialUse": "pending"
+          "commercialUse": "pending",
+          "notes": "Published in-game research (September 2026, verified against v94.7 in October); selected Tekgrams and rewards/ascension."
         },
         {
           "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
@@ -333,12 +365,23 @@
           "method": "external-reference",
           "rightsHolder": "gamers.wiki",
           "license": "Not established; factual reference only",
-          "commercialUse": "pending"
+          "commercialUse": "pending",
+          "notes": "Independent cross-check of minimum levels, artifacts, creature drops and cave access."
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Element",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": "ASA Element amounts cross-check; no article text or assets imported."
         }
       ],
       "type": "boss",
       "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
-      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "notes": "Requirements cross-checked in published ASA references. Selected rewards and first-unlock tiers only. Not tested in-game by GameCycle; check current server settings.",
       "difficulties": [
         {
           "name": "Gamma",
@@ -363,13 +406,15 @@
           ],
           "tributes": [],
           "rewards": [
-            "96 Element"
+            "96 Element",
+            "Gamma Dragon Trophy"
           ],
           "tekgrams": [
             "Tek Replicator",
             "Tek Leggings",
             "Tapejara Tek Saddle",
-            "Megalodon Tek Saddle"
+            "Megalodon Tek Saddle",
+            "Tek Behemoth Gate"
           ],
           "ascensionLevels": 0
         },
@@ -421,7 +466,8 @@
             }
           ],
           "rewards": [
-            "264 Element"
+            "264 Element",
+            "Beta Dragon Trophy"
           ],
           "tekgrams": [
             "Tek Forcefield",
@@ -477,7 +523,8 @@
             }
           ],
           "rewards": [
-            "528 Element"
+            "528 Element",
+            "Alpha Dragon Trophy"
           ],
           "tekgrams": [
             "Tek Transmitter",
@@ -492,8 +539,8 @@
       "id": "island-overseer",
       "name": "Overseer",
       "map": "The Island",
-      "gameVersion": "ASA — December 2026 research",
-      "reviewStatus": "needs-review",
+      "gameVersion": "ASA v94.7 reference; reviewed December 2026",
+      "reviewStatus": "verified",
       "lastReviewed": "2026-12-22",
       "sources": [
         {
@@ -503,7 +550,8 @@
           "method": "external-reference",
           "rightsHolder": "quietlyascended.com",
           "license": "Not established; factual reference only",
-          "commercialUse": "pending"
+          "commercialUse": "pending",
+          "notes": "Published in-game research (September 2026, verified against v94.7 in October); selected Tekgrams and rewards/ascension."
         },
         {
           "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
@@ -512,12 +560,13 @@
           "method": "external-reference",
           "rightsHolder": "gamers.wiki",
           "license": "Not established; factual reference only",
-          "commercialUse": "pending"
+          "commercialUse": "pending",
+          "notes": "Independent cross-check of minimum levels, artifacts, creature drops and cave access."
         }
       ],
       "type": "boss",
-      "access": "Enter the Tek Cave at the volcano with the matching guardian trophies.",
-      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "access": "Enter the Tek Cave at the volcano; bring the guardian trophies matching the selected tier.",
+      "notes": "Requirements cross-checked in published ASA references. Selected rewards and first-unlock tiers only. Not tested in-game by GameCycle; check current server settings. Guardian trophies at the cave gate are not consumed.",
       "difficulties": [
         {
           "name": "Gamma",
@@ -815,6 +864,26 @@
           "rightsHolder": "quietlyascended.com",
           "license": "Not established; factual reference only",
           "commercialUse": "pending"
+        },
+        {
+          "url": "https://survivetheark.com/index.php?%2Fforums%2Ftopic%2F715265-asa-playstation-patch-notes-client-v1033-updated-12182026%2F=",
+          "author": "survivetheark.com",
+          "accessedAt": "2026-12-22",
+          "method": "official-documentation",
+          "rightsHolder": "survivetheark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Official update added Element rewards for Aberration ascension."
+        },
+        {
+          "url": "https://obelisk-ark.com/en/loot/rockwell-reward-alpha/",
+          "author": "obelisk-ark.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "obelisk-ark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Alpha Element confirmed by December 2026 ASA game data."
         }
       ],
       "type": "boss",
@@ -971,11 +1040,31 @@
           "rightsHolder": "ARK Wiki contributors",
           "license": "CC BY-NC-SA (reference only; no text or assets reused)",
           "commercialUse": "no"
+        },
+        {
+          "url": "https://obelisk-ark.com/en/loot/broodmother-reward-the-center-gamma/",
+          "author": "obelisk-ark.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "obelisk-ark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Gamma Broodmother loot, game data dated 2026-12-11."
+        },
+        {
+          "url": "https://obelisk-ark.com/en/loot/megapithecus-reward-the-center-gamma/",
+          "author": "obelisk-ark.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "obelisk-ark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Gamma Megapithecus loot, game data dated 2026-12-06."
         }
       ],
       "type": "boss",
       "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
-      "notes": "Combined arena; sources disagree on element amounts and the unlock list requires a fresh review.",
+      "notes": "Combined arena; Gamma Element supported by separate ASA loot records. Beta and Alpha element totals and unlock lists still require review.",
       "difficulties": [
         {
           "name": "Gamma",
@@ -1007,7 +1096,10 @@
             }
           ],
           "tributes": [],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "rewards": [
+            "72 Element (24 + 48)"
+          ]
         },
         {
           "name": "Beta",
@@ -1329,7 +1421,7 @@
               "quantity": 10
             },
             {
-              "item": "Therizino Claws",
+              "item": "Therizinosaurus Claws",
               "quantity": 10
             }
           ],
@@ -2171,11 +2263,41 @@
           "rightsHolder": "quietlyascended.com",
           "license": "Not established; factual reference only",
           "commercialUse": "pending"
+        },
+        {
+          "url": "https://usebeacon.app/Games/ArkSA/Mods/2399830/PrimalItem_BossTribute_Cyclops_Easy_C",
+          "author": "usebeacon.app",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "usebeacon.app",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "ASA crafting recipe independently confirms this difficulty’s tribute."
+        },
+        {
+          "url": "https://usebeacon.app/Games/ArkSA/Mods/2399830/PrimalItem_BossTribute_Cyclops_Medium_C",
+          "author": "usebeacon.app",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "usebeacon.app",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "ASA crafting recipe independently confirms this difficulty’s tribute."
+        },
+        {
+          "url": "https://usebeacon.app/Games/ArkSA/Mods/2399830/PrimalItem_BossTribute_Cyclops_Hard_C",
+          "author": "usebeacon.app",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "usebeacon.app",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "ASA crafting recipe independently confirms this difficulty’s tribute."
         }
       ],
       "type": "boss",
       "access": "Use the corresponding map boss terminal.",
-      "notes": "Tribute quantities require independent confirmation.",
+      "notes": "Tribute quantities checked against ASA recipe records; live terminal and rewards still need review.",
       "difficulties": [
         {
           "name": "Gamma",
@@ -2198,7 +2320,8 @@
             "200 Element"
           ],
           "tekgrams": [],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "tributes": []
         },
         {
           "name": "Beta",
@@ -2221,7 +2344,29 @@
             "450 Element"
           ],
           "tekgrams": [],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "tributes": [
+            {
+              "item": "Megalania Toxin",
+              "quantity": 5
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 5
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 5
+            },
+            {
+              "item": "Therizinosaurus Claws",
+              "quantity": 5
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 5
+            }
+          ]
         },
         {
           "name": "Alpha",
@@ -2247,7 +2392,29 @@
             "Tek Large Wall",
             "Rex Tek Saddle"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "tributes": [
+            {
+              "item": "Megalania Toxin",
+              "quantity": 10
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 10
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 10
+            },
+            {
+              "item": "Therizinosaurus Claws",
+              "quantity": 10
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 10
+            }
+          ]
         }
       ]
     },
@@ -2285,11 +2452,41 @@
           "rightsHolder": "quietlyascended.com",
           "license": "Not established; factual reference only",
           "commercialUse": "pending"
+        },
+        {
+          "url": "https://usebeacon.app/Games/ArkSA/Mods/2399830/PrimalItem_BossTribute_Hydra_Easy_C",
+          "author": "usebeacon.app",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "usebeacon.app",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "ASA crafting recipe independently confirms this difficulty’s tribute."
+        },
+        {
+          "url": "https://usebeacon.app/Games/ArkSA/Mods/2399830/PrimalItem_BossTribute_Hydra_Medium_C",
+          "author": "usebeacon.app",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "usebeacon.app",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "ASA crafting recipe independently confirms this difficulty’s tribute."
+        },
+        {
+          "url": "https://usebeacon.app/Games/ArkSA/Mods/2399830/PrimalItem_BossTribute_Hydra_Hard_C",
+          "author": "usebeacon.app",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "usebeacon.app",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "ASA crafting recipe independently confirms this difficulty’s tribute."
         }
       ],
       "type": "boss",
       "access": "Use the corresponding map boss terminal.",
-      "notes": "Published tribute lists disagree; check the live terminal. Unconfirmed quantities are withheld.",
+      "notes": "Tribute quantities checked against ASA recipe records; live terminal and rewards still need review. Other published lists conflict; current recipe records include Yutyrannus Lungs at Beta and Alpha.",
       "difficulties": [
         {
           "name": "Gamma",
@@ -2318,7 +2515,8 @@
           "tekgrams": [
             "Tek Replicator"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "tributes": []
         },
         {
           "name": "Beta",
@@ -2347,7 +2545,33 @@
           "tekgrams": [
             "Tek Dedicated Storage"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "tributes": [
+            {
+              "item": "Allosaurus Brain",
+              "quantity": 5
+            },
+            {
+              "item": "Basilosaurus Blubber",
+              "quantity": 5
+            },
+            {
+              "item": "Tusoteuthis Tentacle",
+              "quantity": 5
+            },
+            {
+              "item": "Tyrannosaurus Arm",
+              "quantity": 5
+            },
+            {
+              "item": "Yutyrannus Lungs",
+              "quantity": 5
+            },
+            {
+              "item": "Giganotosaurus Heart",
+              "quantity": 1
+            }
+          ]
         },
         {
           "name": "Alpha",
@@ -2376,7 +2600,33 @@
           "tekgrams": [
             "Tek Transmitter"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "tributes": [
+            {
+              "item": "Allosaurus Brain",
+              "quantity": 10
+            },
+            {
+              "item": "Basilosaurus Blubber",
+              "quantity": 10
+            },
+            {
+              "item": "Tusoteuthis Tentacle",
+              "quantity": 10
+            },
+            {
+              "item": "Yutyrannus Lungs",
+              "quantity": 10
+            },
+            {
+              "item": "Tyrannosaurus Arm",
+              "quantity": 15
+            },
+            {
+              "item": "Giganotosaurus Heart",
+              "quantity": 2
+            }
+          ]
         }
       ]
     },
@@ -2800,8 +3050,8 @@
         }
       ],
       "type": "boss",
-      "access": "Use the Lost Colony boss access terminal.",
-      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "access": "Start Red-Handed at the Red Terminal by the Red Palace.",
+      "notes": "Complete the paired royal encounter for shared rewards and ascension. Current loot and unlocks require live review.",
       "difficulties": [
         {
           "name": "Gamma",
@@ -3055,6 +3305,583 @@
             "750 Element"
           ],
           "ascensionLevels": 15
+        }
+      ]
+    },
+    {
+      "id": "astraeos-manticore",
+      "name": "Manticore",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://blendsgaming.com/news/ark-asa-astraeos-guide",
+          "author": "blendsgaming.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "blendsgaming.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Maps and matching tribute requirements."
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Beta_Manticore",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": "Astraeos encounter and shared reward notes."
+        }
+      ],
+      "type": "boss",
+      "access": "Use a map obelisk to enter the Manticore arena.",
+      "notes": "Reports indicate a Scorched Earth-equivalent fight and extra levels; confirm shared ascension identity before counting these bonuses. Reward amounts and exact unlock list withheld pending map-specific review.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 55,
+          "artifacts": [
+            {
+              "item": "Artifact of the Gatekeeper",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Crag",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Destroyer",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Fire Talon",
+              "quantity": 2
+            },
+            {
+              "item": "Lightning Talon",
+              "quantity": 2
+            },
+            {
+              "item": "Poison Talon",
+              "quantity": 2
+            }
+          ]
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [
+            {
+              "item": "Artifact of the Gatekeeper",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Crag",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Destroyer",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Fire Talon",
+              "quantity": 10
+            },
+            {
+              "item": "Lightning Talon",
+              "quantity": 10
+            },
+            {
+              "item": "Poison Talon",
+              "quantity": 10
+            }
+          ]
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 95,
+          "artifacts": [
+            {
+              "item": "Artifact of the Gatekeeper",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Crag",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Destroyer",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Fire Talon",
+              "quantity": 20
+            },
+            {
+              "item": "Lightning Talon",
+              "quantity": 20
+            },
+            {
+              "item": "Poison Talon",
+              "quantity": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astraeos-erymanthian-kalydonios",
+      "name": "Erymanthian & Kalydonios",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "type": "boss",
+      "access": "Use their shared terminal in northern Lemnokis.",
+      "notes": "World encounter or miniboss. Confirm current terminal requirements and reward details before entering.",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Erymanthian",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": ""
+        },
+        {
+          "url": "https://bloxodes.com/wiki/ark-survival-ascended/bosses",
+          "author": "bloxodes.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "bloxodes.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": ""
+        },
+        {
+          "url": "https://survivetheark.com/index.php?%2Fforums%2Ftopic%2F773786-asa-server-patch-notes-server-v1035-updated-12182026%2F=",
+          "author": "survivetheark.com",
+          "accessedAt": "2026-12-22",
+          "method": "official-documentation",
+          "rightsHolder": "survivetheark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Official release context for Astraeos encounters."
+        }
+      ],
+      "difficulties": [
+        {
+          "name": "Other",
+          "tributes": [
+            {
+              "item": "Corrupt Heart",
+              "quantity": 2
+            },
+            {
+              "item": "Corrupted Nodule",
+              "quantity": 25
+            },
+            {
+              "item": "Fire Talon",
+              "quantity": 5
+            },
+            {
+              "item": "Poison Talon",
+              "quantity": 5
+            },
+            {
+              "item": "Therizinosaurus Claws",
+              "quantity": 10
+            }
+          ],
+          "artifacts": [],
+          "rewards": [
+            "60 Element (combined)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astraeos-minotarchos",
+      "name": "Minotarchos",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "type": "boss",
+      "access": "Use its terminal in the Labyrinth.",
+      "notes": "World encounter or miniboss. Confirm current terminal requirements and reward details before entering.",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Minotarchos",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": ""
+        },
+        {
+          "url": "https://bloxodes.com/wiki/ark-survival-ascended/bosses",
+          "author": "bloxodes.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "bloxodes.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": ""
+        },
+        {
+          "url": "https://survivetheark.com/index.php?%2Fforums%2Ftopic%2F773786-asa-server-patch-notes-server-v1035-updated-12182026%2F=",
+          "author": "survivetheark.com",
+          "accessedAt": "2026-12-22",
+          "method": "official-documentation",
+          "rightsHolder": "survivetheark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Official release context for Astraeos encounters."
+        }
+      ],
+      "difficulties": [
+        {
+          "name": "Other",
+          "tributes": [
+            {
+              "item": "Corrupt Heart",
+              "quantity": 2
+            },
+            {
+              "item": "Corrupted Nodule",
+              "quantity": 25
+            },
+            {
+              "item": "Lightning Talon",
+              "quantity": 5
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 25
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 10
+            }
+          ],
+          "artifacts": []
+        }
+      ]
+    },
+    {
+      "id": "astraeos-colossus",
+      "name": "Colossus",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "type": "boss",
+      "access": "Find its terminal in southwestern Helianthos.",
+      "notes": "World encounter or miniboss. Confirm current terminal requirements and reward details before entering.",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Colossus",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": ""
+        },
+        {
+          "url": "https://bloxodes.com/wiki/ark-survival-ascended/bosses",
+          "author": "bloxodes.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "bloxodes.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": ""
+        },
+        {
+          "url": "https://survivetheark.com/index.php?%2Fforums%2Ftopic%2F773786-asa-server-patch-notes-server-v1035-updated-12182026%2F=",
+          "author": "survivetheark.com",
+          "accessedAt": "2026-12-22",
+          "method": "official-documentation",
+          "rightsHolder": "survivetheark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Official release context for Astraeos encounters."
+        }
+      ],
+      "difficulties": [
+        {
+          "name": "Other",
+          "tributes": [
+            {
+              "item": "Corrupt Heart",
+              "quantity": 2
+            },
+            {
+              "item": "Alpha Rex Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Raptor Claw",
+              "quantity": 5
+            },
+            {
+              "item": "Acro Adrenal Gland",
+              "quantity": 10
+            },
+            {
+              "item": "Astral Soul",
+              "quantity": 10
+            }
+          ],
+          "artifacts": [],
+          "rewards": [
+            "30 Element"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astraeos-kroaratos",
+      "name": "Kroaratos",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "type": "boss",
+      "access": "Find its terminal in northwestern Helianthos.",
+      "notes": "World encounter or miniboss. Confirm current terminal requirements and reward details before entering.",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Kroaratos",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": ""
+        },
+        {
+          "url": "https://bloxodes.com/wiki/ark-survival-ascended/bosses",
+          "author": "bloxodes.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "bloxodes.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": ""
+        },
+        {
+          "url": "https://survivetheark.com/index.php?%2Fforums%2Ftopic%2F773786-asa-server-patch-notes-server-v1035-updated-12182026%2F=",
+          "author": "survivetheark.com",
+          "accessedAt": "2026-12-22",
+          "method": "official-documentation",
+          "rightsHolder": "survivetheark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Official release context for Astraeos encounters."
+        }
+      ],
+      "difficulties": [
+        {
+          "name": "Other",
+          "tributes": [
+            {
+              "item": "Corrupt Heart",
+              "quantity": 5
+            },
+            {
+              "item": "Fire Talon",
+              "quantity": 5
+            },
+            {
+              "item": "Giganotosaurus Heart",
+              "quantity": 1
+            },
+            {
+              "item": "Boaratos Tusk",
+              "quantity": 10
+            },
+            {
+              "item": "Flaming Boaratos Tusk",
+              "quantity": 3
+            },
+            {
+              "item": "Astral Soul",
+              "quantity": 10
+            }
+          ],
+          "artifacts": [],
+          "rewards": [
+            "60 Element",
+            "Boaratos Spartan Saddle Skin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astraeos-thanatos",
+      "name": "Thanatos",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "type": "boss",
+      "access": "Reported in Therokis; exact trigger not confirmed.",
+      "notes": "Encounter listed for future verification. Requirements and rewards not confirmed.",
+      "sources": [
+        {
+          "url": "https://bloxodes.com/wiki/ark-survival-ascended/bosses",
+          "author": "bloxodes.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "bloxodes.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": ""
+        }
+      ],
+      "difficulties": [
+        {
+          "name": "Other"
+        }
+      ]
+    },
+    {
+      "id": "ragnarok-iceworm-queen",
+      "name": "Iceworm Queen",
+      "map": "Ragnarok",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "type": "boss",
+      "access": "Reach the Ice Queen Labyrinth through the Frozen Dungeon.",
+      "notes": "Dungeon encounter; no separate item tribute documented. Confirm ASA-specific rewards and access conditions.",
+      "sources": [
+        {
+          "url": "https://bloxodes.com/wiki/ark-survival-ascended/bosses",
+          "author": "bloxodes.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "bloxodes.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": ""
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Iceworm_Queen",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": ""
+        }
+      ],
+      "difficulties": [
+        {
+          "name": "Other",
+          "tributes": [],
+          "artifacts": []
+        }
+      ]
+    },
+    {
+      "id": "ragnarok-lava-elemental",
+      "name": "Lava Elemental",
+      "map": "Ragnarok",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "type": "boss",
+      "access": "Enter the encounter area in the Jungle Dungeon.",
+      "notes": "Dungeon encounter; no separate item tribute documented. Confirm ASA-specific rewards and access conditions.",
+      "sources": [
+        {
+          "url": "https://bloxodes.com/wiki/ark-survival-ascended/bosses",
+          "author": "bloxodes.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "bloxodes.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": ""
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Lava_Elemental",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": ""
+        }
+      ],
+      "difficulties": [
+        {
+          "name": "Other",
+          "tributes": [],
+          "artifacts": []
+        }
+      ]
+    },
+    {
+      "id": "ragnarok-spirit-pair",
+      "name": "Spirit Direwolf & Spirit Dire Bear",
+      "map": "Ragnarok",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "type": "boss",
+      "access": "Reach Spirit Oasis via Life’s Labyrinth.",
+      "notes": "Dungeon encounter; no separate item tribute documented. Confirm ASA-specific rewards and access conditions.",
+      "sources": [
+        {
+          "url": "https://bloxodes.com/wiki/ark-survival-ascended/bosses",
+          "author": "bloxodes.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "bloxodes.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": ""
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Life%27s_Labyrinth",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no",
+          "notes": ""
+        }
+      ],
+      "difficulties": [
+        {
+          "name": "Other",
+          "tributes": [],
+          "artifacts": []
         }
       ]
     }

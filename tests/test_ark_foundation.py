@@ -74,7 +74,7 @@ class Foundation(unittest.TestCase):
         thread.start()
         try:
             base=f"http://127.0.0.1:{server.server_port}/"
-            for name in (*PAGES,"index.html","6594.html","world-of-verda.html","ark-companion.css","gamecycle.css","landing.css","data/ark/bosses.v1.json","data/ark/resources.v1.json"):
+            for name in (*PAGES, *[p.name for p in ROOT.glob("ark-boss-*.html")], "ark-bosses.js","index.html","6594.html","world-of-verda.html","ark-companion.css","gamecycle.css","landing.css","data/ark/bosses.v1.json","data/ark/resources.v1.json"):
                 with urlopen(base+name,timeout=5) as res:
                     self.assertEqual(res.status,200)
                     self.assertTrue(res.read())
@@ -126,6 +126,18 @@ class Foundation(unittest.TestCase):
                         self.assertTrue(page.locator(".availability").is_visible())
                         self.assertEqual(page.locator(".ark-nav [aria-current=page]").get_attribute("href"),module)
                         self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width, (module,width))
+                    page.locator(".ark-nav a[href='ark-bosses.html']").click()
+                    page.locator("[name=search]").fill("broodmother")
+                    self.assertEqual(page.locator("[data-boss]:visible").count(),2)
+                    page.locator("[name=map]").select_option("The Island")
+                    self.assertEqual(page.locator("[data-boss]:visible").count(),1)
+                    page.locator("[name=difficulty]").select_option("Other")
+                    self.assertTrue(page.locator("#no-bosses").is_visible())
+                    page.locator("button[type=reset]").click()
+                    self.assertEqual(page.locator("[data-boss]:visible").count(),31)
+                    page.locator("[data-boss='Dragon']").click()
+                    self.assertTrue(page.locator("#alpha").is_visible())
+                    self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width)
                     page.locator(".ark-nav a[href='ark.html']").click()
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width)
                     self.assertEqual(page.locator(".module-card").count(),3)

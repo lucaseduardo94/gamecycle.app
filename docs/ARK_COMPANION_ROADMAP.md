@@ -35,7 +35,7 @@ Plano Plus: https://help.openai.com/pt-br/articles/20001625-understanding-chatgp
 | Etapa | Estado | Commit/testes/pendências |
 |---|---|---|
 | 1 | Implementada · validação visual pendente | Navegação, slogan, páginas iniciais, redirecionamento 6594 e schema v1. 4 testes passaram; 1 visual não executado por falta de Chromium. |
-| 2 | Implementação em validação | Enciclopédia estática, 22 encontros em 11 mapas; requisitos com referências, lacunas sinalizadas. Revisão editorial e testes visuais pendentes. |
+| 2 | Implementada · validação visual e revisão de conteúdo pendentes | 31 encontros em 11 mapas; quatro bosses de The Island conferidos documentalmente, restantes sob revisão; 8 testes passaram, 1 visual pulado. |
 | 3 | Não iniciada | — |
 | 4 | Não iniciada | — |
 | 5 | Não iniciada | — |
@@ -51,3 +51,9 @@ Plano Plus: https://help.openai.com/pt-br/articles/20001625-understanding-chatgp
 ### Checkpoint — Etapa 2, 22/12/2026 (lote inicial)
 - Base: `d45233c903d3e285606e187ebd98ce0fa1b6723b`. Dados originais estruturados, referências factuais ASA, nenhum guia, imagem ou mapa novo reproduzido. 22 encontros, 11 mapas, páginas estáticas geradas com fonte única JSON e busca por boss/mapa/dificuldade.
 - Status: todos os registros ainda sob revisão editorial/in-game; listas de tekgrams/recompensas selecionadas, não exaustivas. Conflitos não resolvidos omitidos, não usar para monetização sem liberação. Próximo: testes específicos, conferir os quatro bosses de The Island, completar campos pendentes e revisão visual em ambiente Chromium. Main e produção intocadas.
+
+### Checkpoint — Etapa 2, 22/12/2026 (entrega funcional e testes)
+- Primeiro commit do lote: `740fe5c65304fedadc8f31d43b41949ba881209a`. Expansão posterior: 31 encontros em 11 mapas, sendo 4 de The Island com requisitos conferidos documentalmente (não testados no jogo pela GameCycle) e 27 com revisão pendente. Páginas por encontro, filtros combináveis, links individuais, dados v1 com acesso e condições adicionais, fonte única para geração estática. Campos desconhecidos distintos de listas vazias. Recompensas e Tekgrams selecionados, não listas exaustivas.
+- Backlog de dados: validar valores/regras de todos os encontros fora de The Island no patch atual, especialmente bônus compartilhados Astraeos/Scorched e Krakens, recompensas específicas de Center (Beta/Alpha), Drathorak após patches, Genesis 1 Moeder, desbloqueios e loot de encontros menores, condições/quantidades de Thanatos. Confirmar encontros secundários (Kirayli, Cave Minotaurus, Broodmother selvagem de Valguero e outros), mapas novos e modificações futuras; não misturar Aquatica/ASE com ASA. Genesis Part 2 não incluído até lançamento. Direitos comerciais pendentes, nenhum conteúdo ou ativo novo licenciado para exploração comercial.
+- Testes: `python -m unittest discover -s tests -v` (8 passaram; 1 visual pulado porque Chromium indisponível). Geração reproduzível, schema/URLs e links estáticos, HTTP das páginas, filtros combinados e estados sem resultado, ascensão e não duplicidade, navegação, ausência do tracker. Playwright preparado para mobile/desktop, filtro, reset, detalhes e redirecionamento; não executado neste ambiente. `node --check ark-bosses.js` passou.
+- Aceite funcional de software atendido em testes estruturais; não marcar aceite integral de conteúdo/visual enquanto pendências não forem fechadas. Próxima sessão: validação visual + revisão de dados pendentes e, com aceite, Etapa 3 (Recommended Setup, checklist e tracker de ascensões). Main/produção intactas; sem APIs pagas, sem alterações World of Verda. O último commit é o que contém este registro.
