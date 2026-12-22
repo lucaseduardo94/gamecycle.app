@@ -31,7 +31,7 @@ class Bosses(unittest.TestCase):
 
     def test_generation_and_links(self):
         files=builder.generate()
-        self.assertEqual(len(files),len(records)+1)
+        self.assertEqual(len(files),len(records)+12)
         for name,html in files.items():
             self.assertEqual((ROOT/name).read_text(),html,name)
             parser=Links()
@@ -40,9 +40,18 @@ class Bosses(unittest.TestCase):
                 u=urlsplit(link)
                 if not u.scheme and not u.netloc and u.path:
                     self.assertTrue((ROOT/name).parent.joinpath(u.path).is_file(),(name,link))
+        self.assertEqual(builder.encounter_data(),{name:(ROOT/name).read_text() for name in builder.encounter_data()})
         html=files["ark-bosses.html"]
+        self.assertNotIn("data-boss=",html)
         for r in records:
-            self.assertIn(f'href="{builder.filename(r)}"',html)
+            self.assertIn(f'href="{builder.map_filename(r["map"])}"',html)
+            map_page=files[builder.map_filename(r["map"])]
+            self.assertIn(f'href="{builder.filename(r)}"',map_page)
+            self.assertIn(f'data-id="{r["id"]}"',map_page)
+            self.assertNotIn("Artifact of the",map_page)
+            self.assertNotIn("data/ark/encounters/",html)
+            self.assertNotIn("data/ark/encounters/",map_page)
+            self.assertEqual(json.loads((ROOT/f'data/ark/encounters/{r["id"]}.json').read_text()),r)
             detail=files[builder.filename(r)]
             self.assertIn("Sources &amp; review",detail)
             self.assertIn("Boss requirements",detail)
@@ -76,5 +85,8 @@ for (const [actual,expected] of [
 [matchesBoss(titan,'missing','Extinction','Other'),false]
 ]) assert.equal(actual,expected);
 """],cwd=ROOT,check=True)
+
+    def test_lazy_loader_and_tiers(self):
+        subprocess.run(["node","tests/test_ark_lazy.js"],cwd=ROOT,check=True)
 
 if __name__=="__main__": unittest.main(verbosity=2)

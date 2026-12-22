@@ -7,3 +7,5 @@ Stable IDs must be unique. Use patch/game version and sources specific to each r
 Treat sources as references only; no external guide prose, artwork, maps or datasets imported. Commercial-use flags are not blanket permission to commercialize ARK IP. Before release, independently review fields, verify terms/permissions, and obtain required authorization. Keep assets separate. Use observed coordinates with their coordinate system in future resource catalogs. Future breaking schema revisions need versioned files and migration.
 
 This branch has 31 encounter records across 11 maps. Other minor/unconfirmed encounters remain on the roadmap.
+
+Stage 3A: `python scripts/build_ark_bosses.py` regenerates the map gallery, 11 map routes, legacy direct boss links and individual encounter JSON files. The gallery has only map metadata; map pages list metadata and fetch a single encounter only when opened. Do not edit generated files independently. Map cover treatments are original CSS placeholders until commercial rights for real covers are established; no new third-party assets are included.

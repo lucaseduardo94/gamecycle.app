@@ -1,0 +1,21 @@
+"use strict";
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const {createEncounterLoader,selectTier,renderTier,encounterHTML,safeSource}=require("../ark-bosses.js");
+(async()=>{
+ const r=JSON.parse(fs.readFileSync("data/ark/encounters/island-broodmother.json"));
+ let calls=0;
+ const load=createEncounterLoader(async path=>{calls++;assert.equal(path,"data/ark/encounters/island-broodmother.json");return {ok:true,json:async()=>r}});
+ assert.equal(calls,0);
+ await Promise.all([load(r.id),load(r.id)]);
+ assert.equal(calls,1);await load(r.id);assert.equal(calls,1);
+ assert.equal(selectTier(r,"Alpha").name,"Alpha");assert.equal(selectTier(r,"Other").name,"Gamma");
+ const html=renderTier(r,"Alpha");assert.match(html,/178 Element/);assert.doesNotMatch(html,/24 Element/);
+ assert.match(encounterHTML(r,"Beta"),/data-tier="Beta" aria-pressed="true"/);
+ assert.equal(safeSource("javascript:alert(1)"),null);assert.equal(safeSource("https://example.com"),"https://example.com/");
+ await assert.rejects(load("../invalid"));assert.equal(calls,1);
+ let fail=true;
+ const retry=createEncounterLoader(async()=>fail?{ok:false,status:503}:{ok:true,json:async()=>r});
+ await assert.rejects(retry(r.id));fail=false;assert.equal(await retry(r.id),r);
+ console.log("Lazy loading, cache, retry, tier isolation and URL validation passed.");
+})().catch(e=>{console.error(e);process.exitCode=1});

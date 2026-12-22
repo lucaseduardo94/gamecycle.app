@@ -14,7 +14,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 from playwright.sync_api import sync_playwright
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-PAGES = ("ark.html", "ark-bosses.html", "ark-servers.html", "ark-resources.html")
+PAGES = ("ark.html", "ark-bosses.html", "ark-leveling.html", "ark-servers.html", "ark-resources.html")
 
 class Links(HTMLParser):
     def __init__(self):
@@ -74,7 +74,7 @@ class Foundation(unittest.TestCase):
         thread.start()
         try:
             base=f"http://127.0.0.1:{server.server_port}/"
-            for name in (*PAGES, *[p.name for p in ROOT.glob("ark-boss-*.html")], "ark-bosses.js","index.html","6594.html","world-of-verda.html","ark-companion.css","gamecycle.css","landing.css","data/ark/bosses.v1.json","data/ark/resources.v1.json"):
+            for name in (*PAGES, *[p.name for p in ROOT.glob("ark-map-*.html")], *[str(p.relative_to(ROOT)) for p in (ROOT/"data/ark/encounters").glob("*.json")], *[p.name for p in ROOT.glob("ark-boss-*.html")], "ark-bosses.js","index.html","6594.html","world-of-verda.html","ark-companion.css","gamecycle.css","landing.css","data/ark/bosses.v1.json","data/ark/resources.v1.json"):
                 with urlopen(base+name,timeout=5) as res:
                     self.assertEqual(res.status,200)
                     self.assertTrue(res.read())
@@ -127,20 +127,39 @@ class Foundation(unittest.TestCase):
                         self.assertEqual(page.locator(".ark-nav [aria-current=page]").get_attribute("href"),module)
                         self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width, (module,width))
                     page.locator(".ark-nav a[href='ark-bosses.html']").click()
+                    requests=[]
+                    page.on("request",lambda req: requests.append(req.url) if "/data/ark/encounters/" in req.url else None)
+                    self.assertEqual(page.locator(".map-card").count(),11)
+                    self.assertEqual(page.locator("details[data-boss]").count(),0)
+                    page.locator(".map-card[href='ark-map-the-island.html']").click()
+                    self.assertEqual(page.locator("details[data-boss]").count(),4)
+                    self.assertEqual(requests,[])
                     page.locator("[name=search]").fill("broodmother")
-                    self.assertEqual(page.locator("[data-boss]:visible").count(),2)
-                    page.locator("[name=map]").select_option("The Island")
-                    self.assertEqual(page.locator("[data-boss]:visible").count(),1)
+                    self.assertEqual(page.locator("details[data-boss]:visible").count(),1)
                     page.locator("[name=difficulty]").select_option("Other")
                     self.assertTrue(page.locator("#no-bosses").is_visible())
                     page.locator("button[type=reset]").click()
-                    self.assertEqual(page.locator("[data-boss]:visible").count(),31)
-                    page.locator("[data-boss='Dragon']").click()
-                    self.assertTrue(page.locator("#alpha").is_visible())
+                    self.assertEqual(page.locator("details[data-boss]:visible").count(),4)
+                    dragon=page.locator("details[data-boss='Dragon']")
+                    dragon.locator("summary").first.click()
+                    dragon.locator("[data-tier='Alpha']").click()
+                    self.assertTrue(dragon.locator("[data-tier-content]").is_visible())
+                    self.assertEqual(len(requests),1)
+                    self.assertEqual(dragon.locator("[data-tier='Alpha']").get_attribute("aria-pressed"),"true")
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width)
+                    dragon.locator("summary").first.click()
+                    self.assertIsNone(dragon.get_attribute("open"))
+                    dragon.locator("summary").first.click()
+                    self.assertTrue(dragon.locator("[data-tier='Gamma']").is_visible())
+                    self.assertEqual(len(requests),1)
+                    page.locator("details[data-boss='Overseer'] summary").first.click()
+                    self.assertTrue(page.locator("details[data-boss='Overseer'] [data-tier='Alpha']").is_visible())
+                    self.assertIsNone(dragon.get_attribute("open"))
+                    page.locator(".crumb").click()
+                    self.assertEqual(page.locator(".map-card").count(),11)
                     page.locator(".ark-nav a[href='ark.html']").click()
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width)
-                    self.assertEqual(page.locator(".module-card").count(),3)
+                    self.assertEqual(page.locator(".module-card").count(),4)
                     if os.environ.get("ARK_SCREENSHOT_DIR") and width in (390,1440):
                         dst=pathlib.Path(os.environ["ARK_SCREENSHOT_DIR"])
                         dst.mkdir(parents=True,exist_ok=True)

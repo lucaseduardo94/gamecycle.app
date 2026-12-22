@@ -1,5 +1,5 @@
 # GAMECYCLE — ARK Companion v2
-Status: etapas 1 e 2 implementadas na branch; design da Etapa 2.1 aprovado por Lucas em prévia interativa (22/12/2026), ainda não integrado ao código. Próxima execução: Etapa 3 (inclui integração da 2.1). Branch de desenvolvimento: ark-companion.
+Status: etapas 1 e 2 implementadas na branch; design da Etapa 2.1 aprovado por Lucas em prévia interativa (22/12/2026), ainda não integrado ao código. Etapa 3 em execução: checkpoint 3A implementado; 3B é o próximo. Branch de desenvolvimento: ark-companion.
 Slogan: Your games. Your progress. One place.
 Objetivo: transformar ARK: Survival Ascended em um companion de progressão, servidores e descoberta de recursos, mantendo a identidade da GAMECYCLE e os outros jogos intactos.
 
@@ -54,8 +54,8 @@ Plano Plus: https://help.openai.com/pt-br/articles/20001625-understanding-chatgp
 |---|---|---|
 | 1 | Implementada · teste visual em navegador pendente | Navegação, slogan, páginas iniciais, redirecionamento 6594 e schema v1. 4 testes passaram; 1 visual não executado por falta de Chromium. |
 | 2 | Implementada · design revisado e aprovado na prévia; QA visual e revisão de dados pendentes | 31 encontros em 11 mapas; quatro bosses de The Island conferidos documentalmente, restantes sob revisão; 8 testes passaram, 1 visual pulado. |
-| 2.1 | Design aprovado por Lucas · integração pendente | Prévia interativa: galeria real de mapas, página do mapa, acordeões, Leveling Calculator; sem upload de imagens ao repositório. |
-| 3 | Pronta para execução | 3A integração da prévia; 3B calculadora; 3C Recommended Setup/checklist. |
+| 2.1 | Design aprovado por Lucas · integrado (3A) | Prévia interativa: galeria real de mapas, página do mapa, acordeões, Leveling Calculator; sem upload de imagens ao repositório. |
+| 3 | Em execução | 3A implementado e testado estruturalmente; 3B e 3C pendentes. QA visual e licenças das capas pendentes. |
 | 4 | Não iniciada | — |
 | 5 | Não iniciada | — |
 | 6 | Não iniciada | — |
@@ -80,3 +80,9 @@ Plano Plus: https://help.openai.com/pt-br/articles/20001625-understanding-chatgp
 ### Checkpoint — Etapa 2.1, 22/12/2026 (aprovação de design e replanejamento)
 - Lucas aprovou a prévia com capas reais como referência, fluxo de mapas em páginas separadas e acordeões, sem miniaturas de itens, além do novo Leveling Calculator. Nenhuma destas alterações de interface foi aplicada ao frontend da branch ainda; commit atual desta entrega altera apenas o roadmap. Main e produção seguem intactas.
 - Próximo comando: executar Etapa 3 integral da branch ark-companion (3A → 3B → 3C); validar a branch antes de editar, salvar cada checkpoint, testar e atualizar este registro. Não iniciar Etapa 4 automaticamente.
+
+### Checkpoint — 3A, 22/12/2026
+- Base: `e29f7229d1da148da92c7d7673d95b803d28783d`. Entrega: quatro módulos na navegação ARK, galeria com 11 rotas dedicadas (ark-map-*.html), 31 acordeões nativos acessíveis, requisitos de uma dificuldade por vez, filtros por nome/dificuldade e retorno à galeria; links diretos de boss permanecem como fallback sem JS. JSON individual gerado a partir do catálogo v1, fetch somente ao abrir encontro, memória/cache em sessão, retry e fallback em falha.
+- Capas neutras originais CSS, sem renderizar material promocional de terceiros no Git. Pendência: substituir por capas autorizadas conforme aprovação de design e direitos; não confundir fallback com capa oficial. Nenhuma mudança no World of Verda ou produção.
+- Testes: `python -m unittest discover -s tests -v` — 9 passaram, 1 visual pulado. Geração determinística, links, HTTP dos arquivos individuais, filtro, lazy loader sem fetch antecipado, cache, retry, isolamento de dificuldade e validação de URLs. Playwright preparado para larguras 320/390/768/1440; tentativa de instalação de Chromium retornou 403, binário indisponível. Aceite visual real permanece pendente.
+- Próximo: 3B Leveling Calculator, depois 3C. Commit deste checkpoint contém este registro.

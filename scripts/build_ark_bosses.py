@@ -1,11 +1,18 @@
-"""Generate static, script-independent boss pages and a filterable catalog."""
+"""Generate map gallery, dedicated map routes, legacy detail pages and lazy encounter JSON."""
 from pathlib import Path
 from html import escape
 import json
+import re
 ROOT=Path(__file__).resolve().parents[1]
 DATA=ROOT/'data/ark/bosses.v1.json'
 E=lambda value:escape(str(value),quote=True)
-def shell(title,crumb,subtitle,body,script=''):
+MAP_ORDER=['The Island','Scorched Earth','Aberration','The Center','Extinction','Ragnarok','Valguero','Astraeos','Genesis Part 1','Lost Colony','Dragontopia']
+def map_slug(name):return re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
+def map_filename(name):return 'ark-map-'+map_slug(name)+'.html'
+def map_cover(name):
+    return f'<span class="map-cover map-{map_slug(name)}" aria-hidden="true"><span>{E(name)}</span></span>'
+def shell(title,crumb,subtitle,body,script='',active='Bosses',cover=''):
+    nav=''.join(f'<a href="{href}"'+(' aria-current="page"' if label==active else '')+f'>{E(label)}</a>' for label,href in [('Overview','ark.html'),('Bosses','ark-bosses.html'),('Leveling Calculator','ark-leveling.html'),('Server Browser','ark-servers.html'),('Maps & Resources','ark-resources.html')])
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -22,8 +29,8 @@ def shell(title,crumb,subtitle,body,script=''):
 <header><nav class="wrap" aria-label="Main"><a class="brand" href="index.html" aria-label="GameCycle home"><img src="gamecycle-logo.svg" alt="GameCycle" width="222" height="35"></a><a class="about-link" href="about.html">About</a></nav></header>
 <main class="ark-main"><div class="wrap">
 <a class="crumb" href="{crumb[0]}">← {crumb[1]}</a>
-<section class="ark-hero"><div><p class="game-name">ARK: Survival Ascended</p><h1>{E(title)}</h1><p class="lead">{E(subtitle)}</p></div></section>
-<nav class="ark-nav" aria-label="ARK companion"><a href="ark.html">Overview</a><a href="ark-bosses.html" aria-current="page">Bosses</a><a href="ark-servers.html">Server Browser</a><a href="ark-resources.html">Maps &amp; Resources</a></nav>
+<section class="ark-hero"><div><p class="game-name">ARK: Survival Ascended</p><h1>{E(title)}</h1><p class="lead">{E(subtitle)}</p></div>{cover}</section>
+<nav class="ark-nav" aria-label="ARK companion">{nav}</nav>
 {body}
 </div></main>
 <footer><div class="wrap ark-footer"><span>© 2026 GameCycle · Lucas Eduardo. All rights reserved.</span><span>Independent community project. Not affiliated with Studio Wildcard.</span></div></footer>
@@ -52,24 +59,37 @@ def detail(r):
     for s in r['sources']:
         body+=f'<li><a href="{E(s["url"])}" rel="noopener noreferrer">{E(s["author"])} — {E(s["url"].split("/")[-2] if s["url"].endswith("/") else s["url"].split("/")[-1])}</a><p>Accessed {E(s["accessedAt"])} · {E(s["method"])} · Commercial reuse: {E(s["commercialUse"])}</p><p>{E(s.get("notes",""))}</p></li>'
     body+='</ul></section><p class="stage-note">Recommended setups and personal progression are planned for the next stage.</p>'
-    return shell(r['name'],('ark-bosses.html','Bosses'),r['map']+' — access, requirements and rewards by difficulty.',body)
+    return shell(r['name'],(map_filename(r['map']),E(r['map'])),r['map']+' — access, requirements and rewards by difficulty.',body)
 def generate():
     records=json.loads(DATA.read_text())['records']
-    maps=list(dict.fromkeys(r['map'] for r in records))
-    body=f'<section class="availability"><h2>{len(records)} encounters · {len(maps)} maps</h2><p>ASA reference catalog. Data under review is marked on each boss page; missing values are not estimates.</p></section>'
-    body+='<form id="boss-filters" class="boss-filters" hidden><label>Search<input type="search" name="search" placeholder="Boss or map" autocomplete="off"></label><label>Map<select name="map"><option value="">All maps</option>'+''.join(f'<option>{E(m)}</option>' for m in maps)+'</select></label><label>Difficulty<select name="difficulty"><option value="">All difficulties</option><option>Gamma</option><option>Beta</option><option>Alpha</option><option value="Other">Single encounter</option></select></label><button type="reset">Clear</button></form><p id="boss-count" role="status" aria-live="polite">'+str(len(records))+' encounters</p><p id="no-bosses" hidden>No encounters match your filters.</p>'
+    maps=[m for m in MAP_ORDER if any(r['map']==m for r in records)]
+    maps.extend(sorted({r['map'] for r in records}-set(maps)))
+    body=f'<section class="availability compact"><h2>{len(records)} encounters · {len(maps)} maps</h2><p>Choose a map. Requirements under review are identified before you prepare a fight.</p></section>'
+    body+='<section aria-label="Choose your map" class="map-grid">'
     for m in maps:
-        body+=f'<section class="boss-map-group" data-map-group><h2>{E(m)}</h2><div class="module-grid">'
-        for r in records:
-            if r['map']!=m:continue
+        count=sum(r['map']==m for r in records)
+        body+=f'<a class="map-card" href="{map_filename(m)}">{map_cover(m)}<strong>{E(m)}</strong><small>{count} encounter{"s" if count!=1 else ""}</small></a>'
+    body+='</section>'
+    result={'ark-bosses.html':shell('Bosses',('ark.html','ARK Companion'),'Choose a map to explore its boss encounters.',body)}
+    for m in maps:
+        encounters=[r for r in records if r['map']==m]
+        body='<section class="availability compact"><h2>Boss encounters</h2><p>Select a fight to expand its requirements.</p></section><form id="boss-filters" class="boss-filters map-filters" hidden><label>Search bosses<input type="search" name="search" placeholder="Boss name" autocomplete="off"></label><label>Difficulty<select name="difficulty"><option value="">All difficulties</option><option>Gamma</option><option>Beta</option><option>Alpha</option><option value="Other">Single encounter</option></select></label><button type="reset">Clear</button></form>'
+        body+=f'<p id="boss-count" role="status" aria-live="polite">{len(encounters)} encounter{"s" if len(encounters)!=1 else ""}</p><p id="no-bosses" hidden>No encounters match your filters.</p><section class="encounter-list" aria-label="Boss encounters">'
+        for r in encounters:
             ds=','.join(d['name'] for d in r['difficulties'])
             badges=''.join(f'<span class="tier-tag {d["name"].lower()}">{E(d["name"] if d["name"]!="Other" else "Single encounter")}</span>' for d in r['difficulties'])
-            body+=f'<a class="module-card boss-card" href="{filename(r)}" data-boss="{E(r["name"])}" data-map="{E(m)}" data-difficulties="{E(ds)}"><h2>{E(r["name"])}</h2><div class="tier-tags">{badges}</div><p>{"Reference checked" if r["reviewStatus"]=="verified" else "Review pending"}</p><span class="module-link">View requirements →</span></a>'
-        body+='</div></section>'
-    body+='<p class="stage-note">Coverage: 11 released maps; major arenas, ascension encounters and selected world/dungeon bosses. Unconfirmed minor encounters and newly released content are tracked for follow-up.</p>'
-    result={'ark-bosses.html':shell('Bosses',('ark.html','ARK Companion'),'Find encounters by map and difficulty, then review their requirements.',body,'<script src="ark-bosses.js" defer></script>')}
+            body+=f'<details class="encounter" data-boss="{E(r["name"])}" data-id="{E(r["id"])}" data-map="{E(m)}" data-difficulties="{E(ds)}"><summary><span><strong>{E(r["name"])}</strong><span class="tier-tags">{badges}</span></span></summary><div class="encounter-body"><p class="encounter-status" role="status"></p><div data-encounter-content></div><a class="detail-fallback" href="{filename(r)}">Open full requirements page →</a></div></details>'
+        body+='</section>'
+        result[map_filename(m)]=shell(m,('ark-bosses.html','All maps'),'Select an encounter to expand its requirements.',body,'<script src="ark-bosses.js" defer></script>',cover=map_cover(m))
     result.update({filename(r):detail(r) for r in records})
     return result
+
+def encounter_data():
+    records=json.loads(DATA.read_text())['records']
+    return {f'data/ark/encounters/{r["id"]}.json':json.dumps(r,ensure_ascii=False,separators=(',',':'))+'\n' for r in records}
+
 if __name__=='__main__':
-    for name,html in generate().items():
-        (ROOT/name).write_text(html)
+    for name,html in {**generate(),**encounter_data()}.items():
+        path=ROOT/name
+        path.parent.mkdir(parents=True,exist_ok=True)
+        path.write_text(html)
