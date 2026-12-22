@@ -41,7 +41,11 @@ class Bosses(unittest.TestCase):
                 if not u.scheme and not u.netloc and u.path:
                     self.assertTrue((ROOT/name).parent.joinpath(u.path).is_file(),(name,link))
         self.assertEqual(builder.encounter_data(),{name:(ROOT/name).read_text() for name in builder.encounter_data()})
+        self.assertEqual(set(builder.BOSS_COVERS),{r["id"] for r in records})
+        for atlas in ("a","b"):
+            self.assertLess((ROOT/f"assets/ark/boss-archetypes-{atlas}.webp").stat().st_size,200000)
         html=files["ark-bosses.html"]
+        self.assertNotIn("boss-cover",html)
         self.assertNotIn("data-boss=",html)
         for r in records:
             self.assertIn(f'href="{builder.map_filename(r["map"])}"',html)
@@ -53,6 +57,9 @@ class Bosses(unittest.TestCase):
             self.assertNotIn("data/ark/encounters/",map_page)
             self.assertEqual(json.loads((ROOT/f'data/ark/encounters/{r["id"]}.json').read_text()),r)
             detail=files[builder.filename(r)]
+            self.assertIn(builder.boss_cover(r,True),detail)
+            self.assertIn(builder.boss_cover(r),map_page)
+            self.assertIn("not official game artwork",detail)
             self.assertIn("Sources &amp; review",detail)
             self.assertIn("Boss requirements",detail)
             self.assertIn("Pending reference review" if r["reviewStatus"]=="needs-review" else "Reference checked",detail)

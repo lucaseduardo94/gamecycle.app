@@ -6,6 +6,6 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    "run_worker_first": ["/api/verda", "/api/verda/", "/api/ark-servers", "/api/ark-servers/"]
+    "run_worker_first": ["/api/verda", "/api/verda/", "/api/ark-servers", "/api/ark-servers/", "/api/ark-history", "/api/ark-history/"]
   }
 }

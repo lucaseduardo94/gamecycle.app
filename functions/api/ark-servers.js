@@ -36,7 +36,7 @@ export function normalizeDirectory(raw, now=Date.now(), modified=null){
   const servers=Array.from(seen.values());
   return {version:1,source:'Studio Wildcard public ASA directory',fetchedAt:now,sourceModifiedAt:modified,refreshMs:REFRESH_MS,rowStaleMs:ROW_STALE_MS,retentionMs:RETAIN_MS,excluded:raw.length-servers.length,duplicates,servers};
 }
-async function boundedJSON(response){
+export async function boundedJSON(response){
   if(!response.ok||!response.headers.get('content-type')?.toLowerCase().includes('application/json')||Number(response.headers.get('content-length'))>LIMIT||!response.body)throw Error('Invalid upstream response');
   const reader=response.body.getReader(),decoder=new TextDecoder();let n=0,text='';
   try{while(true){const {done,value}=await reader.read();if(done)break;n+=value.byteLength;if(n>LIMIT)throw Error('Response too large');text+=decoder.decode(value,{stream:true});}text+=decoder.decode();return JSON.parse(text);}

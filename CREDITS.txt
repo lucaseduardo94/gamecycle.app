@@ -21,3 +21,13 @@ https://worldofverda.com/_astro/feature-market.Usx7IPNZ.webp
 
 Schedules, item data and odds are based on the official World of Verda guides
 and news linked on the dashboard. No connection to player accounts.
+
+ARK Companion boss encounter concept covers (2026-12-22)
+assets/ark/boss-archetypes-a.webp and boss-archetypes-b.webp:
+New AI-generated original fantasy archetype illustrations created for GameCycle.
+No official ARK images, character assets, screenshots or extracted textures used as image inputs.
+The illustrations are not official or exact representations of the encounters.
+Mapping: scripts/build_ark_bosses.py (Manticore shared across two encounters).
+The ARK-related names and IP remain the publisher's; commercial permission for
+the companion and its imagery/data is pending. No claim of exclusive copyright
+in AI-generated images or blanket authorization for commercial use.

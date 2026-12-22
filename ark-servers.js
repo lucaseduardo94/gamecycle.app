@@ -36,7 +36,7 @@ function rowNode(r,now,stale){
   const row=el('article','server-row');
   const star=el('button','server-fav',favorites.has(r.id)?'★':'☆');star.type='button';
   star.setAttribute('aria-label',(favorites.has(r.id)?'Remove favorite: ':'Add favorite: ')+r.name);star.setAttribute('aria-pressed',String(favorites.has(r.id)));star.dataset.favorite=r.id;row.append(star);
-  const name=el('div');name.append(el('strong','server-name',r.name),el('small','',r.map+' · '+r.region+' · '+r.mode+(r.sessionMode&&r.sessionMode!==r.mode?' (session '+r.sessionMode+')':'')));row.append(name);
+  const name=el('div');name.append(el('strong','server-name',r.name),el('small','',r.map+' · '+r.region+' · '+r.mode+(r.sessionMode&&r.sessionMode!==r.mode?' (session '+r.sessionMode+')':'')));const history=el('a','server-history-link','View history →');history.href='ark-history.html?server='+encodeURIComponent(r.id);name.append(history);row.append(name);
   const pop=el('div','server-pop');pop.append(el('strong','',n(r.players)+' / '+n(r.capacity)),el('small','','Players'));
   if(r.players!==null&&r.capacity>0){const p=el('progress');p.max=r.capacity;p.value=Math.min(r.players,r.capacity);p.setAttribute('aria-label','Reported player capacity');pop.append(p)}row.append(pop);
   const state=status(r,now,stale),st=el('div','server-status '+state,({recent:'Recent report',stale:'Stale report',unknown:'Unknown'})[state]);st.append(el('small','',time(r.updatedAt)));row.append(st);

@@ -146,3 +146,28 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);fo
 .level-note,[data-level-status]{font-size:13px;color:var(--muted);margin:10px 0}
 @media(max-width:520px){.level-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.level-stat.current{grid-column:1/-1;grid-row:1}.level-stat{padding:13px}.level-row{grid-template-columns:minmax(0,1fr) minmax(108px,42%);gap:8px}.level-row select{font-size:13px}.level-check{font-size:13px}}
 .prep-card{margin-top:14px;min-width:0}.setup-option{border-top:1px solid var(--line,#293646);padding:14px 0}.setup-option h4{margin:0 0 6px;color:var(--text,#ecf3ff);font-size:1rem}.setup-roles,.prep-items{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}.setup-roles li{display:grid;gap:3px;padding:8px 10px;border-radius:8px;background:rgba(128,150,180,.07)}.setup-roles li span,.setup-condition{font-size:.9rem;line-height:1.45}.prep-group{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.prep-group input{width:80px;padding:8px;background:#111c2a;color:#eee;border:1px solid #43536b;border-radius:7px}.prep-items li label{display:flex;align-items:center;gap:10px;padding:9px;border-bottom:1px solid #263447;cursor:pointer}.prep-items input{accent-color:#50d8b6;width:18px;height:18px;flex:none}.prep-items span{flex:1;min-width:0;overflow-wrap:anywhere}.prep-items strong{white-space:nowrap}.prep-warning{color:#f2c37b}.prep-card button{background:#18263a;color:inherit;border:1px solid #415572;border-radius:8px;padding:8px 12px;cursor:pointer}.prep-card :focus-visible{outline:2px solid #50d8b6;outline-offset:3px}
+
+/* Original encounter archetype art; loaded only when covers render. */
+.boss-cover{display:block;aspect-ratio:1;border-radius:10px;background-size:400% 400%;background-repeat:no-repeat;background-color:#211a30;border:1px solid var(--line)}
+.boss-cover.atlas-a{background-image:url(assets/ark/boss-archetypes-a.webp)}
+.boss-cover.atlas-b{background-image:url(assets/ark/boss-archetypes-b.webp)}
+.encounter>summary>.boss-cover{display:block;flex:0 0 clamp(70px,12vw,120px);min-width:0}
+.encounter>summary>.encounter-label{flex:1}
+.boss-hero-cover{width:clamp(90px,22vw,200px);flex:none}
+.boss-art-note{font-size:12px;color:var(--muted)}
+.boss-cover.tile-0{background-position:0.000000% 0.000000%}
+.boss-cover.tile-1{background-position:33.333333% 0.000000%}
+.boss-cover.tile-2{background-position:66.666667% 0.000000%}
+.boss-cover.tile-3{background-position:100.000000% 0.000000%}
+.boss-cover.tile-4{background-position:0.000000% 33.333333%}
+.boss-cover.tile-5{background-position:33.333333% 33.333333%}
+.boss-cover.tile-6{background-position:66.666667% 33.333333%}
+.boss-cover.tile-7{background-position:100.000000% 33.333333%}
+.boss-cover.tile-8{background-position:0.000000% 66.666667%}
+.boss-cover.tile-9{background-position:33.333333% 66.666667%}
+.boss-cover.tile-10{background-position:66.666667% 66.666667%}
+.boss-cover.tile-11{background-position:100.000000% 66.666667%}
+.boss-cover.tile-12{background-position:0.000000% 100.000000%}
+.boss-cover.tile-13{background-position:33.333333% 100.000000%}
+.boss-cover.tile-14{background-position:66.666667% 100.000000%}
+.boss-cover.tile-15{background-position:100.000000% 100.000000%}
