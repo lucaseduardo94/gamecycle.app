@@ -74,7 +74,7 @@ class Foundation(unittest.TestCase):
         thread.start()
         try:
             base=f"http://127.0.0.1:{server.server_port}/"
-            for name in (*PAGES, *[p.name for p in ROOT.glob("ark-map-*.html")], *[str(p.relative_to(ROOT)) for p in (ROOT/"data/ark/encounters").glob("*.json")], *[p.name for p in ROOT.glob("ark-boss-*.html")], "ark-bosses.js","ark-leveling.js","data/ark/leveling.v1.json","index.html","6594.html","world-of-verda.html","ark-companion.css","gamecycle.css","landing.css","data/ark/bosses.v1.json","data/ark/resources.v1.json"):
+            for name in (*PAGES, *[p.name for p in ROOT.glob("ark-map-*.html")], *[str(p.relative_to(ROOT)) for p in (ROOT/"data/ark/encounters").glob("*.json")], *[p.name for p in ROOT.glob("ark-boss-*.html")], "ark-bosses.js","ark-prep.js","ark-leveling.js","data/ark/leveling.v1.json","index.html","6594.html","world-of-verda.html","ark-companion.css","gamecycle.css","landing.css","data/ark/bosses.v1.json","data/ark/resources.v1.json"):
                 with urlopen(base+name,timeout=5) as res:
                     self.assertEqual(res.status,200)
                     self.assertTrue(res.read())
@@ -156,15 +156,25 @@ class Foundation(unittest.TestCase):
                     dragon.locator("[data-tier='Alpha']").click()
                     self.assertTrue(dragon.locator("[data-tier-content]").is_visible())
                     self.assertEqual(len(requests),1)
+                    dragon.locator("[data-prep-groups]").fill("3")
+                    dragon.locator("[data-prep-groups]").press("Tab")
+                    self.assertIn("45",dragon.locator(".prep-items li").filter(has_text="Tyrannosaurus Arm").inner_text())
+                    dragon.locator("[data-prep-item]").first.check()
+                    self.assertIn("1 /",dragon.locator("[data-prep-progress]").inner_text())
+                    dragon.locator("[data-tier='Gamma']").click()
+                    self.assertEqual(dragon.locator("[data-prep-groups]").input_value(),"1")
+                    dragon.locator("[data-tier='Alpha']").click()
+                    self.assertEqual(dragon.locator("[data-prep-groups]").input_value(),"3")
+                    self.assertTrue(dragon.locator("[data-prep-item]").first.is_checked())
                     self.assertEqual(dragon.locator("[data-tier='Alpha']").get_attribute("aria-pressed"),"true")
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width)
                     dragon.locator("summary").first.click()
                     self.assertIsNone(dragon.get_attribute("open"))
                     dragon.locator("summary").first.click()
-                    self.assertTrue(dragon.locator("[data-tier='Gamma']").is_visible())
+                    dragon.locator("[data-tier='Gamma']").wait_for(state="visible")
                     self.assertEqual(len(requests),1)
                     page.locator("details[data-boss='Overseer'] summary").first.click()
-                    self.assertTrue(page.locator("details[data-boss='Overseer'] [data-tier='Alpha']").is_visible())
+                    page.locator("details[data-boss='Overseer'] [data-tier='Alpha']").wait_for(state="visible")
                     self.assertIsNone(dragon.get_attribute("open"))
                     page.locator(".crumb").click()
                     self.assertEqual(page.locator(".map-card").count(),11)

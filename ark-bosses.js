@@ -124,7 +124,7 @@ function initBosses(doc,fetcher) {
   form.addEventListener("submit",event=>event.preventDefault());
   form.addEventListener("input",update);
   form.addEventListener("change",update);
-  form.addEventListener("reset",()=>queueMicrotask(update));
+  form.addEventListener("reset",event=>{event.preventDefault();form.elements.search.value="";form.elements.difficulty.value="";update()});
   update();
 }
 if(typeof module!=="undefined")module.exports={matchesBoss,selectTier,renderTier,encounterHTML,createEncounterLoader,safeSource};

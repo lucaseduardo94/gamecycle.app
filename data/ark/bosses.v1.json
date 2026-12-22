@@ -40,6 +40,16 @@
           "license": "CC BY-NC-SA (reference only; no text or assets reused)",
           "commercialUse": "no",
           "notes": "ASA Element amounts cross-check; no article text or assets imported."
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
+          "author": "Gamers.Wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki / author",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Cross-check of all Island entry levels, artifacts and tribute quantities, and qualitative creature roles. Original editorial setup; not an in-game test."
         }
       ],
       "type": "boss",
@@ -72,7 +82,47 @@
             "Tek Replicator",
             "Tek Foundation"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Megatherium team",
+              "reason": "Spider summons allow Megatheriums to activate an insect-kill combat buff.",
+              "creatures": [
+                {
+                  "name": "Megatherium",
+                  "role": "Main damage; use summons to activate the buff."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Keep the team together and manage the summons; stronger saddles and breeding matter at higher tiers."
+            },
+            {
+              "name": "Rex team",
+              "reason": "Reuses a conventional boss army without relying on insect kills.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main melee damage and durability."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "No insect-kill synergy; evaluate your actual damage and endurance."
+            }
+          ]
         },
         {
           "name": "Beta",
@@ -116,7 +166,47 @@
           "tekgrams": [
             "Tek Boots"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Megatherium team",
+              "reason": "Spider summons allow Megatheriums to activate an insect-kill combat buff.",
+              "creatures": [
+                {
+                  "name": "Megatherium",
+                  "role": "Main damage; use summons to activate the buff."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Keep the team together and manage the summons; stronger saddles and breeding matter at higher tiers."
+            },
+            {
+              "name": "Rex team",
+              "reason": "Reuses a conventional boss army without relying on insect kills.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main melee damage and durability."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "No insect-kill synergy; evaluate your actual damage and endurance."
+            }
+          ]
         },
         {
           "name": "Alpha",
@@ -162,7 +252,47 @@
             "Tek Turret",
             "Mosasaur Tek Saddle"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Megatherium team",
+              "reason": "Spider summons allow Megatheriums to activate an insect-kill combat buff.",
+              "creatures": [
+                {
+                  "name": "Megatherium",
+                  "role": "Main damage; use summons to activate the buff."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Keep the team together and manage the summons; stronger saddles and breeding matter at higher tiers."
+            },
+            {
+              "name": "Rex team",
+              "reason": "Reuses a conventional boss army without relying on insect kills.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main melee damage and durability."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "No insect-kill synergy; evaluate your actual damage and endurance."
+            }
+          ]
         }
       ]
     },
@@ -203,6 +333,16 @@
           "license": "CC BY-NC-SA (reference only; no text or assets reused)",
           "commercialUse": "no",
           "notes": "ASA Element amounts cross-check; no article text or assets imported."
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
+          "author": "Gamers.Wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki / author",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Cross-check of all Island entry levels, artifacts and tribute quantities, and qualitative creature roles. Original editorial setup; not an in-game test."
         }
       ],
       "type": "boss",
@@ -236,7 +376,43 @@
             "Tek Replicator",
             "Tek Doors & Windows"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Rex team",
+              "reason": "A durable melee lineup works well when kept on stable ground.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main damage and frontline."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Fight away from the lethal drop; account for cold and rock knockback."
+            },
+            {
+              "name": "Therizinosaur team",
+              "reason": "A mobile alternative with cake-based recovery.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage; carry Sweet Vegetable Cakes for recovery."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                }
+              ],
+              "conditions": "Keep the group clear of the pit and control movement."
+            }
+          ]
         },
         {
           "name": "Beta",
@@ -286,7 +462,43 @@
             "Tek Rifle",
             "Tek Trough"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Rex team",
+              "reason": "A durable melee lineup works well when kept on stable ground.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main damage and frontline."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Fight away from the lethal drop; account for cold and rock knockback."
+            },
+            {
+              "name": "Therizinosaur team",
+              "reason": "A mobile alternative with cake-based recovery.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage; carry Sweet Vegetable Cakes for recovery."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                }
+              ],
+              "conditions": "Keep the group clear of the pit and control movement."
+            }
+          ]
         },
         {
           "name": "Alpha",
@@ -336,7 +548,43 @@
             "Tek Grenade",
             "Tek Large Wall"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Rex team",
+              "reason": "A durable melee lineup works well when kept on stable ground.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main damage and frontline."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Fight away from the lethal drop; account for cold and rock knockback."
+            },
+            {
+              "name": "Therizinosaur team",
+              "reason": "A mobile alternative with cake-based recovery.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage; carry Sweet Vegetable Cakes for recovery."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                }
+              ],
+              "conditions": "Keep the group clear of the pit and control movement."
+            }
+          ]
         }
       ]
     },
@@ -377,6 +625,16 @@
           "license": "CC BY-NC-SA (reference only; no text or assets reused)",
           "commercialUse": "no",
           "notes": "ASA Element amounts cross-check; no article text or assets imported."
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
+          "author": "Gamers.Wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki / author",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Cross-check of all Island entry levels, artifacts and tribute quantities, and qualitative creature roles. Original editorial setup; not an in-game test."
         }
       ],
       "type": "boss",
@@ -416,7 +674,47 @@
             "Megalodon Tek Saddle",
             "Tek Behemoth Gate"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Therizinosaur team",
+              "reason": "Cake healing provides sustain against repeated percentage-based breath damage.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage with Sweet Vegetable Cakes in inventory."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Cakes do not cancel the breath. Avoid lava and fire, and protect riders from flying adds."
+            },
+            {
+              "name": "Rex team (Gamma/Beta alternative)",
+              "reason": "Existing strong Rex lines may be usable on lower difficulties.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main damage."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Percentage-based breath remains a risk; not the default recommendation for Alpha."
+            }
+          ]
         },
         {
           "name": "Beta",
@@ -473,7 +771,47 @@
             "Tek Forcefield",
             "Tek Dedicated Storage"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Therizinosaur team",
+              "reason": "Cake healing provides sustain against repeated percentage-based breath damage.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage with Sweet Vegetable Cakes in inventory."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Cakes do not cancel the breath. Avoid lava and fire, and protect riders from flying adds."
+            },
+            {
+              "name": "Rex team (Gamma/Beta alternative)",
+              "reason": "Existing strong Rex lines may be usable on lower difficulties.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main damage."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Percentage-based breath remains a risk; not the default recommendation for Alpha."
+            }
+          ]
         },
         {
           "name": "Alpha",
@@ -531,7 +869,28 @@
             "Tek Cloning Chamber",
             "Tek Chestpiece"
           ],
-          "ascensionLevels": 0
+          "ascensionLevels": 0,
+          "recommendedSetups": [
+            {
+              "name": "Therizinosaur team",
+              "reason": "Cake healing provides sustain against repeated percentage-based breath damage.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage with Sweet Vegetable Cakes in inventory."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Cakes do not cancel the breath. Avoid lava and fire, and protect riders from flying adds."
+            }
+          ]
         }
       ]
     },
@@ -562,6 +921,26 @@
           "license": "Not established; factual reference only",
           "commercialUse": "pending",
           "notes": "Independent cross-check of minimum levels, artifacts, creature drops and cave access."
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
+          "author": "Gamers.Wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki / author",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending",
+          "notes": "Cross-check of all Island entry levels, artifacts and tribute quantities, and qualitative creature roles. Original editorial setup; not an in-game test."
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Tek_Cave",
+          "author": "ARK Community Wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA; factual reference only",
+          "commercialUse": "no",
+          "notes": "Cave turning, restrictions and hazards; no copied prose."
         }
       ],
       "type": "boss",
@@ -590,7 +969,47 @@
             "Ascension and implant upgrade"
           ],
           "tekgrams": [],
-          "ascensionLevels": 5
+          "ascensionLevels": 5,
+          "recommendedSetups": [
+            {
+              "name": "Therizinosaur team",
+              "reason": "Compact turning and cake recovery suit both the cave and the changing boss forms.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage; carry cakes and guide through narrow turns."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold."
+            },
+            {
+              "name": "Rex team",
+              "reason": "A high-damage alternative for tribes with an established line.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main damage; slower to maneuver through narrow bends."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully."
+            }
+          ]
         },
         {
           "name": "Beta",
@@ -626,7 +1045,47 @@
             "Ascension and implant upgrade"
           ],
           "tekgrams": [],
-          "ascensionLevels": 10
+          "ascensionLevels": 10,
+          "recommendedSetups": [
+            {
+              "name": "Therizinosaur team",
+              "reason": "Compact turning and cake recovery suit both the cave and the changing boss forms.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage; carry cakes and guide through narrow turns."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold."
+            },
+            {
+              "name": "Rex team",
+              "reason": "A high-damage alternative for tribes with an established line.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main damage; slower to maneuver through narrow bends."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully."
+            }
+          ]
         },
         {
           "name": "Alpha",
@@ -680,7 +1139,47 @@
           "tekgrams": [
             "Tek Binoculars"
           ],
-          "ascensionLevels": 15
+          "ascensionLevels": 15,
+          "recommendedSetups": [
+            {
+              "name": "Therizinosaur team",
+              "reason": "Compact turning and cake recovery suit both the cave and the changing boss forms.",
+              "creatures": [
+                {
+                  "name": "Therizinosaur",
+                  "role": "Main damage; carry cakes and guide through narrow turns."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold."
+            },
+            {
+              "name": "Rex team",
+              "reason": "A high-damage alternative for tribes with an established line.",
+              "creatures": [
+                {
+                  "name": "Rex",
+                  "role": "Main damage; slower to maneuver through narrow bends."
+                },
+                {
+                  "name": "Yutyrannus",
+                  "role": "Rider-managed courage support for the fighting group."
+                },
+                {
+                  "name": "Daeodon (optional)",
+                  "role": "Healing support; bring enough food and assign a rider if used."
+                }
+              ],
+              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully."
+            }
+          ]
         }
       ]
     },

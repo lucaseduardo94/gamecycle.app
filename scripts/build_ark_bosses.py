@@ -58,7 +58,7 @@ def detail(r):
     body+='</div><section class="tool-card boss-sources"><h2>Sources &amp; review</h2><p>Factual references, not reproduced guides. Selected unlocks are not exhaustive; higher tiers generally include lower-tier unlocks. Verify the current official-server terminal; rewards and access may change.</p><ul>'
     for s in r['sources']:
         body+=f'<li><a href="{E(s["url"])}" rel="noopener noreferrer">{E(s["author"])} — {E(s["url"].split("/")[-2] if s["url"].endswith("/") else s["url"].split("/")[-1])}</a><p>Accessed {E(s["accessedAt"])} · {E(s["method"])} · Commercial reuse: {E(s["commercialUse"])}</p><p>{E(s.get("notes",""))}</p></li>'
-    body+='</ul></section><p class="stage-note">Recommended setups and personal progression are planned for the next stage.</p>'
+    body+=f'</ul></section><p class="stage-note"><a href="{map_filename(r['map'])}">Open the map encounters for recommended setups and personal checklists.</a></p>'
     return shell(r['name'],(map_filename(r['map']),E(r['map'])),r['map']+' — access, requirements and rewards by difficulty.',body)
 def generate():
     records=json.loads(DATA.read_text())['records']
@@ -80,7 +80,7 @@ def generate():
             badges=''.join(f'<span class="tier-tag {d["name"].lower()}">{E(d["name"] if d["name"]!="Other" else "Single encounter")}</span>' for d in r['difficulties'])
             body+=f'<details class="encounter" data-boss="{E(r["name"])}" data-id="{E(r["id"])}" data-map="{E(m)}" data-difficulties="{E(ds)}"><summary><span><strong>{E(r["name"])}</strong><span class="tier-tags">{badges}</span></span></summary><div class="encounter-body"><p class="encounter-status" role="status"></p><div data-encounter-content></div><a class="detail-fallback" href="{filename(r)}">Open full requirements page →</a></div></details>'
         body+='</section>'
-        result[map_filename(m)]=shell(m,('ark-bosses.html','All maps'),'Select an encounter to expand its requirements.',body,'<script src="ark-bosses.js" defer></script>',cover=map_cover(m))
+        result[map_filename(m)]=shell(m,('ark-bosses.html','All maps'),'Select an encounter to expand its requirements.',body,'<script src="ark-prep.js" defer></script><script src="ark-bosses.js" defer></script>',cover=map_cover(m))
     result.update({filename(r):detail(r) for r in records})
     return result
 
