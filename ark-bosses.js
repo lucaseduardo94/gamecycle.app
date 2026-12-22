@@ -24,7 +24,7 @@ function renderTier(record,tier) {
   return '<dl class="boss-stats"><div><dt>Minimum survivor level</dt><dd>'+esc(d.minimumSurvivorLevel ?? "Not confirmed")+'</dd></div><div><dt>Ascension cap</dt><dd>'+esc(asc)+'</dd></div></dl>'+
     (d.requirements ? panel("Additional requirements",list(d.requirements,"No additional documented requirements.")) : '')+
     '<div class="encounter-panels">'+panel("Artifacts",list(d.artifacts,"No item requirement listed.",record.map))+
-    panel("Tributes",list(d.tributes,"No item requirement listed.",record.map))+
+    panel("Tributes",list(d.tributes,"No item requirement listed."))+
     panel("Rewards (selected)",list(d.rewards,"No selected rewards documented."))+
     panel("Tekgrams (selected)",list(d.tekgrams,"No additional entries documented."))+'</div><div data-preparation></div>';
 }

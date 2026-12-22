@@ -68,6 +68,15 @@ class Bosses(unittest.TestCase):
                 if "tributes" not in d:
                     self.assertIn("Not confirmed yet.",detail)
 
+    def test_overseer_cave_setup_and_cover(self):
+        record=next(r for r in records if r["id"]=="island-overseer")
+        for tier in record["difficulties"]:
+            for setup in tier["recommendedSetups"]:
+                self.assertTrue(any("Carcharodontosaurus / Giganotosaurus" in c["name"] for c in setup["creatures"]))
+                self.assertIn("do not plan to teleport",setup["conditions"])
+        self.assertIn("overseer-cover",builder.boss_cover(record))
+        self.assertLess((ROOT/"assets/ark/overseer-concept.webp").stat().st_size,100000)
+
     def test_ascension_known_values(self):
         by_id={r["id"]:r for r in records}
         self.assertEqual([d["ascensionLevels"] for d in by_id["island-overseer"]["difficulties"]],[5,10,15])

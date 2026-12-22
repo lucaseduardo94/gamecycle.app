@@ -941,6 +941,16 @@
           "license": "CC BY-NC-SA; factual reference only",
           "commercialUse": "no",
           "notes": "Cave turning, restrictions and hazards; no copied prose."
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/Overseer_Arena",
+          "author": "ARK Community Wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "Factual reference only",
+          "commercialUse": "pending",
+          "notes": "Arena eligibility is separate from Tek Cave passage; Carcharodontosaurus is excluded."
         }
       ],
       "type": "boss",
@@ -986,9 +996,13 @@
                 {
                   "name": "Daeodon (optional)",
                   "role": "Healing support; bring enough food and assign a rider if used."
+                },
+                {
+                  "name": "Carcharodontosaurus / Giganotosaurus (optional, Tek Cave only)",
+                  "role": "Clear hostile creatures before the arena. Prefer a Carcha if it fits; Giga access is conditional on server rules and entrance restrictions."
                 }
               ],
-              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold."
+              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold. Keep the cave-clearing mount separate from the arena team: do not plan to teleport a Giga or Carcha into the final fight. Verify access and recovery arrangements on your server before entry."
             },
             {
               "name": "Rex team",
@@ -1005,9 +1019,13 @@
                 {
                   "name": "Daeodon (optional)",
                   "role": "Healing support; bring enough food and assign a rider if used."
+                },
+                {
+                  "name": "Carcharodontosaurus / Giganotosaurus (optional, Tek Cave only)",
+                  "role": "Clear hostile creatures before the arena. Prefer a Carcha if it fits; Giga access is conditional on server rules and entrance restrictions."
                 }
               ],
-              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully."
+              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully. Keep the cave-clearing mount separate from the arena team: do not plan to teleport a Giga or Carcha into the final fight. Verify access and recovery arrangements on your server before entry."
             }
           ]
         },
@@ -1062,9 +1080,13 @@
                 {
                   "name": "Daeodon (optional)",
                   "role": "Healing support; bring enough food and assign a rider if used."
+                },
+                {
+                  "name": "Carcharodontosaurus / Giganotosaurus (optional, Tek Cave only)",
+                  "role": "Clear hostile creatures before the arena. Prefer a Carcha if it fits; Giga access is conditional on server rules and entrance restrictions."
                 }
               ],
-              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold."
+              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold. Keep the cave-clearing mount separate from the arena team: do not plan to teleport a Giga or Carcha into the final fight. Verify access and recovery arrangements on your server before entry."
             },
             {
               "name": "Rex team",
@@ -1081,9 +1103,13 @@
                 {
                   "name": "Daeodon (optional)",
                   "role": "Healing support; bring enough food and assign a rider if used."
+                },
+                {
+                  "name": "Carcharodontosaurus / Giganotosaurus (optional, Tek Cave only)",
+                  "role": "Clear hostile creatures before the arena. Prefer a Carcha if it fits; Giga access is conditional on server rules and entrance restrictions."
                 }
               ],
-              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully."
+              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully. Keep the cave-clearing mount separate from the arena team: do not plan to teleport a Giga or Carcha into the final fight. Verify access and recovery arrangements on your server before entry."
             }
           ]
         },
@@ -1156,9 +1182,13 @@
                 {
                   "name": "Daeodon (optional)",
                   "role": "Healing support; bring enough food and assign a rider if used."
+                },
+                {
+                  "name": "Carcharodontosaurus / Giganotosaurus (optional, Tek Cave only)",
+                  "role": "Clear hostile creatures before the arena. Prefer a Carcha if it fits; Giga access is conditional on server rules and entrance restrictions."
                 }
               ],
-              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold."
+              "conditions": "Plan the cave separately; confirm which tames can teleport, and prepare for heat and cold. Keep the cave-clearing mount separate from the arena team: do not plan to teleport a Giga or Carcha into the final fight. Verify access and recovery arrangements on your server before entry."
             },
             {
               "name": "Rex team",
@@ -1175,9 +1205,13 @@
                 {
                   "name": "Daeodon (optional)",
                   "role": "Healing support; bring enough food and assign a rider if used."
+                },
+                {
+                  "name": "Carcharodontosaurus / Giganotosaurus (optional, Tek Cave only)",
+                  "role": "Clear hostile creatures before the arena. Prefer a Carcha if it fits; Giga access is conditional on server rules and entrance restrictions."
                 }
               ],
-              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully."
+              "conditions": "Cave lava and Dragon form increase risk. Confirm teleport eligibility and control the group carefully. Keep the cave-clearing mount separate from the arena team: do not plan to teleport a Giga or Carcha into the final fight. Verify access and recovery arrangements on your server before entry."
             }
           ]
         }

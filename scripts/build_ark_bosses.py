@@ -14,12 +14,13 @@ def map_cover(name):
     return f'<span class="map-cover map-{map_slug(name)}" aria-hidden="true"><span>{E(name)}</span></span>'
 BOSS_COVERS={'island-broodmother': 'a-0', 'island-megapithecus': 'a-1', 'island-dragon': 'a-2', 'island-overseer': 'a-3', 'scorched-manticore': 'a-4', 'aberration-rockwell': 'a-5', 'extinction-desert-titan': 'a-6', 'extinction-forest-titan': 'a-7', 'extinction-ice-titan': 'a-8', 'extinction-king-titan': 'a-9', 'ragnarok-iceworm-queen': 'a-10', 'ragnarok-lava-elemental': 'a-11', 'ragnarok-spirit-pair': 'a-12', 'astraeos-shallocis': 'a-13', 'astraeos-manticore': 'a-4', 'astraeos-natrix': 'b-0', 'astraeos-thodes': 'b-1', 'astraeos-hydraskos': 'b-2', 'astraeos-erymanthian-kalydonios': 'b-3', 'astraeos-colossus': 'b-4', 'astraeos-kroaratos': 'b-5', 'ragnarok-nunatak': 'b-6', 'valguero-grendel': 'b-7', 'genesis1-moeder': 'b-8', 'genesis1-master-controller': 'b-9', 'lost-colony-royals': 'b-10', 'center-arena': 'b-11', 'astraeos-abyssalus': 'b-12', 'dragontopia-drathorak': 'b-13', 'astraeos-thanatos': 'b-14', 'astraeos-minotarchos': 'b-15'}
 def boss_cover(record, hero=False):
+    if record["id"]=="island-overseer":return f'<span class="boss-cover overseer-cover{" boss-hero-cover" if hero else ""}" aria-hidden="true"></span>'
     tile=BOSS_COVERS.get(record["id"])
     if tile is None:return ""
     atlas,index=tile.split("-")
     return f'<span class="boss-cover atlas-{atlas} tile-{index}{" boss-hero-cover" if hero else ""}" aria-hidden="true"></span>'
 def shell(title,crumb,subtitle,body,script='',active='Bosses',cover=''):
-    nav=''.join(f'<a href="{href}"'+(' aria-current="page"' if label==active else '')+f'>{E(label)}</a>' for label,href in [('Overview','ark.html'),('Bosses','ark-bosses.html'),('Leveling Calculator','ark-leveling.html'),('Server Browser','ark-servers.html'),('Maps & Resources','ark-resources.html')])
+    nav=''.join(f'<a href="{href}"'+(' aria-current="page"' if label==active else '')+f'>{E(label)}</a>' for label,href in [('Overview','ark.html'),('Bosses','ark-bosses.html'),('Leveling Calculator','ark-leveling.html'),('Server Browser','ark-servers.html'),('Maps & Artifacts','ark-resources.html')])
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -67,7 +68,7 @@ def detail(r):
         body+=f'<article class="tool-card tier-card {name.lower()}" id="{name.lower()}"><h2>{E(name if name!="Other" else "Single encounter")}</h2><dl class="boss-stats"><div><dt>Minimum survivor level</dt><dd>{level}</dd></div><div><dt>Ascension cap</dt><dd>{asc_text}</dd></div></dl>'
         if 'requirements' in d:body+='<h3>Additional requirements</h3>'+listfield(d,'requirements')
         for label,key in [('Artifacts','artifacts'),('Tributes','tributes'),('Rewards (selected)','rewards'),('Tekgrams (selected)','tekgrams')]:
-            body+=f'<h3>{label}</h3>'+listfield(d,key,key in ('artifacts','tributes'),r['map'])
+            body+=f'<h3>{label}</h3>'+listfield(d,key,key in ('artifacts','tributes'),r['map'] if key=="artifacts" else None)
         body+='</article>'
     body+='</div><section class="tool-card boss-sources"><h2>Sources &amp; review</h2><p>Factual references, not reproduced guides. Selected unlocks are not exhaustive; higher tiers generally include lower-tier unlocks. Verify the current official-server terminal; rewards and access may change.</p><ul>'
     for s in r['sources']:

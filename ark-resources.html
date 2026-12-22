@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Discover resources, artifacts and points of interest by map.">
-  <title>Maps &amp; Resources | ARK Companion — GameCycle</title>
+  <meta name="description" content="Find artifact caves by map, track your collection and open full interactive maps.">
+  <title>Maps &amp; Artifacts | ARK Companion — GameCycle</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="gamecycle.css">
   <link rel="stylesheet" href="ark-companion.css">
@@ -21,34 +21,35 @@
 <main class="ark-main">
   <div class="wrap">
     <a class="crumb" href="ark.html">← ARK Companion</a>
-    <section class="ark-hero"><div><p class="game-name">ARK: Survival Ascended</p><h1>Maps &amp; Resources</h1><p class="lead">Discover resources, artifacts and points of interest by map.</p></div></section>
+    <section class="ark-hero"><div><p class="game-name">ARK: Survival Ascended</p><h1>Maps &amp; Artifacts</h1><p class="lead">Find artifact caves by map, track your collection and open full interactive maps.</p></div></section>
     <nav class="ark-nav" aria-label="ARK companion"><a href="ark.html">Overview</a>
 <a href="ark-bosses.html">Bosses</a>
 <a href="ark-leveling.html">Leveling Calculator</a>
 <a href="ark-servers.html">Server Browser</a>
-<a href="ark-resources.html" aria-current="page">Maps &amp; Resources</a></nav>
-    <section class="availability compact"><h2>Resource finder</h2><p>Explore approximate farming areas and documented artifact cave entrances. Pilot: The Island.</p></section>
+<a href="ark-resources.html" aria-current="page">Maps &amp; Artifacts</a></nav>
+    <section class="availability compact"><h2>Artifact finder</h2><p>Find documented artifact cave entrances; The Island is the first catalog.</p></section>
     <form id="resource-filters" class="resource-filters" hidden>
       <label>Map<select name="map"><option>The Island</option><option>Scorched Earth</option><option>Aberration</option><option>The Center</option><option>Extinction</option><option>Ragnarok</option><option>Valguero</option><option>Astraeos</option><option>Genesis Part 1</option><option>Lost Colony</option><option>Dragontopia</option></select></label>
-      <label>Resource<select name="resource"><option value="">All resources</option></select></label>
-      <label>Search<input type="search" name="search" placeholder="Artifact, tribute, material…" maxlength="120"></label>
+      <label>Artifact<select name="resource"><option value="">All artifacts</option></select></label>
+      <label>Search<input type="search" name="search" placeholder="Artifact name…" maxlength="120"></label>
       <label class="resource-saved"><input type="checkbox" name="saved"> Favorites only</label>
       <button type="reset">Clear</button>
     </form>
-    <p id="resource-status" role="status">Loading resource catalog…</p>
+    <p id="resource-status" role="status">Loading artifact catalog…</p>
     <noscript><p>JavaScript is required for interactive map filters. <a href="data/ark/resources.v1.json">View the reference catalog</a>.</p></noscript>
     <div id="resource-view" class="resource-layout" hidden>
-      <section class="tool-card resource-map-card"><h2>GPS reference grid</h2><p>Original 0–100 coordinate grid. No game terrain or coastline reproduced.</p>
-        <div class="resource-map" id="resource-map" aria-label="In-game latitude and longitude grid">
-          <div class="resource-grid" id="resource-grid">
-            <div class="grid-north" aria-hidden="true">N ↑</div>
-          </div>
-          <div class="resource-axis-x" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100</span></div>
-          <div class="resource-axis-y" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100</span></div>
+      <section class="tool-card resource-map-card"><h2>Full map</h2>
+        <p><a class="map-external" id="artifact-external" href="https://cynickalsoftware.com/asa-spawn-map-the-island.html" target="_blank" rel="noopener noreferrer">Open full interactive map ↗</a></p>
+        <p>External map by CyNickal Software. Open its artifact markers to locate each artifact.</p>
+        <details class="map-local"><summary>Circle locations on your own in-game map</summary>
+          <p>Choose your own screenshot, cropped exactly to the full GPS extent (0–100 on both axes). It stays in your browser and is cleared on reload or map change. No image is uploaded to GameCycle.</p>
+          <label>Map image <input id="artifact-image" type="file" accept="image/png,image/jpeg,image/webp"></label>
+          <p id="artifact-image-status" role="status">No local image selected.</p>
+        </details>
+        <div class="resource-map" id="resource-map" hidden aria-label="Artifact cave entrances on your chosen map">
+          <div class="resource-grid" id="resource-grid"><img id="artifact-base" alt="Your full in-game map"></div>
         </div>
-        <div class="resource-axis-label">Longitude → · Latitude ↓</div>
-        <div class="resource-legend"><span><i class="zone-key"></i> Approximate farm zone</span><span><i class="point-key"></i> Cave entrance</span></div>
-        <p class="resource-note">Circle size is illustrative, not a measured radius. Markers are not live spawn data.</p>
+        <p class="resource-note">Circles mark cave entrances, not underground artifact pedestals. GPS references are approximate; verify in game.</p>
       </section>
       <section class="tool-card resource-results"><h2>Locations</h2><div id="resource-list"></div><div id="resource-detail" hidden></div></section>
     </div>

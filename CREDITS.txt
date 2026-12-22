@@ -31,3 +31,5 @@ Mapping: scripts/build_ark_bosses.py (Manticore shared across two encounters).
 The ARK-related names and IP remain the publisher's; commercial permission for
 the companion and its imagery/data is pending. No claim of exclusive copyright
 in AI-generated images or blanket authorization for commercial use.
+
+assets/ark/overseer-concept.webp: original AI-generated geometric sci-fi concept art for GameCycle, not an official ARK asset. December 2026.

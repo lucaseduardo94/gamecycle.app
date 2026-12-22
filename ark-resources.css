@@ -17,3 +17,15 @@
 #resource-detail{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);overflow-wrap:anywhere}#resource-detail h3{margin:0 0 8px}#resource-detail p{margin:8px 0;color:var(--muted);font-size:14px}#resource-detail ul{padding-left:18px}#resource-detail a{color:var(--lavender)}.resource-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.resource-actions button{border:1px solid #594578;background:#241c34;color:#f5f3ff;padding:8px 12px;min-height:40px;border-radius:8px;cursor:pointer}.resource-actions button[aria-pressed=true]{border-color:#47c7b7;color:#b3f6e9}.resource-result:focus-visible,.resource-marker:focus-visible{outline:3px solid white;outline-offset:3px}
 .resource-source summary{cursor:pointer;color:var(--lavender)}
 @media(max-width:900px){.resource-filters{grid-template-columns:1fr 1fr}.resource-layout{grid-template-columns:1fr}.resource-map-card{max-width:650px;width:100%;box-sizing:border-box}}@media(max-width:420px){.resource-filters{grid-template-columns:1fr}.resource-map-card,.resource-results{padding:12px}.resource-marker.cave{width:24px;height:24px}}
+/* Never display pins on an empty grid. Image chosen locally by the player. */
+.resource-map[hidden]{display:none}
+.resource-map{padding:0;margin:14px 0}
+.resource-grid{aspect-ratio:auto;background:none;border:0;overflow:visible}
+.resource-grid>img{display:block;width:100%;height:auto;border-radius:8px}
+.resource-marker.cave{width:36px;height:36px;background:#17122155;color:transparent;border:3px solid #f8e66e;box-shadow:0 0 0 2px #161221b0}
+.resource-marker[aria-pressed=true]{border-color:#51f2d5;background:#51f2d544;outline:2px solid #fff;outline-offset:2px}
+.map-external{display:inline-block;border:1px solid #7562a0;border-radius:8px;padding:12px;color:#eee7ff;font-weight:700;text-decoration:none}
+.map-local{margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.map-local summary{cursor:pointer;color:var(--lavender);font-weight:600}
+.map-local label{display:grid;gap:8px;font-size:13px}
+.map-local input{max-width:100%;color:var(--muted);font-size:13px}

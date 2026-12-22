@@ -173,3 +173,4 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);fo
 .boss-cover.tile-15{background-position:100.000000% 100.000000%}
 
 .resource-lookup{color:var(--lavender);text-decoration:underline;text-underline-offset:3px}
+.boss-cover.overseer-cover{background-image:url(assets/ark/overseer-concept.webp);background-size:cover;background-position:center}

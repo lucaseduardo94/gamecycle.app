@@ -4,7 +4,7 @@ const KEY="gamecycle.ark.resources.v1";
 const idOK=id=>typeof id==="string"&&/^[a-z0-9-]{1,100}$/.test(id);
 const safeUrl=value=>{try{const u=new URL(value);return u.protocol==="https:"?u.href:null}catch{return null}};
 const coordinateOK=c=>c&&Number.isFinite(c.lat)&&Number.isFinite(c.lon)&&c.lat>=0&&c.lat<=100&&c.lon>=0&&c.lon<=100;
-function points(r){return r.reviewStatus==="verified"&&Array.isArray(r.coordinates)&&["cave-entrance","approximate-farm-area"].includes(r.locationKind)?r.coordinates.filter(coordinateOK):[]}
+function points(r){return r.reviewStatus==="verified"&&Array.isArray(r.coordinates)&&r.category==="artifact"&&r.locationKind==="cave-entrance"?r.coordinates.filter(coordinateOK):[]}
 function matches(r,map,resource,q,saved,flags){
  return r.map===map&&(!resource||r.id===resource)&&(!saved||flags[r.id]?.saved)&&q.toLowerCase().trim().split(/\s+/).filter(Boolean).every(t=>(r.name+" "+(r.guide||"")).toLowerCase().includes(t));
 }
@@ -15,14 +15,18 @@ function init(doc,fetcher,storage){
  if(!form)return;
  let rows=[],flags=readState(storage),selected=null,selectedPoint=0,storageFailed=false;
  const el=(tag,cls,txt)=>{const n=doc.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n};
+ const imageInput=$("artifact-image"),baseImage=$("artifact-base"),mapBox=$("resource-map"),imageStatus=$("artifact-image-status");
+ let imageUrl=null,imageGeneration=0;
+ function clearImage(){imageGeneration++;if(imageUrl)URL.revokeObjectURL(imageUrl);imageUrl=null;baseImage.removeAttribute("src");imageInput.value="";mapBox.hidden=true;imageStatus.textContent="No local image selected.";}
+ imageInput.addEventListener("change",()=>{const file=imageInput.files[0];clearImage();if(!file)return;if(!["image/png","image/jpeg","image/webp"].includes(file.type)||file.size>15*1024*1024){imageStatus.textContent="Choose a PNG, JPEG or WebP image up to 15 MB.";render();return;}const generation=imageGeneration;imageUrl=URL.createObjectURL(file);baseImage.onload=()=>{if(generation!==imageGeneration)return;mapBox.hidden=false;imageStatus.textContent="Map loaded locally. Check alignment against the GPS axes.";render()};baseImage.onerror=()=>{if(generation!==imageGeneration)return;clearImage();imageStatus.textContent="Image could not be opened.";render()};baseImage.src=imageUrl;});
  const maps=[...form.elements.map.options].map(o=>o.value);
- const validRecord=r=>r&&idOK(r.id)&&typeof r.name==="string"&&maps.includes(r.map)&&["material","artifact","cave","point-of-interest","farming-route"].includes(r.category)&&Array.isArray(r.coordinates)&&Array.isArray(r.sources);
+ const validRecord=r=>r&&idOK(r.id)&&typeof r.name==="string"&&maps.includes(r.map)&&r.category==="artifact"&&Array.isArray(r.coordinates)&&Array.isArray(r.sources);
  const params=new URLSearchParams(location.search);
  const selection=()=>form.elements.resource.value;
  function options(defaultId=""){
-   const dropdown=form.elements.resource;dropdown.replaceChildren(el("option","", "All resources"));dropdown.firstChild.value="";
-   for(const category of ["material","artifact","cave","point-of-interest","farming-route"]){
-     const group=el("optgroup");group.label=category==="material"?"Materials":category==="artifact"?"Artifacts":category;
+   const dropdown=form.elements.resource;dropdown.replaceChildren(el("option","", "All artifacts"));dropdown.firstChild.value="";
+   for(const category of ["artifact"]){
+     const group=el("optgroup");group.label="Artifacts";
      for(const r of rows.filter(r=>r.map===form.elements.map.value&&r.category===category)){const o=el("option","",r.name);o.value=r.id;group.append(o)}
      if(group.children.length)dropdown.append(group);
    }
@@ -44,40 +48,39 @@ function init(doc,fetcher,storage){
    for(const s of r.sources){const p=el("p"),u=safeUrl(s.url);if(u){const a=el("a","",s.author);a.href=u;a.target="_blank";a.rel="noopener noreferrer";p.append(a)}else p.textContent=s.author||"Reference";p.append(doc.createTextNode(" — "+(s.notes||"")+" · Commercial reuse: "+(s.commercialUse||"pending")));source.append(p)}detail.append(source);
  }
  function render(){
-   const map=form.elements.map.value,q=form.elements.search.value,items=rows.filter(r=>matches(r,map,selection(),q,form.elements.saved.checked,flags));
+   const map=form.elements.map.value; $("artifact-external").href=map==="The Island"?"https://cynickalsoftware.com/asa-spawn-map-the-island.html":"https://cynickalsoftware.com/asa-spawn-map.html";const q=form.elements.search.value,items=rows.filter(r=>matches(r,map,selection(),q,form.elements.saved.checked,flags));
    const known=rows.some(r=>r.map===map);
    const count=items.reduce((n,r)=>n+points(r).length,0);
-   status.textContent=!known?"No documented locations for this map yet.":!items.length?"No documented location matches this search. Tribute farming locations may not be researched yet.":items.length+" resource"+(items.length===1?"":"s")+" · "+count+" plotted location"+(count===1?"":"s")+".";
+   status.textContent=!known?"No documented locations for this map yet.":!items.length?"No documented location matches this search.":items.length+" artifact"+(items.length===1?"":"s")+" · "+count+" documented entrance"+(count===1?"":"s")+".";
    list.replaceChildren();grid.querySelectorAll(".resource-marker").forEach(n=>n.remove());
    if(!items.some(r=>r.id===selected)){selected=items[0]?.id||null;selectedPoint=0}
    for(const r of items){
      const coords=points(r),b=el("button","resource-result",r.name);b.type="button";b.dataset.resource=r.id;b.setAttribute("aria-pressed",String(selected===r.id));b.append(el("small","",(coords.length?coords.map(c=>c.lat+" / "+c.lon).join(" · "):"Location under review")+(flags[r.id]?.saved?" · Favorite":"")+(flags[r.id]?.collected?" · Collected":"")));b.addEventListener("click",()=>{select(r);list.querySelector('[data-resource="'+r.id+'"]')?.focus()});list.append(b);
      coords.forEach((c,i)=>{
-       // Only render the selected material's zone if several materials overlap; all artifact points remain visible.
-       if(r.category==="material"&&selected!==r.id&&items.some(x=>x.category==="material"&&x.id===selected))return;
-       const b=el("button","resource-marker "+(r.locationKind==="cave-entrance"?"cave":"zone"),r.locationKind==="cave-entrance"?r.name.split(" ").at(-1)[0]:"");
+       if($("resource-map").hidden)return;
+       const b=el("button","resource-marker "+("cave"),r.name.split(" ").at(-1)[0]);
        b.type="button";b.dataset.point=r.id+"-"+i;b.style.left=c.lon+"%";b.style.top=c.lat+"%";b.setAttribute("aria-label",r.name+" at latitude "+c.lat+", longitude "+c.lon);b.title=r.name+" · "+c.lat+" / "+c.lon;b.setAttribute("aria-pressed",String(selected===r.id&&selectedPoint===i));b.addEventListener("click",()=>{select(r,i);grid.querySelector('[data-point="'+r.id+'-'+i+'"]')?.focus()});grid.append(b)
      });
    }
    const r=items.find(r=>r.id===selected);
-   if(r)showDetail(r);else{detail.hidden=true;detail.replaceChildren();list.append(el("p","","No map markers available."))}
-   const actual=grid.querySelectorAll(".resource-marker").length;
-   if(items.length&&actual!==count)status.textContent=items.length+" resources · "+actual+" shown locations (select a material to see its zones).";
+   if(r)showDetail(r);else{detail.hidden=true;detail.replaceChildren();list.append(el("p","","No matching artifacts available."))}
+
+
  }
  form.addEventListener("submit",e=>e.preventDefault());
- form.elements.map.addEventListener("change",()=>{options();selected=null;render()});
+ form.elements.map.addEventListener("change",()=>{clearImage();options();selected=null;render()});
  form.elements.resource.addEventListener("change",()=>{form.elements.search.value="";selected=null;render()});
  form.elements.search.addEventListener("input",()=>{form.elements.resource.value="";selected=null;render()});
  form.elements.saved.addEventListener("change",render);
- form.addEventListener("reset",e=>{e.preventDefault();form.elements.map.value="The Island";form.elements.search.value="";form.elements.saved.checked=false;options("island-metal");selected=null;render()});
+ form.addEventListener("reset",e=>{e.preventDefault();form.elements.map.value="The Island";form.elements.search.value="";form.elements.saved.checked=false;clearImage();options();selected=null;render()});
  fetcher("data/ark/resources.v1.json").then(res=>{if(!res.ok)throw Error();return res.json()}).then(data=>{
    if(data.schemaVersion!==1||data.catalog!=="resources"||!Array.isArray(data.records)||data.records.length>2000||!data.records.every(validRecord))throw Error();
    rows=data.records;
    if(maps.includes(params.get("map")))form.elements.map.value=params.get("map");
    form.elements.search.value=(params.get("q")||"").slice(0,120);
-   options(params.get("q")?"":params.get("resource")||"island-metal");
+   options(params.get("q")?"":params.get("resource")||"");
    form.hidden=false;$("resource-view").hidden=false;render();
- }).catch(()=>{status.textContent="Resource catalog unavailable. Reload to try again."});
+ }).catch(()=>{status.textContent="Artifact catalog unavailable. Reload to try again."});
 }
 if(typeof module!=="undefined")module.exports={points,matches,readState,writeState,safeUrl};
 if(typeof document!=="undefined"){let storage;try{storage=window.localStorage}catch{};init(document,window.fetch.bind(window),storage)}
