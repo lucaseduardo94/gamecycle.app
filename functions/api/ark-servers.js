@@ -72,7 +72,7 @@ export function createHandler({fetcher=fetch,getCache=()=>globalThis.caches?.def
   }
   return async function handle(request,env={}){
     // Explicit opt-in only after source permission / production review. No public preview by default.
-    if(env.ARK_SERVER_BROWSER_ENABLED!=='true')return json({version:1,state:'disabled',message:'Live directory awaiting source authorization.'},503);
+    if(env.ARK_SERVER_BROWSER_ENABLED!=='true'||env.ARK_SOURCE_AUTHORIZED!=='true')return json({version:1,state:'disabled',message:'Live directory awaiting source authorization.'},503);
     const now=clock(),cache=getCache(),key=cacheKey(request),retry=retryKey(request);
     let snapshot=memory;
     try{
