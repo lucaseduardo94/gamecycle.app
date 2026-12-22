@@ -2,5 +2,3061 @@
   "schemaVersion": 1,
   "game": "ARK: Survival Ascended",
   "catalog": "bosses",
-  "records": []
+  "records": [
+    {
+      "id": "island-broodmother",
+      "name": "Broodmother Lysrix",
+      "map": "The Island",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://quietlyascended.com/guides/bosses/broodmother-lysrix-the-island/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
+          "author": "gamers.wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "gamers.wiki",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 30,
+          "artifacts": [
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            }
+          ],
+          "tributes": [],
+          "rewards": [
+            "24 Element"
+          ],
+          "tekgrams": [
+            "Tek Replicator"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 50,
+          "artifacts": [
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 5
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 5
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 5
+            },
+            {
+              "item": "Argentavis Talon",
+              "quantity": 5
+            }
+          ],
+          "rewards": [
+            "68 Element"
+          ],
+          "tekgrams": [
+            "Tek Boots"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 10
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 10
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 10
+            },
+            {
+              "item": "Argentavis Talon",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "178 Element"
+          ],
+          "tekgrams": [
+            "Tek Helmet",
+            "Tek Turret",
+            "Mosasaur Tek Saddle"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "island-megapithecus",
+      "name": "Megapithecus",
+      "map": "The Island",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://quietlyascended.com/guides/bosses/megapithecus-the-island/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
+          "author": "gamers.wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "gamers.wiki",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 45,
+          "artifacts": [
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            }
+          ],
+          "tributes": [],
+          "rewards": [
+            "48 Element"
+          ],
+          "tekgrams": [
+            "Tek Gauntlets",
+            "Tek Replicator",
+            "Tek Doors & Windows"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 65,
+          "artifacts": [
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Megalania Toxin",
+              "quantity": 5
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 5
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 5
+            },
+            {
+              "item": "Therizino Claws",
+              "quantity": 5
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 5
+            }
+          ],
+          "rewards": [
+            "132 Element"
+          ],
+          "tekgrams": [
+            "Tek Generator",
+            "Tek Rifle",
+            "Tek Trough"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 85,
+          "artifacts": [
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Megalania Toxin",
+              "quantity": 10
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 10
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 10
+            },
+            {
+              "item": "Therizino Claws",
+              "quantity": 10
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "264 Element"
+          ],
+          "tekgrams": [
+            "Rex Tek Saddle",
+            "Tek Grenade",
+            "Tek Large Wall"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "island-dragon",
+      "name": "Dragon",
+      "map": "The Island",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://quietlyascended.com/guides/bosses/dragon-the-island/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
+          "author": "gamers.wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "gamers.wiki",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 55,
+          "artifacts": [
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "tributes": [],
+          "rewards": [
+            "96 Element"
+          ],
+          "tekgrams": [
+            "Tek Replicator",
+            "Tek Leggings",
+            "Tapejara Tek Saddle",
+            "Megalodon Tek Saddle"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 75,
+          "artifacts": [
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Allosaurus Brain",
+              "quantity": 5
+            },
+            {
+              "item": "Basilosaurus Blubber",
+              "quantity": 5
+            },
+            {
+              "item": "Tusoteuthis Tentacle",
+              "quantity": 5
+            },
+            {
+              "item": "Tyrannosaurus Arm",
+              "quantity": 5
+            },
+            {
+              "item": "Yutyrannus Lungs",
+              "quantity": 5
+            },
+            {
+              "item": "Giganotosaurus Heart",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "264 Element"
+          ],
+          "tekgrams": [
+            "Tek Forcefield",
+            "Tek Dedicated Storage"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 100,
+          "artifacts": [
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Allosaurus Brain",
+              "quantity": 10
+            },
+            {
+              "item": "Basilosaurus Blubber",
+              "quantity": 10
+            },
+            {
+              "item": "Tusoteuthis Tentacle",
+              "quantity": 10
+            },
+            {
+              "item": "Yutyrannus Lungs",
+              "quantity": 10
+            },
+            {
+              "item": "Tyrannosaurus Arm",
+              "quantity": 15
+            },
+            {
+              "item": "Giganotosaurus Heart",
+              "quantity": 2
+            }
+          ],
+          "rewards": [
+            "528 Element"
+          ],
+          "tekgrams": [
+            "Tek Transmitter",
+            "Tek Cloning Chamber",
+            "Tek Chestpiece"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "island-overseer",
+      "name": "Overseer",
+      "map": "The Island",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://quietlyascended.com/guides/ascension/overseer-the-island/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-boss-guide",
+          "author": "gamers.wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "gamers.wiki",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Enter the Tek Cave at the volcano with the matching guardian trophies.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 60,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Gamma Broodmother Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Gamma Megapithecus Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Gamma Dragon Trophy",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "Ascension and implant upgrade"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 5
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 80,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Beta Broodmother Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Beta Megapithecus Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Beta Dragon Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Raptor Claw",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Carnotaurus Arm",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Tyrannosaur Tooth",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "Ascension and implant upgrade"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 10
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 100,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Alpha Broodmother Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Megapithecus Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Dragon Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Raptor Claw",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Carnotaurus Arm",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Tyrannosaur Tooth",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Megalodon Fin",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Mosasaur Tooth",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Tusoteuthis Eye",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Leedsichthys Blubber",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "Ascension and implant upgrade"
+          ],
+          "tekgrams": [
+            "Tek Binoculars"
+          ],
+          "ascensionLevels": 15
+        }
+      ]
+    },
+    {
+      "id": "scorched-manticore",
+      "name": "Manticore",
+      "map": "Scorched Earth",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://arkcommands.com/bosses/manticore",
+          "author": "arkcommands.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcommands.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/ascension/manticore-scorched-earth/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 55,
+          "artifacts": [
+            {
+              "item": "Artifact of the Gatekeeper",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Crag",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Destroyer",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Fire Talon",
+              "quantity": 2
+            },
+            {
+              "item": "Lightning Talon",
+              "quantity": 2
+            },
+            {
+              "item": "Poison Talon",
+              "quantity": 2
+            }
+          ],
+          "rewards": [
+            "68 Element"
+          ],
+          "tekgrams": [
+            "Tek Replicator",
+            "Tek Generator",
+            "Tek Leggings"
+          ],
+          "ascensionLevels": 5
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [
+            {
+              "item": "Artifact of the Gatekeeper",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Crag",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Destroyer",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Fire Talon",
+              "quantity": 10
+            },
+            {
+              "item": "Lightning Talon",
+              "quantity": 10
+            },
+            {
+              "item": "Poison Talon",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "244 Element"
+          ],
+          "tekgrams": [
+            "Tek Dedicated Storage",
+            "Tek Rifle"
+          ],
+          "ascensionLevels": 10
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 95,
+          "artifacts": [
+            {
+              "item": "Artifact of the Gatekeeper",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Crag",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Destroyer",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Fire Talon",
+              "quantity": 20
+            },
+            {
+              "item": "Lightning Talon",
+              "quantity": 20
+            },
+            {
+              "item": "Poison Talon",
+              "quantity": 20
+            }
+          ],
+          "rewards": [
+            "514 Element"
+          ],
+          "tekgrams": [
+            "Rex Tek Saddle",
+            "Tek Cloning Chamber",
+            "Tek Forcefield"
+          ],
+          "ascensionLevels": 15
+        }
+      ]
+    },
+    {
+      "id": "aberration-rockwell",
+      "name": "Rockwell",
+      "map": "Aberration",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://arkcommands.com/bosses/rockwell",
+          "author": "arkcommands.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcommands.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/ascension/rockwell-aberration/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the Rockwell access terminal.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 60,
+          "artifacts": [
+            {
+              "item": "Artifact of the Depths",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Shadows",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Stalker",
+              "quantity": 1
+            }
+          ],
+          "tributes": [],
+          "rewards": [
+            "48 Element"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 5
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 75,
+          "artifacts": [
+            {
+              "item": "Artifact of the Depths",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Shadows",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Stalker",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Basilisk Scale",
+              "quantity": 4
+            },
+            {
+              "item": "Nameless Venom",
+              "quantity": 12
+            },
+            {
+              "item": "Reaper Pheromone Gland",
+              "quantity": 2
+            },
+            {
+              "item": "Rock Drake Feather",
+              "quantity": 2
+            }
+          ],
+          "rewards": [
+            "132 Element"
+          ],
+          "tekgrams": [
+            "Rock Drake Tek Saddle"
+          ],
+          "ascensionLevels": 10
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 100,
+          "artifacts": [
+            {
+              "item": "Artifact of the Depths",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Shadows",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Stalker",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Basilisk Scale",
+              "quantity": 8
+            },
+            {
+              "item": "Nameless Venom",
+              "quantity": 20
+            },
+            {
+              "item": "Reaper Pheromone Gland",
+              "quantity": 7
+            },
+            {
+              "item": "Rock Drake Feather",
+              "quantity": 7
+            },
+            {
+              "item": "Alpha Basilisk Fang",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Karkinos Claw",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Reaper King Barb",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "264 Element"
+          ],
+          "tekgrams": [
+            "Tek Railgun",
+            "Tek Rifle"
+          ],
+          "ascensionLevels": 15
+        }
+      ]
+    },
+    {
+      "id": "center-arena",
+      "name": "Broodmother & Megapithecus",
+      "map": "The Center",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://arkcommands.com/bosses/the-center-arena",
+          "author": "arkcommands.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcommands.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/The_Center_Arena",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        }
+      ],
+      "type": "boss",
+      "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
+      "notes": "Combined arena; sources disagree on element amounts and the unlock list requires a fresh review.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            }
+          ],
+          "tributes": [],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 80,
+          "artifacts": [
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Argentavis Talon",
+              "quantity": 10
+            },
+            {
+              "item": "Basilosaurus Blubber",
+              "quantity": 10
+            },
+            {
+              "item": "Megalania Toxin",
+              "quantity": 10
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 10
+            },
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 10
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 10
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 10
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 10
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 10
+            },
+            {
+              "item": "Tusoteuthis Tentacle",
+              "quantity": 10
+            }
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 90,
+          "artifacts": [
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Argentavis Talon",
+              "quantity": 25
+            },
+            {
+              "item": "Basilosaurus Blubber",
+              "quantity": 25
+            },
+            {
+              "item": "Megalania Toxin",
+              "quantity": 25
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 25
+            },
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 25
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 25
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 25
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 25
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 25
+            },
+            {
+              "item": "Tusoteuthis Tentacle",
+              "quantity": 25
+            }
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "extinction-desert-titan",
+      "name": "Desert Titan",
+      "map": "Extinction",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://arkcommands.com/bosses/desert-titan",
+          "author": "arkcommands.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcommands.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/how-to-farm-extinction-titan-tributes-in-ark-survival-ascended",
+          "author": "gamers.wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "gamers.wiki",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the Desert Titan terminal in its cave.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Other",
+          "minimumSurvivorLevel": 1,
+          "artifacts": [
+            {
+              "item": "Artifact of the Chaos",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Corrupt Heart",
+              "quantity": 100
+            },
+            {
+              "item": "Fire Talon",
+              "quantity": 10
+            },
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "Desert Titan Trophy (when defeated)"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "extinction-forest-titan",
+      "name": "Forest Titan",
+      "map": "Extinction",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://arkcommands.com/bosses/forest-titan",
+          "author": "arkcommands.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcommands.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/how-to-farm-extinction-titan-tributes-in-ark-survival-ascended",
+          "author": "gamers.wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "gamers.wiki",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the Forest Titan terminal in its cave.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Other",
+          "minimumSurvivorLevel": 1,
+          "artifacts": [
+            {
+              "item": "Artifact of the Growth",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Corrupt Heart",
+              "quantity": 100
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 10
+            },
+            {
+              "item": "Tyrannosaurus Arm",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "Forest Titan Trophy (when defeated)"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "extinction-ice-titan",
+      "name": "Ice Titan",
+      "map": "Extinction",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://arkcommands.com/bosses/ice-titan",
+          "author": "arkcommands.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcommands.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/how-to-farm-extinction-titan-tributes-in-ark-survival-ascended",
+          "author": "gamers.wiki",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "gamers.wiki",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the Ice Titan terminal in its cave.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Other",
+          "minimumSurvivorLevel": 1,
+          "artifacts": [
+            {
+              "item": "Artifact of the Void",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Corrupt Heart",
+              "quantity": 100
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 10
+            },
+            {
+              "item": "Therizino Claws",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "Ice Titan Trophy (when defeated)"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "extinction-king-titan",
+      "name": "King Titan",
+      "map": "Extinction",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://arkcommands.com/bosses/king-titan",
+          "author": "arkcommands.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcommands.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/ascension/king-titan-extinction/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/King_Titan_Arena",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the King Titan terminal in the north of Extinction.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 1,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Desert Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Forest Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Ice Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Tyrannosaur Tooth",
+              "quantity": 5
+            },
+            {
+              "item": "Corrupt Heart",
+              "quantity": 150
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "Ascension"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 5
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 1,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Desert Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Forest Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Ice Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Tyrannosaur Tooth",
+              "quantity": 10
+            },
+            {
+              "item": "Corrupt Heart",
+              "quantity": 300
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 20
+            },
+            {
+              "item": "Gamma King Titan Trophy",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "Ascension"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 10
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 1,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Desert Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Forest Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Ice Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Tyrannosaur Tooth",
+              "quantity": 10
+            },
+            {
+              "item": "Corrupt Heart",
+              "quantity": 300
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 20
+            },
+            {
+              "item": "Beta King Titan Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Giganotosaurus Heart",
+              "quantity": 20
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 20
+            }
+          ],
+          "rewards": [
+            "Ascension"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 15
+        }
+      ]
+    },
+    {
+      "id": "ragnarok-nunatak",
+      "name": "Nunatak",
+      "map": "Ragnarok",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://arkcommands.com/bosses/nunatak",
+          "author": "arkcommands.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcommands.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://arkcrossplay.com/tools/boss-timer/",
+          "author": "arkcrossplay.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcrossplay.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/bosses/nanatuak-ragnarok/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
+      "notes": "ASA-specific encounter; not the original Survival Evolved arena. Ascension bonus not confirmed.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devious",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "tributes": [],
+          "rewards": [
+            "100 Element"
+          ],
+          "tekgrams": [
+            "Tek Light"
+          ]
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 80,
+          "artifacts": [
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devious",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Argentavis Talon",
+              "quantity": 10
+            },
+            {
+              "item": "Megalania Toxin",
+              "quantity": 10
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 10
+            },
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 10
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 10
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 10
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 10
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 10
+            },
+            {
+              "item": "Tusoteuthis Tentacle",
+              "quantity": 10
+            },
+            {
+              "item": "Basilosaurus Blubber",
+              "quantity": 5
+            }
+          ],
+          "rewards": [
+            "275 Element"
+          ],
+          "tekgrams": [
+            "Tek Transmitter",
+            "Tek Forcefield"
+          ]
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 90,
+          "artifacts": [
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devious",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Argentavis Talon",
+              "quantity": 25
+            },
+            {
+              "item": "Megalania Toxin",
+              "quantity": 25
+            },
+            {
+              "item": "Megalodon Tooth",
+              "quantity": 25
+            },
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 25
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 25
+            },
+            {
+              "item": "Spinosaurus Sail",
+              "quantity": 25
+            },
+            {
+              "item": "Thylacoleo Hook-Claw",
+              "quantity": 25
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 25
+            },
+            {
+              "item": "Tusoteuthis Tentacle",
+              "quantity": 25
+            },
+            {
+              "item": "Basilosaurus Blubber",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "550 Element"
+          ],
+          "tekgrams": []
+        }
+      ]
+    },
+    {
+      "id": "valguero-grendel",
+      "name": "Grendel",
+      "map": "Valguero",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Grendel",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://arkcrossplay.com/tools/boss-timer/",
+          "author": "arkcrossplay.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "arkcrossplay.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/bosses/grendal-valguero/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Obelisk or eligible boss terminal; select the encounter and difficulty.",
+      "notes": "ASA-specific encounter. Ascension bonus not confirmed.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Allosaurus Brain",
+              "quantity": 5
+            },
+            {
+              "item": "Argentavis Talon",
+              "quantity": 5
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 5
+            },
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 5
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 5
+            }
+          ],
+          "rewards": [
+            "90 Element"
+          ],
+          "tekgrams": [
+            "Tek Generator",
+            "Tek Replicator"
+          ]
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 80,
+          "artifacts": [
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Allosaurus Brain",
+              "quantity": 10
+            },
+            {
+              "item": "Argentavis Talon",
+              "quantity": 8
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 8
+            },
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 8
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 5
+            },
+            {
+              "item": "Tyrannosaurus Arm",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "255 Element"
+          ],
+          "tekgrams": [
+            "Tek Transmitter",
+            "Tek Forcefield"
+          ]
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 90,
+          "artifacts": [
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Crag",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Destroyer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Gatekeeper",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Allosaurus Brain",
+              "quantity": 15
+            },
+            {
+              "item": "Argentavis Talon",
+              "quantity": 15
+            },
+            {
+              "item": "Giganotosaurus Heart",
+              "quantity": 2
+            },
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 10
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 10
+            },
+            {
+              "item": "Tyrannosaurus Arm",
+              "quantity": 15
+            }
+          ],
+          "rewards": [
+            "520 Element"
+          ],
+          "tekgrams": [
+            "Tek Chestpiece",
+            "Tek Cloning Chamber",
+            "Tek Grenade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astraeos-natrix",
+      "name": "Natrix the Devious",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Natrix_Arena",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://blendsgaming.com/news/ark-asa-astraeos-guide",
+          "author": "blendsgaming.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "blendsgaming.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/bosses/natrix-the-devious-astraeos/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the corresponding map boss terminal.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 30,
+          "artifacts": [
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            }
+          ],
+          "tributes": [],
+          "rewards": [
+            "140 Element"
+          ],
+          "tekgrams": [
+            "Tek Foundation"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 50,
+          "artifacts": [
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 5
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 5
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 5
+            },
+            {
+              "item": "Argentavis Talon",
+              "quantity": 5
+            }
+          ],
+          "rewards": [
+            "300 Element"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [
+            {
+              "item": "Artifact of the Hunter",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Massive",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Clever",
+              "quantity": 1
+            }
+          ],
+          "tributes": [
+            {
+              "item": "Sarcosuchus Skin",
+              "quantity": 10
+            },
+            {
+              "item": "Sauropod Vertebra",
+              "quantity": 10
+            },
+            {
+              "item": "Titanoboa Venom",
+              "quantity": 10
+            },
+            {
+              "item": "Argentavis Talon",
+              "quantity": 10
+            }
+          ],
+          "rewards": [
+            "600 Element"
+          ],
+          "tekgrams": [
+            "Tek Turret",
+            "Mosasaur Tek Saddle"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "astraeos-thodes",
+      "name": "Thodes the Widow Maker",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Thodes_Arena",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://blendsgaming.com/news/ark-asa-astraeos-guide",
+          "author": "blendsgaming.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "blendsgaming.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/bosses/thodes-the-widow-maker-astraeos/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the corresponding map boss terminal.",
+      "notes": "Tribute quantities require independent confirmation.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 45,
+          "artifacts": [
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "200 Element"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 65,
+          "artifacts": [
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "450 Element"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 85,
+          "artifacts": [
+            {
+              "item": "Artifact of the Devourer",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Pack",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Brute",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "750 Element"
+          ],
+          "tekgrams": [
+            "Tek Large Wall",
+            "Rex Tek Saddle"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "astraeos-hydraskos",
+      "name": "Hydraskos",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Hydraskos_%28Beta%29",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://blendsgaming.com/news/ark-asa-astraeos-guide",
+          "author": "blendsgaming.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "blendsgaming.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/bosses/hydraskos-astraeos/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the corresponding map boss terminal.",
+      "notes": "Published tribute lists disagree; check the live terminal. Unconfirmed quantities are withheld.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 55,
+          "artifacts": [
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "220 Element"
+          ],
+          "tekgrams": [
+            "Tek Replicator"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 75,
+          "artifacts": [
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "600 Element"
+          ],
+          "tekgrams": [
+            "Tek Dedicated Storage"
+          ],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 100,
+          "artifacts": [
+            {
+              "item": "Artifact of the Cunning",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Immune",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Skylord",
+              "quantity": 1
+            },
+            {
+              "item": "Artifact of the Strong",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "800 Element"
+          ],
+          "tekgrams": [
+            "Tek Transmitter"
+          ],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "astraeos-abyssalus",
+      "name": "Abyssalus",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Abyssalus",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://blendsgaming.com/news/ark-asa-astraeos-guide",
+          "author": "blendsgaming.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "blendsgaming.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://survivetheark.com/index.php?%2Farticles.html%2Fastraeos-heaven-abyss-update-is-now-live-r2555%2F=",
+          "author": "survivetheark.com",
+          "accessedAt": "2026-12-22",
+          "method": "official-documentation",
+          "rightsHolder": "survivetheark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the encounter terminal with the matching guardian trophies.",
+      "notes": "Shared ascension requires both encounters; do not count each boss as a separate level bonus.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 60,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Gamma Natrix Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Gamma Thodes Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Gamma Hydraskos Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Astral Soul",
+              "quantity": 20
+            }
+          ],
+          "rewards": [
+            "200 Element"
+          ],
+          "requirements": [
+            "Complete both related encounters for the shared ascension."
+          ]
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 75,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Beta Natrix Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Beta Thodes Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Beta Hydraskos Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Astral Soul",
+              "quantity": 50
+            }
+          ],
+          "rewards": [
+            "350 Element"
+          ],
+          "requirements": [
+            "Complete both related encounters for the shared ascension."
+          ]
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 100,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Alpha Natrix Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Thodes Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Hydraskos Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Astral Soul",
+              "quantity": 100
+            }
+          ],
+          "rewards": [
+            "700 Element"
+          ],
+          "requirements": [
+            "Complete both related encounters for the shared ascension."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astraeos-shallocis",
+      "name": "Shallocis",
+      "map": "Astraeos",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Shallocis_%28Beta%29",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://blendsgaming.com/news/ark-asa-astraeos-guide",
+          "author": "blendsgaming.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "blendsgaming.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://survivetheark.com/index.php?%2Farticles.html%2Fastraeos-heaven-abyss-update-is-now-live-r2555%2F=",
+          "author": "survivetheark.com",
+          "accessedAt": "2026-12-22",
+          "method": "official-documentation",
+          "rightsHolder": "survivetheark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the encounter terminal with the matching guardian trophies.",
+      "notes": "Shared ascension requires both encounters; do not count each boss as a separate level bonus.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 60,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Gamma Natrix Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Gamma Thodes Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Gamma Hydraskos Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Hex Coin",
+              "quantity": 60
+            }
+          ],
+          "rewards": [
+            "300 Element"
+          ],
+          "requirements": [
+            "Complete both related encounters for the shared ascension."
+          ]
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 75,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Beta Natrix Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Beta Thodes Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Beta Hydraskos Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Hex Coin",
+              "quantity": 150
+            }
+          ],
+          "rewards": [
+            "450 Element"
+          ],
+          "requirements": [
+            "Complete both related encounters for the shared ascension."
+          ]
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 100,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Alpha Natrix Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Thodes Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Alpha Hydraskos Trophy",
+              "quantity": 1
+            },
+            {
+              "item": "Hex Coin",
+              "quantity": 300
+            }
+          ],
+          "rewards": [
+            "900 Element"
+          ],
+          "requirements": [
+            "Complete both related encounters for the shared ascension."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "genesis1-moeder",
+      "name": "Moeder",
+      "map": "Genesis Part 1",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Boss_Arena",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://ark.wiki.gg/wiki/One_Tough_Moeder",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        }
+      ],
+      "type": "boss",
+      "access": "Launch the One Tough Moeder mission from the Ocean biome mission dispatcher.",
+      "notes": "Mission access; exact reward and unlock lists require review.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "artifacts": [],
+          "tributes": [],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Beta",
+          "artifacts": [],
+          "tributes": [],
+          "ascensionLevels": 0
+        },
+        {
+          "name": "Alpha",
+          "artifacts": [],
+          "tributes": [],
+          "ascensionLevels": 0
+        }
+      ]
+    },
+    {
+      "id": "genesis1-master-controller",
+      "name": "Corrupted Master Controller",
+      "map": "Genesis Part 1",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Master_Controller_Arena_%28Genesis%3A_Part_1%29",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/ascension/corrupted-master-controller-genesis-part-1/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=x_op2o0v63w",
+          "author": "www.youtube.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "www.youtube.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Launch Final Test through HLN-A; mission completion gates access.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "artifacts": [],
+          "tributes": [],
+          "tekgrams": [
+            "Tek Claws",
+            "Tek Replicator",
+            "Tek Dedicated Storage",
+            "Tek Hover Skiff"
+          ],
+          "ascensionLevels": 5,
+          "requirements": [
+            "58 completed missions (initiating survivor)"
+          ]
+        },
+        {
+          "name": "Beta",
+          "artifacts": [],
+          "tributes": [],
+          "tekgrams": [
+            "Astrocetus Tek Saddle",
+            "Tek Shoulder Cannon"
+          ],
+          "ascensionLevels": 10,
+          "requirements": [
+            "116 completed missions (initiating survivor)"
+          ]
+        },
+        {
+          "name": "Alpha",
+          "artifacts": [],
+          "tributes": [],
+          "tekgrams": [
+            "Cruise Missile",
+            "Tek Chestpiece"
+          ],
+          "ascensionLevels": 15,
+          "requirements": [
+            "168 completed missions (initiating survivor)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lost-colony-royals",
+      "name": "Lost King & Lost Queen",
+      "map": "Lost Colony",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://ark.wiki.gg/wiki/Lost_Queen",
+          "author": "ark.wiki.gg",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ARK Wiki contributors",
+          "license": "CC BY-NC-SA (reference only; no text or assets reused)",
+          "commercialUse": "no"
+        },
+        {
+          "url": "https://quietlyascended.com/guides/ascension/lost-king-and-lost-queen-lost-colony/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Use the Lost Colony boss access terminal.",
+      "notes": "Published reference data; verify the current in-game terminal before spending tributes.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 55,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Alpha Zombie Brain",
+              "quantity": 1
+            },
+            {
+              "item": "Neophyte Horn",
+              "quantity": 5
+            },
+            {
+              "item": "Minor Aberrant Sigil",
+              "quantity": 100
+            },
+            {
+              "item": "Minor Crimson Sigil",
+              "quantity": 100
+            }
+          ],
+          "rewards": [
+            "100 Red Element",
+            "Boss trophies",
+            "Gigadesmodus Egg Sac"
+          ],
+          "tekgrams": [
+            "Tek Spear",
+            "Gigadesmodus saddles"
+          ],
+          "ascensionLevels": 5
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Alpha Zombie Brain",
+              "quantity": 5
+            },
+            {
+              "item": "Neophyte Horn",
+              "quantity": 10
+            },
+            {
+              "item": "Greater Aberrant Sigil",
+              "quantity": 150
+            },
+            {
+              "item": "Greater Crimson Sigil",
+              "quantity": 150
+            },
+            {
+              "item": "Alpha Ossidon Skull",
+              "quantity": 1
+            }
+          ],
+          "rewards": [
+            "275 Red Element",
+            "Boss trophies",
+            "Gigadesmodus Egg Sac"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 10
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 95,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Alpha Zombie Brain",
+              "quantity": 10
+            },
+            {
+              "item": "Neophyte Horn",
+              "quantity": 15
+            },
+            {
+              "item": "Prime Aberrant Sigil",
+              "quantity": 200
+            },
+            {
+              "item": "Prime Crimson Sigil",
+              "quantity": 200
+            },
+            {
+              "item": "Alpha Ossidon Skull",
+              "quantity": 5
+            }
+          ],
+          "rewards": [
+            "550 Red Element",
+            "Boss trophies",
+            "Gigadesmodus Egg Sac"
+          ],
+          "tekgrams": [],
+          "ascensionLevels": 15
+        }
+      ]
+    },
+    {
+      "id": "dragontopia-drathorak",
+      "name": "Drathorak",
+      "map": "Dragontopia",
+      "gameVersion": "ASA — December 2026 research",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://quietlyascended.com/guides/ascension/drathorak-dragontopia/",
+          "author": "quietlyascended.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "quietlyascended.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://derek-shop.com/dragontopia-drathorak-endboss-guide/",
+          "author": "derek-shop.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "derek-shop.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://survivetheark.com/index.php?%2Fforums%2Ftopic%2F773786-asa-server-patch-notes-server-v1035-updated-12182026%2F=",
+          "author": "survivetheark.com",
+          "accessedAt": "2026-12-22",
+          "method": "official-documentation",
+          "rightsHolder": "survivetheark.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=OSDfokjc-DA",
+          "author": "www.youtube.com",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "www.youtube.com",
+          "license": "Not established; factual reference only",
+          "commercialUse": "pending"
+        }
+      ],
+      "type": "boss",
+      "access": "Access through the Elemental Sanctum altar; watchtower progression is required.",
+      "notes": "Recent updates changed official-server reward chances; confirm live settings and watchtower counts. Published element amounts are not guaranteed.",
+      "difficulties": [
+        {
+          "name": "Gamma",
+          "minimumSurvivorLevel": 55,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Gold Ingot",
+              "quantity": 25
+            },
+            {
+              "item": "Qilin Scale",
+              "quantity": 5
+            },
+            {
+              "item": "Silvanor Scale",
+              "quantity": 5
+            },
+            {
+              "item": "Zuffin Scale",
+              "quantity": 5
+            },
+            {
+              "item": "Corrupted Alchemy Crystal",
+              "quantity": 3
+            }
+          ],
+          "rewards": [
+            "100 Element"
+          ],
+          "ascensionLevels": 5
+        },
+        {
+          "name": "Beta",
+          "minimumSurvivorLevel": 70,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Gold Ingot",
+              "quantity": 50
+            },
+            {
+              "item": "Lumina Scale",
+              "quantity": 10
+            },
+            {
+              "item": "Nanuqo Scale",
+              "quantity": 10
+            },
+            {
+              "item": "Pyraxus Scale",
+              "quantity": 10
+            },
+            {
+              "item": "Vitryon Scale",
+              "quantity": 10
+            },
+            {
+              "item": "Corrupted Alchemy Crystal",
+              "quantity": 8
+            }
+          ],
+          "rewards": [
+            "400 Element"
+          ],
+          "ascensionLevels": 10
+        },
+        {
+          "name": "Alpha",
+          "minimumSurvivorLevel": 95,
+          "artifacts": [],
+          "tributes": [
+            {
+              "item": "Gold Ingot",
+              "quantity": 100
+            },
+            {
+              "item": "Khoron Quartz",
+              "quantity": 5
+            },
+            {
+              "item": "Toxic Scale",
+              "quantity": 5
+            },
+            {
+              "item": "Umbra Scale",
+              "quantity": 10
+            },
+            {
+              "item": "Xeranox Scale",
+              "quantity": 10
+            },
+            {
+              "item": "Corrupted Alchemy Crystal",
+              "quantity": 15
+            }
+          ],
+          "rewards": [
+            "750 Element"
+          ],
+          "ascensionLevels": 15
+        }
+      ]
+    }
+  ]
 }

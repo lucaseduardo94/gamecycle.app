@@ -35,7 +35,7 @@ Plano Plus: https://help.openai.com/pt-br/articles/20001625-understanding-chatgp
 | Etapa | Estado | Commit/testes/pendências |
 |---|---|---|
 | 1 | Implementada · validação visual pendente | Navegação, slogan, páginas iniciais, redirecionamento 6594 e schema v1. 4 testes passaram; 1 visual não executado por falta de Chromium. |
-| 2 | Não iniciada | — |
+| 2 | Implementação em validação | Enciclopédia estática, 22 encontros em 11 mapas; requisitos com referências, lacunas sinalizadas. Revisão editorial e testes visuais pendentes. |
 | 3 | Não iniciada | — |
 | 4 | Não iniciada | — |
 | 5 | Não iniciada | — |
@@ -47,3 +47,7 @@ Plano Plus: https://help.openai.com/pt-br/articles/20001625-understanding-chatgp
 - Entregas: index com slogan novo; ark.html com navegação para três páginas (links reais; disponibilidade explicitamente em desenvolvimento); ark-companion.css isolado; 6594.html com redirecionamento e fallback; schemas e catálogos vazios v1 de bosses e resources em data/ark, documentação de fontes/direitos; README atualizado; documentação e testes excluídos dos assets estáticos. Não foram incluídos imagens ou dados de terceiros novos; capa ARK existente mantida com direitos pendentes conforme CREDITS.txt.
 - Testes locais: `python tests/test_ark_foundation.py` — 4 passaram (links/rotas HTTP, navegação e CSS responsivo estrutural, ausência do tracker, esquema e fixtures válidas/inválidas), 1 pulado. Tentativa real de Playwright falhou pois /usr/bin/chromium é apenas wrapper sem binário. Teste visual de 320/390/768/1440 e redirecionamento via navegador preparado, mas ainda não confirmado. `node --check` nos JS existentes passou; teste simulado do Worker (dispatch assets, POST 405, resposta Verda fallback version 1) passou. Sem teste ao vivo da API nem produção, sem custo pago. 
 - Próxima ação: confirmar renderização mobile/desktop em ambiente com Chromium ou preview aprovado; depois executar etapa 2. Não preencher dados não verificados. Manter main intacta. O commit desta entrega é o commit que contém este registro.
+
+### Checkpoint — Etapa 2, 22/12/2026 (lote inicial)
+- Base: `d45233c903d3e285606e187ebd98ce0fa1b6723b`. Dados originais estruturados, referências factuais ASA, nenhum guia, imagem ou mapa novo reproduzido. 22 encontros, 11 mapas, páginas estáticas geradas com fonte única JSON e busca por boss/mapa/dificuldade.
+- Status: todos os registros ainda sob revisão editorial/in-game; listas de tekgrams/recompensas selecionadas, não exaustivas. Conflitos não resolvidos omitidos, não usar para monetização sem liberação. Próximo: testes específicos, conferir os quatro bosses de The Island, completar campos pendentes e revisão visual em ambiente Chromium. Main e produção intocadas.

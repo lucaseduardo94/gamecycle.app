@@ -32,3 +32,36 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);fo
 .ark-footer{display:grid;gap:5px;text-align:center}
 @media(max-width:760px){.module-grid{grid-template-columns:1fr}.module-card{min-height:190px}.ark-nav a{padding-inline:10px}.ark-main{padding-block:20px}}
 @media(prefers-reduced-motion:reduce){.module-card{transition:none}.module-card:hover{transform:none}}
+/* Boss encyclopedia */
+[hidden]{display:none!important}
+.boss-filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:end;margin-bottom:18px}
+.boss-filters label{display:grid;gap:6px;color:var(--lavender);font-size:14px;font-weight:650;min-width:0}
+.boss-filters input,.boss-filters select,.boss-filters button{font:inherit;color:#f5f3ff;background:var(--panel);border:1px solid #594578;border-radius:9px;min-height:44px;padding:9px 12px;min-width:0;width:100%}
+.boss-filters button{cursor:pointer}
+.boss-filters :focus-visible{outline:3px solid var(--lavender);outline-offset:2px}
+.boss-map-group{margin-top:28px}
+.boss-map-group>h2,.section-heading{font-size:clamp(22px,2.5vw,32px);margin:24px 0 14px}
+.boss-card{min-height:180px}
+.tier-tags,.tier-links{display:flex;flex-wrap:wrap;gap:8px}
+.tier-tag,.tier-links a{border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:13px;font-weight:700}
+.tier-links{margin-bottom:16px}.tier-links a{min-height:44px;display:flex;align-items:center;background:var(--panel)}
+.gamma{--tier:#91d2ac}.beta{--tier:#9cbdfb}.alpha{--tier:#f6a4a4}.other{--tier:var(--lavender)}
+.tier-tag{color:var(--tier);border-color:currentColor}
+.difficulty-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.tier-card{min-width:0;border-top:3px solid var(--tier);scroll-margin-top:16px}
+.tier-card h2{color:var(--tier)}
+.tier-card h3{font-size:16px;margin:22px 0 8px}
+.tier-card p{font-size:14px;margin:0}
+.boss-stats{display:grid;gap:10px;margin:18px 0}
+.boss-stats dt{color:var(--muted);font-size:13px}
+.boss-stats dd{margin:0;font-weight:700;font-size:20px}
+.requirements{list-style:none;margin:0;padding:0}
+.requirements li{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.requirements strong{white-space:nowrap;color:var(--lavender)}
+.boss-sources{margin-top:24px;overflow-wrap:anywhere}
+.boss-sources ul{padding-left:20px}
+.boss-sources li{margin-block:10px}
+.boss-sources a{color:var(--lavender);text-decoration:underline}
+.boss-sources li p{margin:4px 0;font-size:13px}
+@media(max-width:1000px){.difficulty-grid{grid-template-columns:1fr}.boss-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.boss-filters{grid-template-columns:1fr}}
