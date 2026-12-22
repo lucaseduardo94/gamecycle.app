@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "game": "ARK: Survival Ascended",
+  "reviewedAt": "2026-12-22",
+  "gameVersion": "ASA December 2026; server v103.5 reference",
+  "reviewStatus": "documentary-reference",
+  "baseLevelCap": 105,
+  "tiers": [{"name":"Not completed","value":0},{"name":"Gamma","value":5},{"name":"Beta","value":10},{"name":"Alpha","value":15}],
+  "ascensionGroups": [
+    {"id":"island","name":"Overseer","map":"The Island","inputs":["overseer"],"rule":"highest","max":15},
+    {"id":"scorched","name":"Manticore","map":"Scorched Earth / Astraeos","inputs":["manticore"],"rule":"highest","max":15},
+    {"id":"aberration","name":"Rockwell","map":"Aberration","inputs":["rockwell"],"rule":"highest","max":15},
+    {"id":"extinction","name":"King Titan","map":"Extinction","inputs":["king-titan"],"rule":"highest","max":15},
+    {"id":"genesis1","name":"Corrupted Master Controller","map":"Genesis Part 1","inputs":["master-controller"],"rule":"highest","max":15},
+    {"id":"lost-colony","name":"Lost King & Lost Queen","map":"Lost Colony","inputs":["lost-royals"],"rule":"highest","max":15},
+    {"id":"astraeos","name":"Krakens","map":"Astraeos","inputs":["abyssalus","shallocis"],"inputNames":["Abyssalus","Shallocis"],"rule":"lowest-completed","max":15},
+    {"id":"dragontopia","name":"Drathorak","map":"Dragontopia","inputs":["drathorak"],"rule":"highest","max":15}
+  ],
+  "chibiMax":5,
+  "otherBonuses":[
+    {"id":"notes","name":"Standard Explorer Notes","map":"The Island & Scorched Earth","value":10},
+    {"id":"bob-se","name":"Bob’s Tall Tales Explorer Notes","map":"Scorched Earth","value":5},
+    {"id":"bob-ab","name":"Bob’s Tall Tales Explorer Notes","map":"Aberration","value":5},
+    {"id":"bob-ex","name":"Bob’s Tall Tales Explorer Notes","map":"Extinction","value":5},
+    {"id":"tides","name":"Tides of Fortune Explorer Notes","map":"Genesis Part 1","value":5}
+  ],
+  "sources":[
+    {"url":"https://ark.wiki.gg/wiki/Ascension","author":"ARK Community Wiki","accessedAt":"2026-12-22","method":"external-reference","rightsHolder":"ARK Wiki contributors","license":"CC BY-NC-SA; factual reference only","commercialUse":"no","notes":"December 2026 total cap, ascension and additional bonus sources."},
+    {"url":"https://ark.wiki.gg/wiki/Leveling","author":"ARK Community Wiki","accessedAt":"2026-12-22","method":"external-reference","rightsHolder":"ARK Wiki contributors","license":"CC BY-NC-SA; factual reference only","commercialUse":"no","notes":"Base cap and bonus breakdown; earlier 245 reference superseded by Dragontopia."},
+    {"url":"https://survivetheark.com/index.php?%2Farticles.html%2Fastraeos-heaven-abyss-update-is-now-live-r2555%2F=","author":"Studio Wildcard","accessedAt":"2026-12-22","method":"official-documentation","rightsHolder":"Studio Wildcard","license":"Not established; factual reference only","commercialUse":"pending","notes":"Both Krakens required."},
+    {"url":"https://quietlyascended.com/guides/ascension/shallocis-the-void-above-astraeos/","author":"Quietly Ascended","accessedAt":"2026-12-22","method":"external-reference","rightsHolder":"Quietly Ascended","license":"Not established; factual reference only","commercialUse":"pending","notes":"Lower completed tier governs shared Astraeos cap."},
+    {"url":"https://ark.wiki.gg/wiki/Drathorak_%28Gamma%29","author":"ARK Community Wiki","accessedAt":"2026-12-22","method":"external-reference","rightsHolder":"ARK Wiki contributors","license":"CC BY-NC-SA; factual reference only","commercialUse":"no","notes":"Drathorak Gamma/Beta/Alpha level cap bonuses."},
+    {"url":"https://quietlyascended.com/guides/ascension/drathorak-dragontopia/","author":"Quietly Ascended","accessedAt":"2026-12-22","method":"external-reference","rightsHolder":"Quietly Ascended","license":"Not established; factual reference only","commercialUse":"pending","notes":"Alpha +15 checked in December 2026."},
+    {"url":"https://ark.wiki.gg/wiki/Beta_Manticore","author":"ARK Community Wiki","accessedAt":"2026-12-22","method":"external-reference","rightsHolder":"ARK Wiki contributors","license":"CC BY-NC-SA; factual reference only","commercialUse":"no","notes":"Astraeos Manticore also grants the Scorched Earth ascension reward; count once."}
+  ]
+}

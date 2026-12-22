@@ -74,7 +74,7 @@ class Foundation(unittest.TestCase):
         thread.start()
         try:
             base=f"http://127.0.0.1:{server.server_port}/"
-            for name in (*PAGES, *[p.name for p in ROOT.glob("ark-map-*.html")], *[str(p.relative_to(ROOT)) for p in (ROOT/"data/ark/encounters").glob("*.json")], *[p.name for p in ROOT.glob("ark-boss-*.html")], "ark-bosses.js","index.html","6594.html","world-of-verda.html","ark-companion.css","gamecycle.css","landing.css","data/ark/bosses.v1.json","data/ark/resources.v1.json"):
+            for name in (*PAGES, *[p.name for p in ROOT.glob("ark-map-*.html")], *[str(p.relative_to(ROOT)) for p in (ROOT/"data/ark/encounters").glob("*.json")], *[p.name for p in ROOT.glob("ark-boss-*.html")], "ark-bosses.js","ark-leveling.js","data/ark/leveling.v1.json","index.html","6594.html","world-of-verda.html","ark-companion.css","gamecycle.css","landing.css","data/ark/bosses.v1.json","data/ark/resources.v1.json"):
                 with urlopen(base+name,timeout=5) as res:
                     self.assertEqual(res.status,200)
                     self.assertTrue(res.read())
@@ -126,6 +126,17 @@ class Foundation(unittest.TestCase):
                         self.assertTrue(page.locator(".availability").is_visible())
                         self.assertEqual(page.locator(".ark-nav [aria-current=page]").get_attribute("href"),module)
                         self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width, (module,width))
+                    page.locator(".ark-nav a[href='ark-leveling.html']").click()
+                    page.locator("[data-level-action='all']").click()
+                    self.assertEqual(page.locator("[data-level='current']").inner_text(),"260")
+                    page.reload()
+                    self.assertEqual(page.locator("[data-level='current']").inner_text(),"260")
+                    page.locator("[data-level-action='reset']").click()
+                    self.assertEqual(page.locator("[data-level='current']").inner_text(),"105")
+                    page.locator("[data-asc='abyssalus']").select_option("15")
+                    page.locator("[data-asc='shallocis']").select_option("5")
+                    self.assertEqual(page.locator("[data-level='current']").inner_text(),"110")
+                    self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width)
                     page.locator(".ark-nav a[href='ark-bosses.html']").click()
                     requests=[]
                     page.on("request",lambda req: requests.append(req.url) if "/data/ark/encounters/" in req.url else None)

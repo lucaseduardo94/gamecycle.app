@@ -119,3 +119,29 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);fo
 @media(max-width:950px){.map-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:760px){.overview-grid{grid-template-columns:1fr}.overview-grid .module-card{min-height:130px}.map-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.encounter-panels{grid-template-columns:1fr}}
 @media(max-width:520px){.map-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.map-filters{grid-template-columns:1fr}.ark-hero>.map-cover{width:100px}.ark-hero{gap:10px}.encounter>summary{padding:12px}.encounter-body .boss-stats{gap:7px}.boss-stats dd{font-size:17px}}
+
+/* Stage 3B — leveling calculator */
+.level-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 16px}
+.level-stat{display:flex;flex-direction:column;gap:5px;justify-content:space-between;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:12px;min-width:0}
+.level-stat>span{color:var(--muted);font-size:14px}
+.level-stat strong{font-size:clamp(28px,4vw,46px);line-height:1.15;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.level-stat.current{background:#302447;border-color:#8063b4;color:#d1c0ff}
+.level-progress-card{margin:0 0 14px}
+.level-progress-card progress{display:block;width:100%;height:12px;accent-color:var(--accent);margin:12px 0}
+.level-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.level-heading h2{font-size:clamp(19px,2vw,23px)}
+.level-heading strong{color:var(--lavender);white-space:nowrap;font-variant-numeric:tabular-nums}
+.level-actions{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}
+.level-actions button{min-height:44px;padding:9px 16px;border:1px solid #594578;border-radius:8px;background:#241c34;color:var(--lavender);cursor:pointer}
+.level-actions button:hover{background:#35264d}
+.level-section{margin-bottom:16px}
+.level-section .encounter-review{margin:16px 0 0}
+.level-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(155px,260px);gap:18px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.level-row:last-child{border-bottom:0}
+.level-row label{display:flex;flex-direction:column;font-weight:650;overflow-wrap:anywhere;min-width:0}
+.level-row label small{font-size:13px;color:var(--muted);font-weight:400}
+.level-row select{min-width:0;width:100%;min-height:44px;color:#f5f3ff;background:#110e19;border:1px solid #594578;border-radius:8px;padding:8px}
+.level-check{display:flex;align-items:center;justify-content:flex-end;gap:10px;color:var(--lavender)}
+.level-check input{width:22px;height:22px;accent-color:var(--accent)}
+.level-note,[data-level-status]{font-size:13px;color:var(--muted);margin:10px 0}
+@media(max-width:520px){.level-summary{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.level-stat.current{grid-column:1/-1;grid-row:1}.level-stat{padding:13px}.level-row{grid-template-columns:minmax(0,1fr) minmax(108px,42%);gap:8px}.level-row select{font-size:13px}.level-check{font-size:13px}}

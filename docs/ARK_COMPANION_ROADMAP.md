@@ -1,5 +1,5 @@
 # GAMECYCLE — ARK Companion v2
-Status: etapas 1 e 2 implementadas na branch; design da Etapa 2.1 aprovado por Lucas em prévia interativa (22/12/2026), ainda não integrado ao código. Etapa 3 em execução: checkpoint 3A implementado; 3B é o próximo. Branch de desenvolvimento: ark-companion.
+Status: etapas 1 e 2 implementadas na branch; design da Etapa 2.1 aprovado por Lucas em prévia interativa (22/12/2026), ainda não integrado ao código. Etapa 3 em execução: checkpoints 3A e 3B implementados; 3C é o próximo. Branch de desenvolvimento: ark-companion.
 Slogan: Your games. Your progress. One place.
 Objetivo: transformar ARK: Survival Ascended em um companion de progressão, servidores e descoberta de recursos, mantendo a identidade da GAMECYCLE e os outros jogos intactos.
 
@@ -55,7 +55,7 @@ Plano Plus: https://help.openai.com/pt-br/articles/20001625-understanding-chatgp
 | 1 | Implementada · teste visual em navegador pendente | Navegação, slogan, páginas iniciais, redirecionamento 6594 e schema v1. 4 testes passaram; 1 visual não executado por falta de Chromium. |
 | 2 | Implementada · design revisado e aprovado na prévia; QA visual e revisão de dados pendentes | 31 encontros em 11 mapas; quatro bosses de The Island conferidos documentalmente, restantes sob revisão; 8 testes passaram, 1 visual pulado. |
 | 2.1 | Design aprovado por Lucas · integrado (3A) | Prévia interativa: galeria real de mapas, página do mapa, acordeões, Leveling Calculator; sem upload de imagens ao repositório. |
-| 3 | Em execução | 3A implementado e testado estruturalmente; 3B e 3C pendentes. QA visual e licenças das capas pendentes. |
+| 3 | Em execução | 3A e 3B implementados e testados estruturalmente; 3C pendente. QA visual e licenças das capas pendentes. |
 | 4 | Não iniciada | — |
 | 5 | Não iniciada | — |
 | 6 | Não iniciada | — |
@@ -86,3 +86,8 @@ Plano Plus: https://help.openai.com/pt-br/articles/20001625-understanding-chatgp
 - Capas neutras originais CSS, sem renderizar material promocional de terceiros no Git. Pendência: substituir por capas autorizadas conforme aprovação de design e direitos; não confundir fallback com capa oficial. Nenhuma mudança no World of Verda ou produção.
 - Testes: `python -m unittest discover -s tests -v` — 9 passaram, 1 visual pulado. Geração determinística, links, HTTP dos arquivos individuais, filtro, lazy loader sem fetch antecipado, cache, retry, isolamento de dificuldade e validação de URLs. Playwright preparado para larguras 320/390/768/1440; tentativa de instalação de Chromium retornou 403, binário indisponível. Aceite visual real permanece pendente.
 - Próximo: 3B Leveling Calculator, depois 3C. Commit deste checkpoint contém este registro.
+
+### Checkpoint — 3B, 22/12/2026
+- Base: `4763a2310d3f6f056b7b1778b4ccdc0f6b915c29`. Leveling Calculator funcional, configuração JSON versionada e fontes registradas: ASA 105 base, 120 por ascensões e 35 outros bônus, total 260; 140 sem ascensões, 225 apenas ascensões. Tier máximo substitui os inferiores; Manticore e Lost Royals não duplicam, Krakens exigem ambos e consideram o menor tier; Chibi e cinco grupos de notas separados. Cap desbloqueado não é XP nem level atual.
+- Persistência local de progresso, reset, completar todos, migração de estado v0, proteção de formato futuro e erros de armazenamento. Referência documental, não teste in-game; validar patches futuros e direitos antes de monetização.
+- Testes: `python -m unittest discover -s tests -v` — 10 passaram, 1 visual pulado (Chromium ainda indisponível); base, tier, par, não duplicidade, 260, bônus extras, persistência, reset/migração, formatos inválidos/futuros e HTTP. Playwright ampliado para interação e reload. Próximo: 3C. Main/produção intactas. O commit desta entrega contém este registro.
