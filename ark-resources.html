@@ -8,6 +8,8 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="gamecycle.css">
   <link rel="stylesheet" href="ark-companion.css">
+  <link rel="stylesheet" href="ark-resources.css">
+  <script src="ark-resources.js" defer></script>
 </head>
 <body>
 <header>
@@ -25,12 +27,32 @@
 <a href="ark-leveling.html">Leveling Calculator</a>
 <a href="ark-servers.html">Server Browser</a>
 <a href="ark-resources.html" aria-current="page">Maps &amp; Resources</a></nav>
-    <section class="availability" aria-label="Module availability"><h2>In development</h2><p>The resource catalog is being built. Coordinates and routes will appear only after verification.</p></section>
-    <section class="module-grid" aria-label="Planned tools">
-      <article class="tool-card"><h2>Resource Finder</h2><p>Search for materials and verified coordinates.</p></article>
-      <article class="tool-card"><h2>Artifacts &amp; Caves</h2><p>Find the locations needed for boss preparation.</p></article>
-      <article class="tool-card"><h2>Farming Routes</h2><p>Plan routes using verified, independently documented locations.</p></article>
-    </section>
+    <section class="availability compact"><h2>Resource finder</h2><p>Explore approximate farming areas and documented artifact cave entrances. Pilot: The Island.</p></section>
+    <form id="resource-filters" class="resource-filters" hidden>
+      <label>Map<select name="map"><option>The Island</option><option>Scorched Earth</option><option>Aberration</option><option>The Center</option><option>Extinction</option><option>Ragnarok</option><option>Valguero</option><option>Astraeos</option><option>Genesis Part 1</option><option>Lost Colony</option><option>Dragontopia</option></select></label>
+      <label>Resource<select name="resource"><option value="">All resources</option></select></label>
+      <label>Search<input type="search" name="search" placeholder="Artifact, tribute, material…" maxlength="120"></label>
+      <label class="resource-saved"><input type="checkbox" name="saved"> Favorites only</label>
+      <button type="reset">Clear</button>
+    </form>
+    <p id="resource-status" role="status">Loading resource catalog…</p>
+    <noscript><p>JavaScript is required for interactive map filters. <a href="data/ark/resources.v1.json">View the reference catalog</a>.</p></noscript>
+    <div id="resource-view" class="resource-layout" hidden>
+      <section class="tool-card resource-map-card"><h2>GPS reference grid</h2><p>Original 0–100 coordinate grid. No game terrain or coastline reproduced.</p>
+        <div class="resource-map" id="resource-map" aria-label="In-game latitude and longitude grid">
+          <div class="resource-grid" id="resource-grid">
+            <div class="grid-north" aria-hidden="true">N ↑</div>
+          </div>
+          <div class="resource-axis-x" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100</span></div>
+          <div class="resource-axis-y" aria-hidden="true"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100</span></div>
+        </div>
+        <div class="resource-axis-label">Longitude → · Latitude ↓</div>
+        <div class="resource-legend"><span><i class="zone-key"></i> Approximate farm zone</span><span><i class="point-key"></i> Cave entrance</span></div>
+        <p class="resource-note">Circle size is illustrative, not a measured radius. Markers are not live spawn data.</p>
+      </section>
+      <section class="tool-card resource-results"><h2>Locations</h2><div id="resource-list"></div><div id="resource-detail" hidden></div></section>
+    </div>
+    <p class="stage-note">Documentary references only, not checked in game by GameCycle. Coordinates may vary by patch. Favorites and collected checkmarks are saved on this device.</p>
   </div>
 </main>
 <footer><div class="wrap ark-footer"><span>© 2026 GameCycle · Lucas Eduardo. All rights reserved.</span><span>Independent community project. Not affiliated with Studio Wildcard.</span></div></footer>

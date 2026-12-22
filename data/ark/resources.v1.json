@@ -2,5 +2,604 @@
   "schemaVersion": 1,
   "game": "ARK: Survival Ascended",
   "catalog": "resources",
-  "records": []
+  "records": [
+    {
+      "id": "island-hunter",
+      "name": "Artifact of the Hunter",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 85.3, 54.2."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=17s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 85.1, 54.2; video itself not independently inspected.",
+          "timestamp": "0:17"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 85.3,
+          "lon": 54.2,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Lower South Cave; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-broodmother"
+      ],
+      "guide": "Lower South Cave. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-massive",
+      "name": "Artifact of the Massive",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 74.1, 92.2."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=53s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 74.2, 92.3; video itself not independently inspected.",
+          "timestamp": "0:53"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 74.1,
+          "lon": 92.2,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Lava Cave; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-broodmother"
+      ],
+      "guide": "Lava Cave. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-clever",
+      "name": "Artifact of the Clever",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 40.2, 46.6."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=75s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 40.2, 46.4; video itself not independently inspected.",
+          "timestamp": "1:15"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 40.2,
+          "lon": 46.6,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Central Cave; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-broodmother"
+      ],
+      "guide": "Central Cave. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-pack",
+      "name": "Artifact of the Pack",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 71.3, 57.2."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=100s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 71.5, 57.2; video itself not independently inspected.",
+          "timestamp": "1:40"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 71.3,
+          "lon": 57.2,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Upper South Cave; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-megapithecus"
+      ],
+      "guide": "Upper South Cave. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-devourer",
+      "name": "Artifact of the Devourer",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 8.9, 91.3."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=124s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 8.9, 91.4; video itself not independently inspected.",
+          "timestamp": "2:04"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 8.9,
+          "lon": 91.3,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "North East Cave; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-megapithecus"
+      ],
+      "guide": "North East Cave. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-brute",
+      "name": "Artifact of the Brute",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 54.4, 3.9."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=142s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 54.1, 3.7; video itself not independently inspected.",
+          "timestamp": "2:22"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 54.4,
+          "lon": 3.9,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Caverns of Lost Faith; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-megapithecus"
+      ],
+      "guide": "Caverns of Lost Faith. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-skylord",
+      "name": "Artifact of the Skylord",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 14.1, 13.9."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=168s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 14, 13.8; video itself not independently inspected.",
+          "timestamp": "2:48"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 14.1,
+          "lon": 13.9,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "North West Cave; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-dragon"
+      ],
+      "guide": "North West Cave. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-strong",
+      "name": "Artifact of the Strong",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 26, 29."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=188s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 26.1, 29; video itself not independently inspected.",
+          "timestamp": "3:08"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 26,
+          "lon": 29,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Snow Cave; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-dragon"
+      ],
+      "guide": "Snow Cave. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-immune",
+      "name": "Artifact of the Immune",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 64.8, 35.1."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=209s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 64.8, 35.1; video itself not independently inspected.",
+          "timestamp": "3:29"
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 64.8,
+          "lon": 35.1,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Swamp Cave; entrance, not the artifact pedestal. GPS readings vary slightly."
+        }
+      ],
+      "locationKind": "cave-entrance",
+      "relatedBosses": [
+        "island-dragon"
+      ],
+      "guide": "Swamp Cave. Use the marker to approach the cave, then confirm the opening in game. It does not identify the artifact chamber."
+    },
+    {
+      "id": "island-cunning",
+      "name": "Artifact of the Cunning",
+      "map": "The Island",
+      "type": "resource",
+      "category": "artifact",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "needs-review",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://gamers.wiki/en/games/ark-survival-ascended/guides/ark-survival-ascended-island-exploration-guide",
+          "author": "Gamers.Wiki (Oct 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gamers.Wiki (Oct 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Entrance reference: 45.4, 95."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=yYy8UAZgqcU&t=244s",
+          "author": "ConCon (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "ConCon (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description reports nearby entrance reading 45.3, 95.8; video itself not independently inspected.",
+          "timestamp": "4:04"
+        }
+      ],
+      "coordinates": [],
+      "locationKind": "unknown",
+      "relatedBosses": [
+        "island-dragon"
+      ],
+      "guide": "Caverns of Lost Hope. Reported entrance longitudes differ by 0.8; marker withheld until checked in game."
+    },
+    {
+      "id": "island-metal",
+      "name": "Metal",
+      "map": "The Island",
+      "type": "resource",
+      "category": "material",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://server.nitrado.net/en-US/guides/ark-survival-ascended-metal-locations-the-island-resource-guide",
+          "author": "Nitrado (2024)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Nitrado (2024)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Reports metal within these two general areas."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=AP27Sb48Kj8",
+          "author": "Gameplay guide (Nov 2023)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Gameplay guide (Nov 2023)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Video description corroborates mountain and volcano farming; exact readings not independently inspected."
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 41,
+          "lon": 37,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Volcano vicinity"
+        },
+        {
+          "lat": 34,
+          "lon": 60,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Northern mountain vicinity"
+        }
+      ],
+      "locationKind": "approximate-farm-area",
+      "relatedBosses": [],
+      "guide": "Look for mineral-bearing rock clusters in these broad areas. The circle is a visual search aid, not a measured spawn boundary; availability varies."
+    },
+    {
+      "id": "island-crystal",
+      "name": "Crystal",
+      "map": "The Island",
+      "type": "resource",
+      "category": "material",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://server.nitrado.net/en-US/guides/ark-survival-ascended-metal-locations-the-island-resource-guide",
+          "author": "Nitrado (2024)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Nitrado (2024)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Identifies crystal in the volcano area."
+        },
+        {
+          "url": "https://xpguides.com/guides/ark-crystal-locations-guide/",
+          "author": "XP Guides (Dec 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "XP Guides (Dec 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Reports surface crystal near the volcano; coordinates approximately 41, 37."
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 41,
+          "lon": 37,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Volcano vicinity"
+        }
+      ],
+      "locationKind": "approximate-farm-area",
+      "relatedBosses": [],
+      "guide": "Scout around the volcano for crystal formations. The indicated area is approximate and does not show individual nodes."
+    },
+    {
+      "id": "island-obsidian",
+      "name": "Obsidian",
+      "map": "The Island",
+      "type": "resource",
+      "category": "material",
+      "gameVersion": "ASA; documentary references 2023–2026, current patch not tested",
+      "reviewStatus": "verified",
+      "lastReviewed": "2026-12-22",
+      "sources": [
+        {
+          "url": "https://server.nitrado.net/en-US/guides/ark-survival-ascended-metal-locations-the-island-resource-guide",
+          "author": "Nitrado (2024)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Nitrado (2024)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Identifies obsidian in the volcano area."
+        },
+        {
+          "url": "https://server.nitrado.net/en-US/news/where-to-find-obsidian-in-ark-survival-ascended-every-map/",
+          "author": "Nitrado (Dec 2026)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Nitrado (Dec 2026)",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "More recent guide confirms volcano region; same publisher, not independent."
+        },
+        {
+          "url": "https://www.reddit.com/r/ARK/comments/1l15w5k",
+          "author": "ARK player discussion (Jun 2025)",
+          "accessedAt": "2026-12-22",
+          "method": "external-reference",
+          "rightsHolder": "Reddit contributors",
+          "license": "Reference only; no reuse permission assumed",
+          "commercialUse": "pending",
+          "notes": "Independent player report corroborates volcano as a general area for obsidian, metal and crystal; not a precise coordinate source."
+        }
+      ],
+      "coordinates": [
+        {
+          "lat": 41,
+          "lon": 37,
+          "coordinateSystem": "ASA in-game GPS (0–100)",
+          "notes": "Volcano vicinity"
+        }
+      ],
+      "locationKind": "approximate-farm-area",
+      "relatedBosses": [],
+      "guide": "Scout the rocky slopes for obsidian; the circle represents an approximate search area, not a measured distribution. Regional reference only; node coordinates have not been checked."
+    }
+  ]
 }

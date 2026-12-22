@@ -10,12 +10,12 @@ const tierName = tier => tier === "Other" ? "Single encounter" : tier;
 function selectTier(record, preferred) {
   return record.difficulties.find(d => d.name === preferred) || record.difficulties[0];
 }
-function list(items, empty) {
+function list(items, empty, map) {
   if (!Array.isArray(items)) return '<p>Not confirmed yet.</p>';
   if (!items.length) return '<p>'+esc(empty)+'</p>';
   return '<ul class="requirements">'+items.map(item=>typeof item==="string"
     ? '<li>'+esc(item)+'</li>'
-    : '<li><span>'+esc(item.item ?? item.name ?? "Requirement")+'</span>'+(item.quantity == null ? '' : '<strong>× '+esc(item.quantity)+'</strong>')+'</li>').join('')+'</ul>';
+    : '<li><span>'+ (map && item.item ? '<a class="resource-lookup" href="ark-resources.html?'+esc(new URLSearchParams({map,q:item.item}).toString())+'">'+esc(item.item)+'</a>' : esc(item.item ?? item.name ?? "Requirement"))+'</span>'+(item.quantity == null ? '' : '<strong>× '+esc(item.quantity)+'</strong>')+'</li>').join('')+'</ul>';
 }
 function renderTier(record,tier) {
   const d=selectTier(record,tier);
@@ -23,8 +23,8 @@ function renderTier(record,tier) {
   const asc=d.ascensionLevels == null ? "Not confirmed" : d.ascensionLevels===0 ? "No level bonus" : "+"+d.ascensionLevels+" levels";
   return '<dl class="boss-stats"><div><dt>Minimum survivor level</dt><dd>'+esc(d.minimumSurvivorLevel ?? "Not confirmed")+'</dd></div><div><dt>Ascension cap</dt><dd>'+esc(asc)+'</dd></div></dl>'+
     (d.requirements ? panel("Additional requirements",list(d.requirements,"No additional documented requirements.")) : '')+
-    '<div class="encounter-panels">'+panel("Artifacts",list(d.artifacts,"No item requirement listed."))+
-    panel("Tributes",list(d.tributes,"No item requirement listed."))+
+    '<div class="encounter-panels">'+panel("Artifacts",list(d.artifacts,"No item requirement listed.",record.map))+
+    panel("Tributes",list(d.tributes,"No item requirement listed.",record.map))+
     panel("Rewards (selected)",list(d.rewards,"No selected rewards documented."))+
     panel("Tekgrams (selected)",list(d.tekgrams,"No additional entries documented."))+'</div><div data-preparation></div>';
 }

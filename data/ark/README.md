@@ -1,6 +1,6 @@
 # ARK catalogs v1
 
-`bosses.v1.json` is the source of truth for the English-language encyclopedia. Run `python scripts/build_ark_bosses.py` after edits and commit generated HTML together with the JSON. `resources.v1.json` remains intentionally empty pending Stage 6. Validate both against `catalog.schema.v1.json`; run `python -m unittest discover -s tests -v`.
+`bosses.v1.json` is the source of truth for the English-language encyclopedia. Run `python scripts/build_ark_bosses.py` after edits and commit generated HTML together with the JSON. `resources.v1.json` contains the Stage 6 pilot for The Island. Validate both against `catalog.schema.v1.json`; run `python -m unittest discover -s tests -v`.
 
 Stable IDs must be unique. Use patch/game version and sources specific to each record; note which claims each source supports. Verified means documentary cross-check, not a GameCycle in-game test. Pending review is visible in development only. Omitted values mean unknown and must not be treated as zero. Empty item arrays indicate no documented item prerequisite; empty reward/Tekgram arrays mean no additional selected entries documented. Tekgrams are selected first-unlock tiers, not exhaustive. Ascension bonuses are difficulty-specific and must never be added across equivalent encounters or tiers; paired ascensions need special logic in Stage 3.
 
@@ -9,3 +9,5 @@ Treat sources as references only; no external guide prose, artwork, maps or data
 This branch has 31 encounter records across 11 maps. Other minor/unconfirmed encounters remain on the roadmap.
 
 Stage 3A: `python scripts/build_ark_bosses.py` regenerates the map gallery, 11 map routes, legacy direct boss links and individual encounter JSON files. The gallery has only map metadata; map pages list metadata and fetch a single encounter only when opened. Do not edit generated files independently. Map cover treatments are original CSS placeholders until commercial rights for real covers are established; no new third-party assets are included.
+
+Stage 6: Resource Finder is deliberately minimal, per Lucas. Select a material to see indicative circles on a neutral GPS grid; cave entrance markers are distinct. A circle is not a measured radius, exact node or live spawn. Coordinates are individual factual references, not imported datasets; each record retains source context, review date and commercial status. Verified means the approximate area/entrance was cross-checked documentarily, not independently tested in game. Pending records have no plotted coordinates. `relatedBosses` links artifact records to boss pages; boss requirement links open a filtered finder. Missing tribute locations remain explicit empty results. Expand only when prioritized and permitted.

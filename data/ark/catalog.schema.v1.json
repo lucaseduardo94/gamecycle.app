@@ -375,6 +375,21 @@
             },
             "guide": {
               "type": "string"
+            },
+            "relatedBosses": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9-]*$"
+              }
+            },
+            "locationKind": {
+              "enum": [
+                "cave-entrance",
+                "approximate-farm-area",
+                "unknown"
+              ]
             }
           }
         }

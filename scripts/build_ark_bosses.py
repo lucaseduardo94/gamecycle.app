@@ -1,6 +1,7 @@
 """Generate map gallery, dedicated map routes, legacy detail pages and lazy encounter JSON."""
 from pathlib import Path
 from html import escape
+from urllib.parse import urlencode
 import json
 import re
 ROOT=Path(__file__).resolve().parents[1]
@@ -43,10 +44,17 @@ def shell(title,crumb,subtitle,body,script='',active='Bosses',cover=''):
 </body></html>
 '''
 def filename(r):return 'ark-boss-'+r['id']+'.html'
-def listfield(d,key,amount=False):
+def listfield(d,key,amount=False,map_name=None):
     if key not in d:return '<p class="unknown">Not confirmed yet.</p>'
     if not d[key]:return '<p>'+('No item requirement listed.' if amount else 'No additional entries documented yet.')+'</p>'
-    return '<ul class="requirements">'+''.join('<li>'+ (f'<span>{E(x["item"])}</span><strong>× {x["quantity"]}</strong>' if amount else E(x))+'</li>' for x in d[key])+'</ul>'
+    def entry(x):
+        if not amount:return E(x)
+        label=E(x["item"])
+        if map_name:
+            href=E("ark-resources.html?"+urlencode({"map":map_name,"q":x["item"]}))
+            label=f'<a class="resource-lookup" href="{href}">{label}</a>'
+        return f'<span>{label}</span><strong>× {x["quantity"]}</strong>'
+    return '<ul class="requirements">'+''.join('<li>'+entry(x)+'</li>' for x in d[key])+'</ul>' 
 def detail(r):
     body='<p class="boss-art-note">Illustrative concept art · not official game artwork.</p>'+f'<section class="availability"><h2>{E(r["map"])} · {"Reference checked" if r["reviewStatus"]=="verified" else "Pending reference review"}</h2><p>{E(r["notes"])}</p><p>Last researched: {E(r["lastReviewed"])} · {E(r["gameVersion"])}</p></section>'
     body+=f'<section class="tool-card boss-access"><h2>Access</h2><p>{E(r.get("access","Not confirmed yet."))}</p></section>'
@@ -59,7 +67,7 @@ def detail(r):
         body+=f'<article class="tool-card tier-card {name.lower()}" id="{name.lower()}"><h2>{E(name if name!="Other" else "Single encounter")}</h2><dl class="boss-stats"><div><dt>Minimum survivor level</dt><dd>{level}</dd></div><div><dt>Ascension cap</dt><dd>{asc_text}</dd></div></dl>'
         if 'requirements' in d:body+='<h3>Additional requirements</h3>'+listfield(d,'requirements')
         for label,key in [('Artifacts','artifacts'),('Tributes','tributes'),('Rewards (selected)','rewards'),('Tekgrams (selected)','tekgrams')]:
-            body+=f'<h3>{label}</h3>'+listfield(d,key,key in ('artifacts','tributes'))
+            body+=f'<h3>{label}</h3>'+listfield(d,key,key in ('artifacts','tributes'),r['map'])
         body+='</article>'
     body+='</div><section class="tool-card boss-sources"><h2>Sources &amp; review</h2><p>Factual references, not reproduced guides. Selected unlocks are not exhaustive; higher tiers generally include lower-tier unlocks. Verify the current official-server terminal; rewards and access may change.</p><ul>'
     for s in r['sources']:
