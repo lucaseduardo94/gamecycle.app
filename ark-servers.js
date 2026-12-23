@@ -69,7 +69,7 @@ async function load(){
     const response=await fetch('/api/ark-servers',{headers:{Accept:'application/json'},signal:AbortSignal.timeout(12000)});
     const data=await response.json();
     if(!response.ok||!validate(data)){
-      if(data.state==='disabled'){disabled=true;snapshot=null;$('server-status').textContent='Live directory awaiting authorization';$('server-updated').textContent='The browser is prepared, but live public access is disabled.'}
+      if(data.state==='disabled'){disabled=true;snapshot=null;$('server-status').textContent='Live directory disabled';$('server-updated').textContent='The browser is temporarily disabled. Please check again later.'}
       else throw Error('Unavailable');
     }else{disabled=false;snapshot=data;failed=false;options('map',[...new Set(data.servers.map(r=>r.map))]);options('region',[...new Set(data.servers.map(r=>r.region))]);}
   }catch{failed=true;if(!snapshot||Date.now()-snapshot.fetchedAt>=RETENTION){$('server-status').textContent='Directory unavailable';$('server-updated').textContent='No recent data. Please retry later.'}}

@@ -15,13 +15,12 @@ assert.throws(()=>normalizeDirectory([],base));assert.throws(()=>normalizeDirect
 const memory=new Map();
 const cache={async match(k){const r=memory.get(k.url);return r&&clock<r.exp?r.res.clone():undefined},async put(k,r){memory.set(k.url,{res:r.clone(),exp:clock+Number(r.headers.get('cache-control').match(/max-age=(\d+)/)[1])*1000})}};
 const handler=createHandler({clock:()=>clock,getCache:()=>cache,fetcher:async(url,opts)=>{assert.equal(url,SOURCE);assert.equal(opts.redirect,'error');calls++;return new Response(fail?'unavailable':JSON.stringify(raw),{status:fail?503:200,headers:{'content-type':'application/json'}})}});
-const request=new Request('https://gamecycle.test/api/ark-servers?not-a-cache-key=1'),enabled={ARK_SERVER_BROWSER_ENABLED:'true',ARK_SOURCE_AUTHORIZED:'true'};
+const request=new Request('https://gamecycle.test/api/ark-servers?not-a-cache-key=1'),enabled={ARK_SERVER_BROWSER_ENABLED:'true'};
 assert.equal((await handler(request,{})).status,503);
-assert.equal((await handler(request,{ARK_SERVER_BROWSER_ENABLED:'true'})).status,503);
 assert.equal((await handler(request,{ARK_SOURCE_AUTHORIZED:'true'})).status,503);assert.equal(calls,0);
 const pair=await Promise.all([handler(request,enabled),handler(request,enabled)]);
 assert.equal(calls,1);assert.equal((await pair[0].json()).state,'fresh');
-assert.equal((await handler(request,{...enabled,ARK_SOURCE_AUTHORIZED:'false'})).status,503);assert.equal(calls,1);
+assert.equal((await handler(request,{...enabled,ARK_SERVER_BROWSER_ENABLED:'false'})).status,503);assert.equal(calls,1);
 assert.equal((await (await handler(new Request('https://gamecycle.test/api/ark-servers?other=2'),enabled)).json()).state,'fresh');assert.equal(calls,1);
 clock+=REFRESH_MS+1;fail=true;assert.equal((await (await handler(request,enabled)).json()).state,'stale');assert.equal(calls,2);
 await handler(request,enabled);assert.equal(calls,2);

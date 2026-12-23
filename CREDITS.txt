@@ -81,3 +81,18 @@ Image: https://store-images.s-microsoft.com/image/apps.36509.14208968412041446.d
 Dragontopia — Official store header
 Source: https://store.steampowered.com/app/4558490/
 Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4558490/8239a8ffed50235a309c7ebf2b02f116769ef72f/header.jpg?t=1797025183
+
+GameCycle 2.1 — Overview / Weekly images (externally hosted, no bundled copies)
+Bosses: Studio Wildcard Steam screenshot, ASA store https://store.steampowered.com/app/2399830/
+Image: https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/ss_f0ed123c9b3916e8d4af8b77936d7230091a6f48.jpg
+Leveling: authentic ASA inventory screenshot from PLITCH https://blogs.plitch.com/en/blog/ark-survival-ascended-tips
+Image: https://blogs.plitch.com/wp-content/uploads/ark2-1102x620.jpeg
+Server Browser: authentic ASA session browser screenshot (unofficial tab; illustrative only), source https://shinashinasss.hatenablog.com/entry/ArkAscended-DedicatedServerlist
+Image: https://cdn-ak.f.st-hatena.com/images/fotolife/s/shinashinasss/20241216/20241216105730.jpg
+Artifact: authentic ASA in-game cave screenshot from Dot Esports https://dotesports.com/ark/news/all-artifact-locations-on-the-island-ark-survival-ascended
+Image: https://media.dotesports.com/wp-content/uploads/2023/11/20231107104733_1.jpg
+Community Crunch 536: Studio Wildcard official announcement https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/
+Image: https://clan.fastly.steamstatic.com/images/44719856/890e1c5a43ce5598901911c63182a3a2d4.jpg
+Future editions: public Steam publisher feed, original short automated factual highlights, not full articles.
+External images may change or block embeds; attribution does not grant rights. Confirm rights with publishers/screenshots' respective owners or replace with own captures before commercial use.
+Server data: public Studio Wildcard ASA directory; GameCycle opt-in is a technical toggle only, no claim of authorization or approval.

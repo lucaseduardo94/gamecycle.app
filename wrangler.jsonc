@@ -1,10 +1,13 @@
-
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "gamecycle-app",
   "main": "./gamecycle-worker.js",
   "compatibility_date": "2026-12-10",
-  "previews": {},
+  "previews": {
+    "vars": {
+      "ARK_SERVER_BROWSER_ENABLED": "true"
+    }
+  },
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
@@ -14,7 +17,23 @@
       "/api/ark-servers",
       "/api/ark-servers/",
       "/api/ark-history",
-      "/api/ark-history/"
+      "/api/ark-history/",
+      "/api/ark-news",
+      "/api/ark-news/"
+    ]
+  },
+  "vars": {
+    "ARK_SERVER_BROWSER_ENABLED": "true"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "ARK_NEWS",
+      "id": "cafe1374ea3e49c0b171a2feb18d76d3"
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "0 11 * * SAT"
     ]
   }
 }

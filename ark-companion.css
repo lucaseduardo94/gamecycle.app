@@ -193,3 +193,14 @@ footer{border-top:1px solid var(--line);padding-block:24px;color:var(--muted);fo
 .map-genesis-part-1{--map-art:url("https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4558470/baed1cdc187b4597f5d661ca3f34520b9dcfc4a0/header.jpg?t=1789446802")}
 .map-lost-colony{--map-art:url("https://store-images.s-microsoft.com/image/apps.36509.14208968412041446.d37f8306-17a3-44c9-9425-20b4b0483ac6.bbf961f0-7ae9-47f9-9688-51716952c97c")}
 .map-dragontopia{--map-art:url("https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4558490/8239a8ffed50235a309c7ebf2b02f116769ef72f/header.jpg?t=1797025183")}
+
+/* Overview only: real gameplay imagery behind the existing module copy. */
+.overview-grid .module-card { position:relative; isolation:isolate; overflow:hidden; min-height:clamp(224px,20vw,300px); justify-content:center; background:#20182e; }
+.overview-grid .module-card::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,#1a1429 4%,#1a1429f5 35%,#1a1429c4 53%,#1a142933 100%),var(--module-art,none) right center/auto 100% no-repeat; }
+.overview-grid .module-card > p:not(.module-name) { max-width:72%; color:#e1d9eb; }
+.overview-grid .module-card h2 { max-width:78%; text-shadow:0 2px 8px #100b1d; }
+.module-boss { --module-art:url("https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/ss_f0ed123c9b3916e8d4af8b77936d7230091a6f48.jpg"); }
+.module-level { --module-art:url("https://blogs.plitch.com/wp-content/uploads/ark2-1102x620.jpeg"); }
+.module-server { --module-art:url("https://cdn-ak.f.st-hatena.com/images/fotolife/s/shinashinasss/20241216/20241216105730.jpg"); }
+.module-artifact { --module-art:url("https://media.dotesports.com/wp-content/uploads/2023/11/20231107104733_1.jpg"); }
+@media(max-width:760px) { .overview-grid .module-card { min-height:230px; } .overview-grid .module-card::before { background:linear-gradient(90deg,#1a1429f9,#1a1429cc 55%,#1a142966),var(--module-art,none) right center/cover no-repeat; } .overview-grid .module-card > p:not(.module-name),.overview-grid .module-card h2 { max-width:92%; } }

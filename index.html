@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="landing.css">
   <script src="verda-reset.js" defer></script>
   <script src="verda.js" defer></script>
+  <script src="weekly-news.js" defer></script>
 </head>
 <body>
   <header>
@@ -39,7 +40,7 @@
               <img src="ark-cover.jpg" width="300" height="450" alt="">
             </div>
             <div class="caption">
-              <span><strong>ARK: Survival Ascended</strong><small>Bosses · Servers · Resources</small></span>
+              <span><strong>ARK: Survival Ascended</strong><small>Bosses · Servers · Artifacts</small></span>
               <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
             </div>
           </a>
@@ -60,12 +61,13 @@
       </section>
 
       
-      <section id="verda" aria-labelledby="recap-title">
+      <section id="verda" aria-labelledby="recap-title" aria-roledescription="carousel">
         <div class="section-heading">
           <h2 id="recap-title">This week</h2>
           <time id="week-of">Server calendar</time>
         </div>
-        <article class="issue">
+        <div class="weekly-slides">
+        <article class="issue weekly-slide" id="weekly-verda" aria-label="World of Verda weekly rewards">
           <div class="issue-hero">
             <img src="verda-party.webp" width="1200" height="900" alt="World of Verda adventurers gathered around a campfire">
             <div class="issue-name">
@@ -112,6 +114,37 @@
             </div>
           </div>
         </article>
+        <article class="issue weekly-slide" id="weekly-ark" aria-label="ARK Community Crunch" hidden>
+          <div class="issue-hero ark-news-hero">
+            <img id="ark-news-image" src="https://clan.fastly.steamstatic.com/images/44719856/890e1c5a43ce5598901911c63182b8da92a3a2d4.jpg" alt="" decoding="async" referrerpolicy="no-referrer">
+            <div class="issue-name">
+              <span class="eyebrow">ARK: Survival Ascended</span>
+              <h3 id="ark-news-title">Community Crunch 536</h3>
+              <p id="ark-news-subtitle">Winter Wonderland and creature updates</p>
+            </div>
+          </div>
+          <div class="schedule ark-news-body">
+            <div class="zone-bar"><span>Latest highlights</span><time id="ark-news-date">Dec 18, 2026</time></div>
+            <ul id="ark-news-highlights" class="news-highlights">
+              <li>Winter Wonderland runs on official servers Dec 22–Jan 11.</li>
+              <li>Official PvE/PvP: 2× rates; Small Tribes: 4.5× XP, harvesting and taming, 4× breeding.</li>
+              <li>Titanosaur won the fifth creature TLC; holiday rewards include new Chibis and gingerbread building pieces.</li>
+              <li>Survival of the Fittest playtest continues through Dec 29.</li>
+            </ul>
+            <div class="issue-footer">
+              <span id="ark-news-status">Studio Wildcard · Latest verified edition</span>
+              <a class="report-link" id="ark-news-link" href="https://survivetheark.com/index.php?/articles.html/community-crunch-536-tis-the-season-for-loot-r2573/" target="_blank" rel="noopener noreferrer">Read full Crunch →</a>
+            </div>
+          </div>
+        </article>
+        </div>
+        <div class="weekly-controls" aria-label="Weekly stories">
+          <button type="button" id="weekly-prev" aria-label="Previous story">←</button>
+          <button type="button" class="weekly-tab" data-story="0" aria-controls="weekly-verda" aria-pressed="true">World of Verda</button>
+          <button type="button" class="weekly-tab" data-story="1" aria-controls="weekly-ark" aria-pressed="false">ARK</button>
+          <button type="button" id="weekly-next" aria-label="Next story">→</button>
+          <button type="button" id="weekly-pause" aria-label="Pause automatic rotation" aria-pressed="false">Pause</button>
+        </div>
       </section>
     </div>
 
