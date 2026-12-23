@@ -25,6 +25,12 @@
   "vars": {
     "ARK_SERVER_BROWSER_ENABLED": "true"
   },
+  "kv_namespaces": [
+    {
+      "binding": "ARK_NEWS",
+      "id": "cafe1374ea3e49c0b171a2feb18d76d3"
+    }
+  ],
   "triggers": {
     "crons": [
       "0 11 * * SAT"
