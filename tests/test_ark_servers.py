@@ -45,7 +45,7 @@ class Servers(unittest.TestCase):
                     self.assertLessEqual(page.evaluate("document.documentElement.scrollWidth"),width)
                     page.unroute("**/api/ark-servers",respond)
                     page.route("**/api/ark-servers",lambda route:route.fulfill(status=503,json={"version":1,"state":"disabled"}))
-                    page.reload();page.get_by_text("Live directory awaiting authorization").wait_for()
+                    page.reload();page.get_by_text("Live directory disabled").wait_for()
                     self.assertTrue(page.locator("#server-results").is_hidden())
                     self.assertEqual(errors,[])
                     page.close()

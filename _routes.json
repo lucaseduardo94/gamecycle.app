@@ -1,1 +1,1 @@
-{"version":1,"include":["/api/verda","/api/ark-servers","/api/ark-history"],"exclude":[]}
+{"version": 1, "include": ["/api/verda", "/api/ark-servers", "/api/ark-history", "/api/ark-news"], "exclude": []}

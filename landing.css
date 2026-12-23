@@ -183,3 +183,30 @@ dialog::backdrop { background:rgba(6,3,12,.8); backdrop-filter:blur(5px); }
   .report-top .eyebrow { font-size:10px; }
   .report h3 .zone-name { display:block; }
 }
+
+/* Game list and weekly stories are stacked on every screen. */
+.showcase { grid-template-columns:minmax(0,1fr); gap:clamp(30px,4vw,56px); }
+.covers { grid-template-columns:repeat(2,minmax(0,310px)); justify-content:start; }
+.weekly-slides { display:grid; }
+.weekly-slide { grid-area:1/1; min-width:0; }
+.weekly-slide[hidden] { display:flex; visibility:hidden; pointer-events:none; }
+.weekly-slide .issue-hero { flex:none; min-height:clamp(185px,18vw,255px); }
+.weekly-slide .schedule { flex:1; display:flex; flex-direction:column; }
+.weekly-slide .issue-footer { margin-top:auto; padding-top:18px; }
+.weekly-controls { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; align-items:center; }
+.weekly-controls button { border:1px solid var(--line); border-radius:9px; background:#191525; color:var(--muted); min-height:40px; padding:8px 13px; cursor:pointer; font:600 13px system-ui,sans-serif; }
+.weekly-controls button:hover,.weekly-controls button[aria-pressed=true] { background:#37284e; color:#eee6ff; border-color:#8b6fbd; }
+.news-highlights { list-style:none; padding:0; margin:0 0 10px; }
+.news-highlights li { border-bottom:1px solid var(--line); padding:10px 0 10px 20px; position:relative; color:#ded7ed; font-size:clamp(14px,1.1vw,17px); }
+.news-highlights li::before { content:""; position:absolute; left:2px; top:19px; border-radius:50%; width:6px; height:6px; background:var(--accent); }
+#ark-news-date { color:var(--lavender); font-size:14px; font-weight:500; }
+.ark-news-hero>img { object-position:center 48%; }
+.ark-news-hero .issue-name { width:62%; }
+@media(max-width:620px) {
+ .covers { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .weekly-slide .issue-hero { min-height:174px; }
+ .weekly-controls { gap:5px; }
+ .weekly-controls button { padding:7px 9px; font-size:12px; }
+ .ark-news-hero .issue-name { width:72%; }
+ .weekly-slide .issue-footer { align-items:flex-start; flex-wrap:wrap; }
+}
